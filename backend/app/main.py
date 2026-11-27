@@ -6,6 +6,11 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
+from backend.app.logging_utils import setup_terminal_file_logging
+
+# Create a new terminal log .txt file on every run before configuring logging
+setup_terminal_file_logging()
+
 # Configure standard terminal logging format
 logging.basicConfig(
     level=logging.INFO,
