@@ -1,3 +1,4 @@
+import json
 import pytest
 from typing import Dict, Any, List
 
@@ -308,9 +309,25 @@ class DummyProvider(LLMProvider):
         return "{}"
 
 
+class MergeResponseProvider(LLMProvider):
+    def __init__(self, response_dict: dict):
+        self.response_dict = response_dict
+
+    def generate(self, prompt: str, system: str = "") -> str:
+        return json.dumps(self.response_dict)
+
+
 def test_separate_education_records_not_merged_by_merger():
-    """Verify merger preserves separate degrees and does not combine distinct qualifications."""
-    merger = HierarchicalMerger(provider=DummyProvider())
+    """Verify LLM merger preserves separate degrees and does not combine distinct qualifications."""
+    expected = {
+        "education": [
+            {"qualification_type": "UG", "degree": "B.Tech", "university": "IIT Bombay", "year": "2018"},
+            {"qualification_type": "Other", "degree": "12th Standard", "university": "CBSE", "year": "2014"},
+            {"qualification_type": "PG", "degree": "M.Tech", "university": "IIT Bombay", "year": "2020"},
+            {"qualification_type": "Other", "degree": "10th Standard", "university": "CBSE", "year": "2012"}
+        ]
+    }
+    merger = HierarchicalMerger(provider=MergeResponseProvider(expected))
 
     json_a = {
         "education": [
@@ -325,10 +342,8 @@ def test_separate_education_records_not_merged_by_merger():
         ]
     }
 
-    merged = merger.python_deterministic_merge(json_a, json_b)
+    merged = merger.merge_two(json_a, json_b)
     edu_records = merged.get("education", [])
-    # Distinct degrees at same university (B.Tech at IIT Bombay vs M.Tech at IIT Bombay) must remain separate
-    # Distinct secondary education (12th at CBSE vs 10th at CBSE) must remain separate
     assert len(edu_records) == 4
     degrees = [e["degree"] for e in edu_records]
     assert "B.Tech" in degrees
@@ -338,8 +353,13 @@ def test_separate_education_records_not_merged_by_merger():
 
 
 def test_complementary_education_records_merged_properly():
-    """Verify complementary information for the SAME degree across chunks is merged."""
-    merger = HierarchicalMerger(provider=DummyProvider())
+    """Verify complementary information for the SAME degree across chunks is merged by LLM."""
+    expected = {
+        "education": [
+            {"qualification_type": "UG", "degree": "B.Tech", "university": "Anna University", "year": "2021", "cgpa": "8.7 CGPA"}
+        ]
+    }
+    merger = HierarchicalMerger(provider=MergeResponseProvider(expected))
 
     # Chunk 1 had degree and university
     json_a = {
@@ -354,7 +374,7 @@ def test_complementary_education_records_merged_properly():
         ]
     }
 
-    merged = merger.python_deterministic_merge(json_a, json_b)
+    merged = merger.merge_two(json_a, json_b)
     edu_records = merged.get("education", [])
     assert len(edu_records) == 1
     assert edu_records[0]["degree"] == "B.Tech"

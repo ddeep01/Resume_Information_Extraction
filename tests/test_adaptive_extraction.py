@@ -192,7 +192,11 @@ def test_scenario_6_synthetic_100k_token_splitting(monkeypatch):
 
 
 def test_scenario_7_and_8_boundary_crossing_deduplication():
-    mock_provider = MockLLMProvider()
+    llm_merged_response = json.dumps({
+        "education": [{"degree": "B.Tech", "university": "XYZ University", "year": "2020", "cgpa": "8.7"}],
+        "experience": {"academic": [], "professional": [{"institution": "ABC Institute", "role": "Assistant Professor", "duration_years": 2.0}]}
+    })
+    mock_provider = MockLLMProvider(default_response=llm_merged_response)
     merger = HierarchicalMerger(provider=mock_provider)
 
     part1 = {
@@ -204,20 +208,21 @@ def test_scenario_7_and_8_boundary_crossing_deduplication():
         "experience": {"professional": [{"institution": "ABC Institute", "role": "Assistant Professor", "duration_years": 2.0}]}
     }
 
-    merged = merger.python_deterministic_merge(part1, part2)
-    
-    # Should consolidate into single education record with combined fields
+    merged = merger.merge_two(part1, part2)
+
+    assert mock_provider.call_count == 1
     assert len(merged["education"]) == 1
     assert merged["education"][0]["degree"] == "B.Tech"
     assert merged["education"][0]["year"] == "2020"
     assert merged["education"][0]["cgpa"] == "8.7"
-    
-    # Should consolidate into single experience record
     assert len(merged["experience"]["professional"]) == 1
 
 
 def test_scenario_9_overlapping_chunks_duplicate_publication():
-    mock_provider = MockLLMProvider()
+    llm_merged_response = json.dumps({
+        "publications": [{"publication_name": "Quantum Machine Learning", "venue_name": "Nature", "publication_year": 2023, "published_at": "2023-01"}]
+    })
+    mock_provider = MockLLMProvider(default_response=llm_merged_response)
     merger = HierarchicalMerger(provider=mock_provider)
 
     part1 = {
@@ -227,11 +232,20 @@ def test_scenario_9_overlapping_chunks_duplicate_publication():
         "publications": [{"publication_name": "Quantum Machine Learning", "venue_name": "Nature", "published_at": "2023-01"}]
     }
 
-    merged = merger.python_deterministic_merge(part1, part2)
+    merged = merger.merge_two(part1, part2)
+    assert mock_provider.call_count == 1
     assert len(merged["publications"]) == 1
     assert merged["publications"][0]["publication_name"] == "Quantum Machine Learning"
     assert merged["publications"][0]["publication_year"] == 2023
     assert merged["publications"][0]["published_at"] == "2023-01"
+
+
+def test_merger_raises_when_llm_fails_without_python_fallback():
+    mock_provider = MockLLMProvider(default_response="{}")
+    merger = HierarchicalMerger(provider=mock_provider)
+
+    with pytest.raises(RuntimeError, match="LLM-only pairwise merge failed"):
+        merger.merge_two({"education": [{"degree": "B.Tech"}]}, {"education": [{"degree": "M.Tech"}]})
 
 
 def test_scenario_10_malformed_json_repair():

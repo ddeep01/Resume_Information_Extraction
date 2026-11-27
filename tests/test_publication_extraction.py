@@ -1,3 +1,4 @@
+import json
 import pytest
 from datetime import datetime
 from backend.app.schemas.candidate import PublicationItem, CandidateSchema, LLMExtractionRaw
@@ -141,9 +142,28 @@ def test_extractor_anti_pollution_thesis_and_coursework():
 # 3. Hierarchical Merger Publication Deduplication Tests
 # ==============================================================================
 
+class MergeResponseProvider:
+    def __init__(self, response_dict: dict):
+        self.response_dict = response_dict
+
+    def generate(self, prompt: str, system: str = "") -> str:
+        return json.dumps(self.response_dict)
+
+
 def test_merger_publication_deduplication_and_complementary_fields():
-    """Verify merger deduplicates identical papers and combines complementary fields."""
-    merger = HierarchicalMerger(provider=DummyProvider())
+    """Verify LLM merger deduplicates identical papers and combines complementary fields."""
+    expected = {
+        "publications": [
+            {
+                "publication_type": "journal",
+                "publication_name": "Normalizing Flows for Probabilistic Modeling and Inference",
+                "venue_name": "Journal of Machine Learning Research (JMLR)",
+                "publication_year": 2021,
+                "published_at": "2021-08"
+            }
+        ]
+    }
+    merger = HierarchicalMerger(provider=MergeResponseProvider(expected))
     part1 = {
         "publications": [
             {
@@ -164,7 +184,7 @@ def test_merger_publication_deduplication_and_complementary_fields():
             }
         ]
     }
-    merged = merger.python_deterministic_merge(part1, part2)
+    merged = merger.merge_two(part1, part2)
     assert len(merged["publications"]) == 1
     pub = merged["publications"][0]
     assert pub["publication_name"] == "Normalizing Flows for Probabilistic Modeling and Inference"
