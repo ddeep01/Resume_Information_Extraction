@@ -8,6 +8,7 @@ def get_db_connection(db_path: Path):
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA journal_mode=WAL;")
     conn.execute("PRAGMA busy_timeout=30000;")
+    conn.execute("PRAGMA foreign_keys=ON;")
     return conn
 
 def init_db(db_path: Path):
@@ -37,14 +38,21 @@ def init_db(db_path: Path):
             failed_candidates INTEGER DEFAULT 0,
             shortlisted_candidates INTEGER DEFAULT 0,
             created_at TEXT NOT NULL,
-            completed_at TEXT
+            completed_at TEXT,
+            is_demo INTEGER DEFAULT 0
         )
         """)
 
-        # 2. Candidates Table
+        # Ensure is_demo column exists on legacy databases
+        cursor.execute("PRAGMA table_info(sessions)")
+        session_cols = {row["name"] for row in cursor.fetchall()}
+        if "is_demo" not in session_cols:
+            cursor.execute("ALTER TABLE sessions ADD COLUMN is_demo INTEGER DEFAULT 0")
+
+        # 2. Candidates Table (composite primary key (session_id, candidate_id) so multiple sessions can share CAND-0001..N)
         cursor.execute("""
         CREATE TABLE IF NOT EXISTS candidates (
-            candidate_id TEXT PRIMARY KEY,
+            candidate_id TEXT NOT NULL,
             session_id TEXT NOT NULL,
             source_file TEXT NOT NULL,
             full_name TEXT,
@@ -60,7 +68,59 @@ def init_db(db_path: Path):
             final_score REAL DEFAULT 0.0,
             rank INTEGER,
             created_at TEXT NOT NULL,
-            FOREIGN KEY (session_id) REFERENCES sessions (session_id)
+            PRIMARY KEY (session_id, candidate_id),
+            FOREIGN KEY (session_id) REFERENCES sessions (session_id) ON DELETE CASCADE
+        )
+        """)
+
+        # Migrate legacy candidates table if it had single-column PK on candidate_id
+        cursor.execute("SELECT sql FROM sqlite_master WHERE type='table' AND name='candidates'")
+        cand_sql_row = cursor.fetchone()
+        if cand_sql_row and "candidate_id TEXT PRIMARY KEY" in (cand_sql_row["sql"] or ""):
+            cursor.execute("ALTER TABLE candidates RENAME TO candidates_legacy")
+            cursor.execute("""
+            CREATE TABLE candidates (
+                candidate_id TEXT NOT NULL,
+                session_id TEXT NOT NULL,
+                source_file TEXT NOT NULL,
+                full_name TEXT,
+                current_designation TEXT,
+                email TEXT,
+                phone TEXT,
+                education_json TEXT NOT NULL,
+                publications_json TEXT NOT NULL,
+                experience_json TEXT NOT NULL,
+                shortlisting_json TEXT NOT NULL,
+                eligible INTEGER DEFAULT 0,
+                shortlisted INTEGER DEFAULT 0,
+                final_score REAL DEFAULT 0.0,
+                rank INTEGER,
+                created_at TEXT NOT NULL,
+                PRIMARY KEY (session_id, candidate_id),
+                FOREIGN KEY (session_id) REFERENCES sessions (session_id) ON DELETE CASCADE
+            )
+            """)
+            cursor.execute("""
+            INSERT OR IGNORE INTO candidates
+            SELECT candidate_id, session_id, source_file, full_name, current_designation,
+                   email, phone, education_json, publications_json, experience_json,
+                   shortlisting_json, eligible, shortlisted, final_score, rank, created_at
+            FROM candidates_legacy
+            """)
+            cursor.execute("DROP TABLE candidates_legacy")
+
+        # 2b. Flagged / Failed Candidates Table
+        cursor.execute("""
+        CREATE TABLE IF NOT EXISTS failed_candidates (
+            candidate_id TEXT NOT NULL,
+            session_id TEXT NOT NULL,
+            filename TEXT NOT NULL,
+            source_file TEXT,
+            error TEXT NOT NULL,
+            raw_text TEXT,
+            created_at TEXT NOT NULL,
+            PRIMARY KEY (session_id, candidate_id),
+            FOREIGN KEY (session_id) REFERENCES sessions (session_id) ON DELETE CASCADE
         )
         """)
 

@@ -1,0 +1,516 @@
+{
+  "session_id": "SES-2026-0003",
+  "job_meta": {
+    "job_title": "Senior Assistant Professor - Applied Sciences",
+    "required_degree": "PhD",
+    "required_specialization": "Any",
+    "minimum_experience_years": 4.0,
+    "minimum_publications": 3,
+    "publication_window_years": 7,
+    "top_n_requested": 5,
+    "scoring_weights": {
+      "education": 0.35,
+      "publication": 0.35,
+      "academic_experience": 0.2,
+      "industry_experience": 0.1
+    }
+  },
+  "top_shortlisted_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Bhumika Shah",
+      "final_score": 51.55,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.66,
+        "publication_score": 0.642,
+        "academic_experience_score": 0.0,
+        "industry_experience_score": 0.598
+      }
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Arghya Maity",
+      "final_score": 50.79,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.5273,
+        "publication_score": 0.598,
+        "academic_experience_score": 0.398,
+        "industry_experience_score": 0.344
+      }
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND-0023",
+      "candidate_name": "Dr. B. S. Ratanpal",
+      "final_score": 43.66,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.33,
+        "publication_score": 0.598,
+        "academic_experience_score": 0.3848,
+        "industry_experience_score": 0.348
+      }
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND-0019",
+      "candidate_name": "Dr. Lokendra Chouhan",
+      "final_score": 42.22,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.33,
+        "publication_score": 0.482,
+        "academic_experience_score": 0.418,
+        "industry_experience_score": 0.544
+      }
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND-0020",
+      "candidate_name": "Priya Ranjan Sahoo",
+      "final_score": 41.81,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.33,
+        "publication_score": 0.598,
+        "academic_experience_score": 0.328,
+        "industry_experience_score": 0.277
+      }
+    }
+  ],
+  "all_evaluated_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Bhumika Shah",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 51.55,
+      "reasons": [
+        "SHORTLISTED: Ranked #1 among eligible candidates (Score: 51.55/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 20.58 yrs relevant experience (Academic: 0 yrs, Professional: 20.58 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 9 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Arghya Maity",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 50.79,
+      "reasons": [
+        "SHORTLISTED: Ranked #2 among eligible candidates (Score: 50.79/100)",
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 7.92 yrs relevant experience (Academic: 5.0 yrs, Professional: 2.92 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 12 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND-0023",
+      "candidate_name": "Dr. B. S. Ratanpal",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 43.66,
+      "reasons": [
+        "SHORTLISTED: Ranked #3 among eligible candidates (Score: 43.66/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 7.67 yrs relevant experience (Academic: 4.67 yrs, Professional: 3.0 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 14 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND-0019",
+      "candidate_name": "Dr. Lokendra Chouhan",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 42.22,
+      "reasons": [
+        "SHORTLISTED: Ranked #4 among eligible candidates (Score: 42.22/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 12.25 yrs relevant experience (Academic: 5.5 yrs, Professional: 6.92 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 3 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND-0020",
+      "candidate_name": "Priya Ranjan Sahoo",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 41.81,
+      "reasons": [
+        "SHORTLISTED: Ranked #5 among eligible candidates (Score: 41.81/100)",
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 4.75 yrs relevant experience (Academic: 3.25 yrs, Professional: 1.58 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 31 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Rakesh Ranjan",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 54.74,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria met: 4 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0008",
+      "candidate_name": "Aakash Choudhary",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 46.81,
+      "reasons": [
+        "Required degree 'PhD' not found. Candidate degrees: Master of Science, Bachelor of Science (Honours), Senior Secondary, Secondary School Examination, Master of Science, Mathematics and Computing., Bachelor of Science (Honours), Mathematics., Secondary School Examination",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 5.58 yrs relevant experience (Academic: 5.25 yrs, Professional: 0.33 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0010",
+      "candidate_name": "Dr. Chandan Patra",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 43.53,
+      "reasons": [
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 3.0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria met: 12 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "CAND-0016",
+      "candidate_name": "C.V.Ravi kumar",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 41.67,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #6 (Top 5 cutoff, Score: 41.67/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 17.42 yrs relevant experience (Academic: 0 yrs, Professional: 18.5 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 9 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0011",
+      "candidate_name": "Ashish Kumar Soni",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 41.19,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria met: 6 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0029",
+      "candidate_name": "Dr. Swapnil Shukla",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 40.46,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 2.92 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria met: 14 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "CAND-0021",
+      "candidate_name": "Dr. Priyanka Sharma",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 38.63,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #7 (Top 5 cutoff, Score: 38.63/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 4.92 yrs relevant experience (Academic: 4.92 yrs, Professional: 0 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 7 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "CAND-0002",
+      "candidate_name": "Anibrata Pal",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 38.21,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #8 (Top 5 cutoff, Score: 38.21/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 7.25 yrs relevant experience (Academic: 0 yrs, Professional: 7.5 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 11 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": 9,
+      "candidate_id": "CAND-0022",
+      "candidate_name": "Sanam Preet Kour",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 34.46,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #9 (Top 5 cutoff, Score: 34.46/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 4.0 yrs relevant experience (Academic: 0 yrs, Professional: 0.0 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria met: 27 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Anil Babubhai Hirpara",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 34.46,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria met: 34 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0012",
+      "candidate_name": "Isha Sharma",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 33.11,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria met: 3 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0025",
+      "candidate_name": "Kritishnu Sanyal",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 26.17,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0007",
+      "candidate_name": "Sampurna Sengupta",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 24.42,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 4.42 yrs relevant experience (Academic: 0 yrs, Professional: 4.42 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0028",
+      "candidate_name": "SUJIT SANGRAM SAHOO",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 23.54,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 2.67 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0026",
+      "candidate_name": "Snehamoy Pramanik",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 22.21,
+      "reasons": [
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0013",
+      "candidate_name": "Dr. Rakesh Bhatnagar",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 20.68,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 18.25 yrs relevant experience (Academic: 0 yrs, Professional: 20.75 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0005",
+      "candidate_name": "Nitiraj Shete",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 17.53,
+      "reasons": [
+        "Required degree 'PhD' not found. Candidate degrees: M.Sc. in Statistics, B.Sc. in Statistics, 12th STD, 10th STD",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 9.0 yrs relevant experience (Academic: 0 yrs, Professional: 9.0 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0014",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 17.53,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 5.25 yrs relevant experience (Academic: 0 yrs, Professional: 8.59 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0018",
+      "candidate_name": "Dr. Aju Aravind",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 17.53,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 16.0 yrs relevant experience (Academic: 0 yrs, Professional: 19.0 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 17.49,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0027",
+      "candidate_name": "Sourabh Pal",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 17.32,
+      "reasons": [
+        "Required degree 'PhD' not found. Candidate degrees: M.Tech, B.Tech, Diploma, 12th, 10th",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0015",
+      "candidate_name": "Dr. Akash Thakkar",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 17.2,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience met: candidate has 4.25 yrs relevant experience (Academic: 0 yrs, Professional: 4.25 yrs) [calculated_from_history] vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0030",
+      "candidate_name": "Vijay Kumar",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 15.2,
+      "reasons": [
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 3.33 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0017",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 14.24,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 1.42 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0024",
+      "candidate_name": "Dr. Abhisek Ghosal",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 13.53,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "No specialization requirement",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 4.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 7 years vs required 3"
+      ]
+    }
+  ]
+}

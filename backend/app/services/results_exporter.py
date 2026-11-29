@@ -180,17 +180,18 @@ class ResultsExporter:
                     if total_exp == 0.0 and isinstance(cand_exp, dict) and cand_exp.get("explicitly_mentioned_years"):
                         total_exp = cand_exp["explicitly_mentioned_years"]
 
+            exp_dict_meta = cand_exp if isinstance(cand_exp, dict) else {}
             exp_data["experience_classifications_by_candidate"].append({
                 "candidate_id": cand.get("candidate_id"),
                 "candidate_name": p_info.get("full_name"),
                 "total_academic_experience_years": round(total_acad_years, 2),
                 "total_industry_experience_years": round(total_ind_years, 2),
                 "total_experience_years": round(total_exp, 2),
-                "explicitly_mentioned_years": exp.get("explicitly_mentioned_years"),
-                "calculated_total_years": exp.get("calculated_total_years"),
-                "calculation_basis": exp.get("calculation_basis", "calculated_from_history"),
-                "experience_status": exp.get("experience_status", "available"),
-                "discrepancy_note": exp.get("discrepancy_note"),
+                "explicitly_mentioned_years": exp_dict_meta.get("explicitly_mentioned_years"),
+                "calculated_total_years": exp_dict_meta.get("calculated_total_years"),
+                "calculation_basis": exp_dict_meta.get("calculation_basis", "calculated_from_history"),
+                "experience_status": exp_dict_meta.get("experience_status", "available"),
+                "discrepancy_note": exp_dict_meta.get("discrepancy_note"),
                 "academic_experience_score": shortlisting.get("academic_experience_score"),
                 "industry_experience_score": shortlisting.get("industry_experience_score"),
                 "academic_experiences": acad_list,
