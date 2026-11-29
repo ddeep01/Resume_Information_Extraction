@@ -108,6 +108,9 @@ function setupNavigation() {
     const btnViewFailed = document.getElementById('btn-view-failed');
     if (btnViewFailed) btnViewFailed.addEventListener('click', openFailedCandidatesModal);
 
+    const btnDownloadReport = document.getElementById('btn-download-report');
+    if (btnDownloadReport) btnDownloadReport.addEventListener('click', downloadSessionReport);
+
     const btnCloseFailedModal = document.getElementById('btn-close-failed-modal');
     if (btnCloseFailedModal) btnCloseFailedModal.addEventListener('click', closeFailedModal);
 
@@ -776,6 +779,11 @@ async function openFailedCandidatesModal() {
 
 function closeFailedModal() {
     document.getElementById('modal-failed-candidates').classList.add('hidden');
+}
+
+function downloadSessionReport() {
+    if (!currentSessionId) return;
+    window.location.href = `${API_BASE}/sessions/${currentSessionId}/report?format=csv`;
 }
 
 // --------------------------------------------------------------------------

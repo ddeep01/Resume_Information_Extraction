@@ -1,0 +1,1927 @@
+{
+  "session_id": "SES-2026-0003",
+  "total_candidates": 30,
+  "university_classifications_by_candidate": [
+    {
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Bhumika Shah",
+      "education_degrees": [
+        {
+          "degree": "PhD",
+          "specialization": "An Innovative Framework for Remote Database Experimentation",
+          "institution": "Gujarat University, Department of Computer Science",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2020"
+        },
+        {
+          "degree": "MCA",
+          "specialization": null,
+          "institution": "IGNOU (Indira Gandhi National Open University), Computer Science",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2007"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Arghya Maity",
+      "education_degrees": [
+        {
+          "degree": "Postdoc.",
+          "specialization": "Quantum Information Theory",
+          "institution": "Harish-Chandra Research Institute (HRI), QIC Group",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2021-至今"
+        },
+        {
+          "degree": "Ph.D.",
+          "specialization": "Theoretical Physics, Soft Condensed Matter",
+          "institution": "BITS-Pilani",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2014-2020"
+        },
+        {
+          "degree": "M.Sc.",
+          "specialization": "Physics",
+          "institution": "Sambalpur University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "B.Sc. (Hons.)",
+          "specialization": "Physics, Mathematics (General), Chemistry (General)",
+          "institution": "Vidyasagar University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2010"
+        },
+        {
+          "degree": "10th",
+          "specialization": "Pure Science",
+          "institution": "W.B.B.S.E.",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2004"
+        },
+        {
+          "degree": "Postdoc.",
+          "specialization": null,
+          "institution": "IIT-Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2021"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": null,
+          "institution": "Vidyasagar University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2010"
+        },
+        {
+          "degree": "(12th)",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Project Fellow (JRF and SRF)",
+          "institution": "Department of Science & Technology (DST), INDIA, at BITS-Pilani",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.0
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT-Bombay, with Prof. Ranjith Padinhateeri",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.0
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "BITS-Pilani, Pilani Campus, Department of Physics",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 5.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0023",
+      "candidate_name": "Dr. B. S. Ratanpal",
+      "education_degrees": [
+        {
+          "degree": "Ph.D",
+          "specialization": "Applied Mathematics",
+          "institution": "The Maharaja Sayajirao University of Baroda",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "M. Sc.",
+          "specialization": "Applied Mathematics",
+          "institution": "The Maharaja Sayajirao University of Baroda",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "B. Sc.",
+          "specialization": "Mathematics",
+          "institution": "The Maharaja Sayajirao University of Baroda",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "1. Ph.D in Applied Mathematics from The Maharaja Sayajirao University of Baroda",
+          "specialization": "Applied Mathematics from The Maharaja Sayajirao University of Baroda",
+          "institution": "2. M. Sc. (Applied Mathematics) from The Maharaja Sayajirao University of Baroda with First",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "2. M. Sc. (Applied Mathematics) from The Maharaja Sayajirao University of Baroda with First",
+          "specialization": null,
+          "institution": "3. B. Sc. (Mathematics) from The Maharaja Sayajirao University of Baroda with Second Class",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "3. B. Sc. (Mathematics) from The Maharaja Sayajirao University of Baroda with Second Class",
+          "specialization": null,
+          "institution": "2. M. Sc. (Applied Mathematics) from The Maharaja Sayajirao University of Baroda with First",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Temporary Teaching Assistant",
+          "institution": "Department of Applied Mathematics, Faculty of Technology & Engineering, The Maharaja Sayajirao University of Baroda",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 4.67
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0019",
+      "candidate_name": "Dr. Lokendra Chouhan",
+      "education_degrees": [
+        {
+          "degree": "PhD",
+          "specialization": "Molecular Communication",
+          "institution": "Visvesvaraya National Institute of Technology, Nagpur",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2020"
+        },
+        {
+          "degree": "Master of Engineering",
+          "specialization": "Digital Communication",
+          "institution": "Institute of Engineering, DAVV, Indore",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2015"
+        },
+        {
+          "degree": "Bachelor of Engineering",
+          "specialization": "Electronics and Communication Engineering",
+          "institution": "Medicaps Institute of Technology and Management (RGTU, Bhopal), Indore",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2008"
+        },
+        {
+          "degree": "Higher Secondary",
+          "specialization": "Physics, Chemistry and Maths",
+          "institution": "Govt Higher Secondary School, MP Board, Satwas, Dewas",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2003"
+        },
+        {
+          "degree": "10th",
+          "specialization": null,
+          "institution": "New Diamond Higher Secondary School, MP Board, Satwas, Dewas",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2001"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Postdoctoral Research Fellow",
+          "institution": "King Abdullah University of Science and Technology, Thuwal, KSA",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 1.42
+        },
+        {
+          "designation": "Senior Research Fellow",
+          "institution": "Indian Institute of Technology, Indore",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.83
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "Visvesvaraya National Institute of Technology, Nagpur",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 3.25
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0020",
+      "candidate_name": "Priya Ranjan Sahoo",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Chemistry",
+          "institution": "University of Delhi",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "Nov. 2018"
+        },
+        {
+          "degree": "M.Sc.",
+          "specialization": "Organic Chemistry",
+          "institution": "University of Delhi",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "May. 2013"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": "Chemistry (Honors)",
+          "institution": "Utkal University Bhubaneswar",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "May. 2011"
+        },
+        {
+          "degree": "Ph.D. in Chemistry, University of Delhi Delhi, IN Nov. 2018",
+          "specialization": "Chemistry",
+          "institution": "M.Sc. in Organic Chemistry, University of Delhi Delhi, IN May. 2013",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "M.Sc. in Organic Chemistry, University of Delhi Delhi, IN May. 2013",
+          "specialization": "Organic Chemistry",
+          "institution": "Ph.D. in Chemistry, University of Delhi Delhi, IN Nov. 2018",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "B.Sc. in Chemistry (Honors), Utkal University Bhubaneswar, IN May. 2011",
+          "specialization": "Chemistry",
+          "institution": "M.Sc. in Organic Chemistry, University of Delhi Delhi, IN May. 2013",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "Postdoctoral Fellowship, University at Buffalo New York, US 2021-Present",
+          "specialization": null,
+          "institution": "B.Sc. in Chemistry (Honors), Utkal University Bhubaneswar, IN May. 2011",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2011"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Postdoctoral Associate",
+          "institution": "University at Buffalo New York, US",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.0
+        },
+        {
+          "designation": "Postdoctoral Fellow",
+          "institution": "Sorbonne Université Paris, FR",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.83
+        },
+        {
+          "designation": "Postdoctoral Fellow",
+          "institution": "Tohoku University Sendai, JP",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 2.42
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0016",
+      "candidate_name": "C.V.Ravi kumar",
+      "education_degrees": [
+        {
+          "degree": "Ph.D",
+          "specialization": "Wireless Communication",
+          "institution": "VIT University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": null
+        },
+        {
+          "degree": "M.Tech",
+          "specialization": "Digital Electronics & Communication Systems",
+          "institution": "JNTU, Ananthapur",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "B.Tech",
+          "specialization": "Electronics and Communications Engineering",
+          "institution": "Anna University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "Intermediate",
+          "specialization": "Science + Maths Stream",
+          "institution": "B.I.E",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": null
+        },
+        {
+          "degree": "SSC",
+          "specialization": null,
+          "institution": "SSC",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": null
+        },
+        {
+          "degree": "Ph.D",
+          "specialization": null,
+          "institution": "Board/",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "M.Tech",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "Intermediate",
+          "specialization": null,
+          "institution": "Anna University",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": null
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0021",
+      "candidate_name": "Dr. Priyanka Sharma",
+      "education_degrees": [
+        {
+          "degree": "PhD (Physics and Materials Science)",
+          "specialization": null,
+          "institution": "Jaypee University of Information Technology, Solan, H.P.",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "M.Sc. (Physics)",
+          "specialization": null,
+          "institution": "Guru Nanak Girls college, Ludhiana, Punjab University, Chandigarh",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": "Physics, Chemistry, Mathematics",
+          "institution": "Govt. College for Girls, Ludhiana, Punjab University, Chandigarh",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016"
+        },
+        {
+          "degree": "Senior Secondary (12th)",
+          "specialization": null,
+          "institution": "Indian Public Sen. Sec. School, Ludhiana",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "Matric (10th)",
+          "specialization": null,
+          "institution": "Indian Public Sen. Sec. School, Ludhiana",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2011"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Teaching Assistant",
+          "institution": "Jaypee University of Information Technology, Solan, H.P.",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 4.92
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "candidate_name": "Anibrata Pal",
+      "education_degrees": [
+        {
+          "degree": "PhD (Pursuing)",
+          "specialization": "Functionally Graded Concrete",
+          "institution": "Department of Civil Engineering, Kalinga Institute of Industrial Technology, Bhubaneswar",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "January 2021 - August 2025"
+        },
+        {
+          "degree": "M.Tech",
+          "specialization": "Structural Engineering",
+          "institution": "Department of Civil Engineering, Kalinga Institute of Industrial Technology, Bhubaneswar",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016 (84.30%)"
+        },
+        {
+          "degree": "B.Tech",
+          "specialization": null,
+          "institution": "Department of Civil Engineering, Camellia School of Engineering Technology, West Bengal University of Technology, Kolkata",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2014 (70.00%)"
+        },
+        {
+          "degree": "10+2 th",
+          "specialization": null,
+          "institution": "Krishnath College School, Berhampore",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2010 (70.00%)"
+        },
+        {
+          "degree": "10th",
+          "specialization": null,
+          "institution": "Krishnath College School, Berhampore",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2008 (78.00%)"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0022",
+      "candidate_name": "Sanam Preet Kour",
+      "education_degrees": [
+        {
+          "degree": "Ph.D., Statistics (Pursuing)",
+          "specialization": null,
+          "institution": "University of Jammu",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2021 - Present"
+        },
+        {
+          "degree": "M.Phil. Statistics",
+          "specialization": null,
+          "institution": "University of Jammu",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2019 - 2021"
+        },
+        {
+          "degree": "M.Sc. Statistics",
+          "specialization": null,
+          "institution": "University of Jammu",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2017 - 2019"
+        },
+        {
+          "degree": "B.Sc. with Statistics",
+          "specialization": null,
+          "institution": "GCW Gandhi Nagar, Jammu",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2014 - 2017"
+        },
+        {
+          "degree": "Senior Secondary",
+          "specialization": null,
+          "institution": "JK Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2014"
+        },
+        {
+          "degree": "Secondary",
+          "specialization": null,
+          "institution": "JK Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2012"
+        },
+        {
+          "degree": "MS Excel, Word, Powerpoint.",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "Ph.D., Statistics (Pursuing) - University of Jammu",
+          "specialization": null,
+          "institution": "M.Phil. Statistics - University of Jammu (A-Grade)",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2021"
+        },
+        {
+          "degree": "B.Sc. with Statistics - GCW Gandhi Nagar, Jammu",
+          "specialization": null,
+          "institution": "M.Sc. Statistics - University of Jammu",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2017"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Anil Babubhai Hirpara",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Physics",
+          "institution": "Department of Physics, Sardar Patel University, Vallabh Vidyanagar",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "M.Sc.",
+          "specialization": "Physics",
+          "institution": "Shri Alpesh N Patel Post Graduate Institute of Science and Research, Anand",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2017"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": "Physics",
+          "institution": "Navyug Science College, Surat",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2015"
+        },
+        {
+          "degree": "H.S.C.",
+          "specialization": null,
+          "institution": "K. K. Parekh & Maheta R P Vidyalay High School, Amreli",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2012"
+        },
+        {
+          "degree": "S.S.C.",
+          "specialization": null,
+          "institution": "Shri Madhyamik Shala, Nariyeli-moli",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2010"
+        },
+        {
+          "degree": "Assisted in M.Sc. Semester (1 & 2) Laboratory courses at Department of Physics, Sardar Patel University, Vallabh Vidyanagar",
+          "specialization": null,
+          "institution": "Department of Physics, Sardar Patel University, Vallabh Vidyanagar",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2020-06-30"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Rakesh Ranjan",
+      "education_degrees": [
+        {
+          "degree": "Doctor of Philosophy (Ph.D)",
+          "specialization": "Communication and Signal Processing",
+          "institution": "Indian Institute of Technology (IIT), Dhanbad, India",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2019 - 2024"
+        },
+        {
+          "degree": "Master of Technology (M.Tech.)",
+          "specialization": "Communication and Signal Processing",
+          "institution": "Indian Institute of Technology (IIT), Dhanbad, India",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2017 - 2019"
+        },
+        {
+          "degree": "Bachelor of Technology",
+          "specialization": "Electronics and Communication Engineering",
+          "institution": "The University of Burdwan, Burdwan, West Bengal, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009 - 2013"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "candidate_name": "Nitiraj Shete",
+      "education_degrees": [
+        {
+          "degree": "M.Sc. in Statistics",
+          "specialization": null,
+          "institution": "Sardar Patel University, Anand Gujarat",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2010"
+        },
+        {
+          "degree": "B.Sc. in Statistics",
+          "specialization": null,
+          "institution": "Shivaji University Kolhapur, Maharashtra",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2008"
+        },
+        {
+          "degree": "12th STD",
+          "specialization": null,
+          "institution": "Maharashtra Board in Science Stream",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2005"
+        },
+        {
+          "degree": "10th STD",
+          "specialization": null,
+          "institution": "Maharashtra Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2003"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "education_degrees": [
+        {
+          "degree": "Doctor of Philosophy",
+          "specialization": "Development of Fault Diagnostic Strategies for Electric Vehicle Motor",
+          "institution": "Indian Institute of Technology Delhi, Hauz Khas, New Delhi, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2020-2024"
+        },
+        {
+          "degree": "Master of Engineering in Instrumentation and Control",
+          "specialization": "Condition Monitoring of Rolling Element Bearing in Induction Motor using Thermal Imaging",
+          "institution": "National Institute of Technical Teachers Training and Research (NITTTR), Chandigarh, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016-2018"
+        },
+        {
+          "degree": "Bachelor of Technology in Electrical and Electronics Engineering",
+          "specialization": null,
+          "institution": "Uttarakhand Technical University (UTU), Dehradun, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2012-2015"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Post-doctoral Fellow",
+          "institution": "Department of Data and Systems Engineering at the University of Hong Kong, Hong Kong",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.0
+        },
+        {
+          "designation": "Junior Research Fellow",
+          "institution": "Centre for Automotive Research and Tribology, Indian Institute of Technology Delhi, Hauz Khas, New Delhi, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "candidate_name": "Sampurna Sengupta",
+      "education_degrees": [
+        {
+          "degree": "Ph.D. in Mathematics",
+          "specialization": "Mathematical Modeling",
+          "institution": "Indian Institute of Engineering Science and Technology, Shibpur, West Bengal, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016-2020"
+        },
+        {
+          "degree": "Master of Science in Applied Mathematics",
+          "specialization": null,
+          "institution": "South Asian University, New Delhi, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2013-2015"
+        },
+        {
+          "degree": "Bachelor of Science with Honours in Mathematics",
+          "specialization": null,
+          "institution": "University of Calcutta, West Bengal, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009-2013"
+        },
+        {
+          "degree": "Higher Secondary (12th) in Science",
+          "specialization": null,
+          "institution": "West Bengal Council of Higher Secondary Education, West Bengal, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2008-2009"
+        },
+        {
+          "degree": "Secondary (10th)",
+          "specialization": null,
+          "institution": "West Bengal Board of Secondary Education, West Bengal, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006-2007"
+        },
+        {
+          "degree": "Ph.D. in Mathematics",
+          "specialization": "Mathematics",
+          "institution": "Indian Institute of Engineering Science and",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "Higher Secondary (12th) in Science",
+          "specialization": "Science",
+          "institution": "Unknown",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0008",
+      "candidate_name": "Aakash Choudhary",
+      "education_degrees": [
+        {
+          "degree": "Master of Science",
+          "specialization": "Mathematics and Computing",
+          "institution": "Indian Institute of Technology (IIT) Guwahati, Assam, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "July 2016 - June 2018"
+        },
+        {
+          "degree": "Bachelor of Science (Honours)",
+          "specialization": "Mathematics",
+          "institution": "Deshbandhu College, University of Delhi, New Delhi, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "July 2013 - May 2016"
+        },
+        {
+          "degree": "Senior Secondary",
+          "specialization": null,
+          "institution": "S.B.N Public School, CBSE Board, Ghaziabad, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "Secondary School Examination",
+          "specialization": null,
+          "institution": "Aum Sun Public School, CBSE Board, Ghaziabad, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2011"
+        },
+        {
+          "degree": "Master of Science, Mathematics and Computing.",
+          "specialization": null,
+          "institution": "Indian Institute of Technology (IIT) Guwahati",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "Bachelor of Science (Honours), Mathematics.",
+          "specialization": null,
+          "institution": "Deshbandhu College, University of Delhi",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "Secondary School Examination",
+          "specialization": null,
+          "institution": "Aum Sun Public School, CBSE Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Research Scholar (Senior)",
+          "institution": "Department of Mathematics, IIT Delhi",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 3.25
+        },
+        {
+          "designation": "Research Scholar (Junior)",
+          "institution": "Department of Mathematics, IIT Delhi",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 2.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0010",
+      "candidate_name": "Dr. Chandan Patra",
+      "education_degrees": [
+        {
+          "degree": "Post Doctoral Research Associate",
+          "specialization": null,
+          "institution": "S. N. Bose National Centre for Basic Sciences, Kolkata",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "Ph.D.",
+          "specialization": "Unconventional Superconducting Properties of Layered Chalcogenides",
+          "institution": "Indian Institute of Science Education and Research Bhopal (IISER Bhopal)",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "M.S.",
+          "specialization": null,
+          "institution": "Indian Institution of Science Education and Research Bhopal (IISER Bhopal)",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2019"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": null,
+          "institution": "Vidyasagar University (Midnapore College)",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016"
+        },
+        {
+          "degree": "Higher Secondary(10+2)",
+          "specialization": null,
+          "institution": "West Bengal Council of Higher Secondary Education",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "Secondary (10)",
+          "specialization": null,
+          "institution": "West Bengal Council of Secondary Education",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2011"
+        },
+        {
+          "degree": "- Post Doctoral Research Associate, S. N. Bose National Centre for Basic Sciences, Joined on",
+          "specialization": null,
+          "institution": "submitted to the Indian Institute of Science Education and Research Bhopal (IISER Bhopal), completed on 28th December 2023",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "- M.S. in Physics, Indian Institution of Science Education and Research Bhopal (IISER Bhopal),",
+          "specialization": "Physics",
+          "institution": "submitted to the Indian Institute of Science Education and Research Bhopal (IISER Bhopal), completed on 28th December 2023",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "- B.Sc. in Physics, Vidyasagar University (Midnapore College), 2013-2016, achieved 70.60%.",
+          "specialization": "Physics",
+          "institution": "submitted to the Indian Institute of Science Education and Research Bhopal (IISER Bhopal), completed on 28th December 2023",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "- Higher Secondary(10+2), West Bengal Council of Higher Secondary Education, 2011-2013,",
+          "specialization": null,
+          "institution": "B.Sc. in Physics, Vidyasagar University (Midnapore College), 2013-2016, achieved 70.60%",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2019"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IISER Bhopal, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 3.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0011",
+      "candidate_name": "Ashish Kumar Soni",
+      "education_degrees": [
+        {
+          "degree": "PhD-CSE(P)",
+          "specialization": null,
+          "institution": "VNIT, NAGPUR",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "M.E (Software Engineering)",
+          "specialization": null,
+          "institution": "IET, DAVV, INDORE",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2015-2018"
+        },
+        {
+          "degree": "Bachelor of Engineering (CSE)",
+          "specialization": null,
+          "institution": "Shree Institute of science & technology, Bhopal",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2006-2010"
+        },
+        {
+          "degree": "Higher Secondary School",
+          "specialization": null,
+          "institution": "School for excellence Seoni (M.P)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006"
+        },
+        {
+          "degree": "High School",
+          "specialization": null,
+          "institution": "School for excellence Seoni (M.P)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2004"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0012",
+      "candidate_name": "Isha Sharma",
+      "education_degrees": [
+        {
+          "degree": "PhD",
+          "specialization": "Physics",
+          "institution": "Indian Institute of Technology Kharagpur, West Bengal, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018-2024"
+        },
+        {
+          "degree": "Masters of Science",
+          "specialization": "Physics",
+          "institution": "Indian Institute of Technology Kharagpur, West Bengal, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016-2018"
+        },
+        {
+          "degree": "Bachelor of Science",
+          "specialization": "Physics",
+          "institution": "Miranda House, Delhi University, Delhi, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2013-2016"
+        },
+        {
+          "degree": "Class 12",
+          "specialization": null,
+          "institution": "D.A.V. Public School, Mahendragarh, Haryana, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "Class 10",
+          "specialization": null,
+          "institution": "D.A.V. Public School, Mahendragarh, Haryana, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2011"
+        },
+        {
+          "degree": "PhD Student",
+          "specialization": null,
+          "institution": "Indian Institute of Technology Kharagpur, West Bengal, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2024"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0013",
+      "candidate_name": "Dr. Rakesh Bhatnagar",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Computer Science",
+          "institution": "Hemchandracharya North Gujarat University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2017"
+        },
+        {
+          "degree": "M.Tech.",
+          "specialization": "CS",
+          "institution": "Rajasthan Vidyapeeth University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2006"
+        },
+        {
+          "degree": "M.C.A.",
+          "specialization": null,
+          "institution": "Gujarat University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2002"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": "Electronics",
+          "institution": "Gujarat University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": null
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0014",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Geomatics",
+          "institution": "Nirma University, Ahmedabad, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018-2022"
+        },
+        {
+          "degree": "M.Tech.",
+          "specialization": "Geomatics",
+          "institution": "CEPT University, Ahmedabad, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2015-2017"
+        },
+        {
+          "degree": "B.E.",
+          "specialization": "Electronics and Communication",
+          "institution": "Silver Oak University, Ahmedabad, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2010-2015"
+        },
+        {
+          "degree": "Nirma University, Ahmedabad, India | Ph.D. in Geomatics",
+          "specialization": "Geomatics",
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2022"
+        },
+        {
+          "degree": null,
+          "specialization": "Geomatics",
+          "institution": "Nirma University, Ahmedabad, India | Ph.D. in Geomatics",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2022"
+        },
+        {
+          "degree": "Silver Oak University, Ahmedabad, India | B.E. in Electronics and Communication 2010-2015",
+          "specialization": "Electronics and Communication",
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2017"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0015",
+      "candidate_name": "Dr. Akash Thakkar",
+      "education_degrees": [
+        {
+          "degree": "Ph.D. (Applied Mathematical Science)",
+          "specialization": "Cryptography and Blockchain Technology",
+          "institution": "School of Emerging Science and Technology, Gujarat University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "May 2024"
+        },
+        {
+          "degree": "M.Sc. (Mathematics)",
+          "specialization": null,
+          "institution": "STRENGTHS\nNationality: Indian\nDate of Birth: 06th Oct, 1998",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2020-2024"
+        },
+        {
+          "degree": "B.Sc. (Mathematics)",
+          "specialization": null,
+          "institution": "Bhavan's Sheth R. A. College of Science, Gujarat University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2015-2018"
+        },
+        {
+          "degree": "HSC",
+          "specialization": null,
+          "institution": "Prakash High School, Gujarat",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2015"
+        },
+        {
+          "degree": "SSC",
+          "specialization": null,
+          "institution": "Prakash High School, Gujarat",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "MS Office",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "B.Sc. (Mathematics)",
+          "specialization": null,
+          "institution": "Gujarat University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2020"
+        },
+        {
+          "degree": "HSC",
+          "specialization": null,
+          "institution": "Bhavan's Sheth R. A. College of Science",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2018"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0017",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "education_degrees": [
+        {
+          "degree": "Ph.D. in Computer Science Engineering",
+          "specialization": null,
+          "institution": "Amity School of Engineering & Technology, Raipur",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "M.Tech. (Information Architecture & Software Engineering)",
+          "specialization": null,
+          "institution": "School of Computer Science and I.T., SCSIT, Indore",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2012"
+        },
+        {
+          "degree": "B.E. (Computer Science & Engineering)",
+          "specialization": null,
+          "institution": "Swami Vivekananda College of Engineering, Indore",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009"
+        },
+        {
+          "degree": "Higher Secondary",
+          "specialization": null,
+          "institution": "New Pink Flower H.S. School, Indore",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2005"
+        },
+        {
+          "degree": "High School",
+          "specialization": null,
+          "institution": "New Pink Flower H.S. School, Indore",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2003"
+        },
+        {
+          "degree": "Ph.D. in",
+          "specialization": null,
+          "institution": "Amity School of",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "M.Tech.",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "B.E.",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0018",
+      "candidate_name": "Dr. Aju Aravind",
+      "education_degrees": [
+        {
+          "degree": "Ph.D",
+          "specialization": "English, School of Letters",
+          "institution": "Mahatma Gandhi University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2005 May - 2009 Jul"
+        },
+        {
+          "degree": "B.Ed",
+          "specialization": "English Language and Literature",
+          "institution": "University College of Teacher Education | Mahatma Gandhi University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2002 Mar - 2003 May"
+        },
+        {
+          "degree": "M.A",
+          "specialization": "English Language and Literature",
+          "institution": "School of Letters | Mahatma Gandhi University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2000 Mar - 2002 May"
+        },
+        {
+          "degree": "B.A",
+          "specialization": "English Language and Literature",
+          "institution": "K E College Mannanam | Mahatma Gandhi University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "1997 Mar - 2000 Mar"
+        },
+        {
+          "degree": "Pre Degree (Physics, Chemistry, Mathematics)",
+          "specialization": null,
+          "institution": "K E College Mannanam | Mahatma Gandhi University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "1995 Jun - 1997 May"
+        },
+        {
+          "degree": "Secondary School Leaving Certificate (SSLC)",
+          "specialization": null,
+          "institution": "Department for General Education | Govt. of Kerala, D. V High School Kumaranalloor",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "1995 Mar"
+        },
+        {
+          "degree": "Higher Secondary School Teacher (Jr)",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2010 Aug"
+        },
+        {
+          "degree": "Ph.D | English, School of Letters | Mahatma Gandhi University",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009"
+        },
+        {
+          "degree": "B.Ed | English Language and Literature,",
+          "specialization": null,
+          "institution": "University College of Teacher Education | Mahatma Gandhi University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2004"
+        },
+        {
+          "degree": "Details of M.Phil and other Guidance",
+          "specialization": null,
+          "institution": "Bibhuti Mary Kachhap | Indian Institute of Technology (ISM) Dhanbad",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0024",
+      "candidate_name": "Dr. Abhisek Ghosal",
+      "education_degrees": [
+        {
+          "degree": "M.A.",
+          "specialization": "English",
+          "institution": "The University of Burdwan",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016"
+        },
+        {
+          "degree": "M.Phil.",
+          "specialization": "Interface between Crime and Globalization in Select South Asian Fictions",
+          "institution": "The University of Burdwan",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2019"
+        },
+        {
+          "degree": "Ph.D",
+          "specialization": "Critical Interventions into Energopolitics: Blue Humanities and Geocriticism of Minor Writings",
+          "institution": "IIT Kharagpur",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2022 (Awarded)"
+        },
+        {
+          "degree": "Ask Me No",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "to be a University),",
+          "specialization": null,
+          "institution": "The University Journal",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0025",
+      "candidate_name": "Kritishnu Sanyal",
+      "education_degrees": [
+        {
+          "degree": "PhD",
+          "specialization": null,
+          "institution": "Indian Institute of Technology Mandi, School of Humanities and Social Sciences (SHSS)",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2019 - Present"
+        },
+        {
+          "degree": "M.A.",
+          "specialization": "Economics",
+          "institution": "Jadavpur University, West Bengal",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018 - 2010"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": "Economics Honours, Mathematics and Statistics General",
+          "institution": "University of Calcutta, West Bengal",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2008 - 2005"
+        },
+        {
+          "degree": "Higher Secondary Examination",
+          "specialization": null,
+          "institution": "West Bengal Council of Higher Secondary Education (WBCHSE)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2003 - 2005"
+        },
+        {
+          "degree": "Madhyamik Examination",
+          "specialization": null,
+          "institution": "West Bengal Board of Secondary Education (WBBSE)",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2003"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Project Associate",
+          "institution": "Indian Institute of Technology Mandi",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.0
+        },
+        {
+          "designation": "Project Fellow in the Department of Economics",
+          "institution": "Jadavpur University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 0.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0026",
+      "candidate_name": "Snehamoy Pramanik",
+      "education_degrees": [
+        {
+          "degree": "Post Doctoral",
+          "specialization": null,
+          "institution": "Tufts University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2020 - 2021"
+        },
+        {
+          "degree": "Ph.D.",
+          "specialization": "Analysis of Shear and G-type Waves Under Influence of Point Sources and Regulated Material Interfaces",
+          "institution": "Indian Institute of Technology (Indian School of Mines)",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2015 - 2023"
+        },
+        {
+          "degree": "M.Sc.",
+          "specialization": "Mathematics and Computing",
+          "institution": "Indian Institute of Technology (Indian School of Mines)",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2013 - 2015"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": "Mathematics, Chemistry (Pass) and Physics (Pass)",
+          "institution": "West Bengal State University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2010 - 2013"
+        },
+        {
+          "degree": "HSC (10+2)",
+          "specialization": "Mathematics, Physics, Chemistry, Biology (optional), English and Bengali",
+          "institution": "West Bengal Council of Higher Secondary Education (W.B.C.H.S.E)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2008 - 2010"
+        },
+        {
+          "degree": "SSC (10)",
+          "specialization": "Mathematics, Physical science, Life science, History, Geography, English and Bengali",
+          "institution": "West Bengal Board of Secondary Education (W.B.B.S.E)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2008"
+        },
+        {
+          "degree": "Post Doctoral., Tufts University, Medford, MA,USA.",
+          "specialization": null,
+          "institution": "Ph.D., Indian Institute of Technology (Indian School of Mines), Dhanbad",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2021"
+        },
+        {
+          "degree": "Ph.D., Indian Institute of Technology (Indian School of Mines), Dhanbad.",
+          "specialization": null,
+          "institution": "M.Sc., Mathematics and Computing, Indian Institute of Technology (Indian",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "M.Sc., Mathematics and Computing, Indian Institute of Technology (Indian",
+          "specialization": null,
+          "institution": "School of Mines), Dhanbad",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2015"
+        },
+        {
+          "degree": "B.Sc., Mathematics, West Bengal State University .",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "HSC (10+2)., West Bengal Council of Higher Secondary Education (W.B.C.H.S.E)",
+          "specialization": null,
+          "institution": "Unknown",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2010"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0027",
+      "candidate_name": "Sourabh Pal",
+      "education_degrees": [
+        {
+          "degree": "M.Tech",
+          "specialization": "CSE",
+          "institution": "Galgotias University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "B.Tech",
+          "specialization": "CSE",
+          "institution": "Bhagwati Institute of Technology & Science A.K.T.U",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2022"
+        },
+        {
+          "degree": "Diploma",
+          "specialization": "CSE",
+          "institution": "Guru Tegh Bahadur Polytechnic of Institute B.T.E",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "12th",
+          "specialization": null,
+          "institution": "RamJas Sr Sec School",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2015"
+        },
+        {
+          "degree": "10th",
+          "specialization": null,
+          "institution": "Babu Ram Sr Sec School",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0028",
+      "candidate_name": "SUJIT SANGRAM SAHOO",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Information Technology",
+          "institution": "Indian Institute of Information Technology Allahabad, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018 - Present"
+        },
+        {
+          "degree": "M. Tech.",
+          "specialization": "Computer Science",
+          "institution": "National Institute of Technology Rourkela, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2014 - 2016"
+        },
+        {
+          "degree": "B. Tech.",
+          "specialization": "Information Technology",
+          "institution": "Biju Patnaik University of Technology Rourkela, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2008 - 2012"
+        },
+        {
+          "degree": "12th",
+          "specialization": null,
+          "institution": "Council of Higher Secondary Education Odisha, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006 - 2008"
+        },
+        {
+          "degree": "10th",
+          "specialization": null,
+          "institution": "Board of Secondary Education Odisha, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006"
+        },
+        {
+          "degree": "M. Tech. in Computer Science 2014 to 2016",
+          "specialization": "Computer Science",
+          "institution": "National Institute of Technology Rourkela, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2016"
+        },
+        {
+          "degree": "B. Tech. in Information Technology 2008 to 2012",
+          "specialization": "Information Technology",
+          "institution": "Biju Patnaik University of Technology Rourkela, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2012"
+        },
+        {
+          "degree": "Council of Higher Secondary Education Odisha, India",
+          "specialization": null,
+          "institution": "Biju Patnaik University of Technology Rourkela, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2012"
+        },
+        {
+          "degree": "MHRD Fellowship for Ph.D., IIIT Allahabad.",
+          "specialization": null,
+          "institution": "MHRD Fellowship for M. Tech., NIT Rourkela",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0029",
+      "candidate_name": "Dr. Swapnil Shukla",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Chemistry",
+          "institution": "Shiv Nadar University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2012-2016"
+        },
+        {
+          "degree": "M.Sc.",
+          "specialization": "Chemistry",
+          "institution": "Hindu College, University of Delhi",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009-2011"
+        },
+        {
+          "degree": "B.Sc. (Hons.)",
+          "specialization": "Chemistry",
+          "institution": "Sri Venkateswara College, University of Delhi",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009-2014"
+        },
+        {
+          "degree": "12th Class (Equivalent to A levels)",
+          "specialization": null,
+          "institution": "Central Board of Senior Secondary Education, Delhi",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2005-2006"
+        },
+        {
+          "degree": "10th Class",
+          "specialization": null,
+          "institution": "Central Board of Senior Secondary Education, Delhi",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2003-2004"
+        },
+        {
+          "degree": "Ph.D. in Chemistry",
+          "specialization": "Chemistry",
+          "institution": "Shiv Nadar University, Uttar Pradesh, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "1st Class M. Sc. in Chemistry, 68.9%",
+          "specialization": "Chemistry",
+          "institution": "Hindu college, University of Delhi, Delhi, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "1st Class B. Sc. (Hons.) in Chemistry, 81.2%",
+          "specialization": "Chemistry",
+          "institution": "Hindu college, University of Delhi, Delhi, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": null
+        },
+        {
+          "degree": "12th Class (Equivalent to A levels), 82%",
+          "specialization": null,
+          "institution": "Sri Venkateswara College, University of Delhi, Delhi, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": null
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Teaching Assistant",
+          "institution": "Shiv Nadar University, Department of Chemistry",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "duration_years": 1.92
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0030",
+      "candidate_name": "Vijay Kumar",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Statistics",
+          "institution": "Department of Mathematics, Indian Institute of Technology, Bombay",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018-2023"
+        },
+        {
+          "degree": "M.Sc.",
+          "specialization": "Applied Statistics and Informatics",
+          "institution": "Department of Mathematics, Indian Institute of Technology, Bombay",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2011-2013"
+        },
+        {
+          "degree": "B.Sc.",
+          "specialization": "Statistics and Mathematics",
+          "institution": "Department of Statistics, PPN Degree College, CSJM University, Kanpur",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2006-2009"
+        },
+        {
+          "degree": "Intermediate",
+          "specialization": "Science",
+          "institution": "UP Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2004-2005"
+        },
+        {
+          "degree": "High school",
+          "specialization": "Science",
+          "institution": "UP Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2002-2003"
+        },
+        {
+          "degree": "Ph.D. in Statistics | Department of Mathematics, Indian Institute of",
+          "specialization": "Statistics",
+          "institution": "Unknown",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "M.Sc. in Applied Statistics and Informatics | Department of",
+          "specialization": "Applied Statistics and Informatics",
+          "institution": "Mathematics, Indian Institute of Technology, Bombay Maharashtra, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "B.Sc. in Statistics and Mathematics | Department of Statistics, PPN",
+          "specialization": "Statistics and Mathematics",
+          "institution": "Mathematics, Indian Institute of Technology, Bombay Maharashtra, India",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009"
+        },
+        {
+          "degree": "Intermediate | UP Board | Science | Percentage: 75.80%",
+          "specialization": null,
+          "institution": "Degree College, CSJM University, Kanpur Uttar Pradesh, India",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2005"
+        },
+        {
+          "degree": "1. Got selected for National Board for Higher Mathematics (NBHM) Postdoctoral Fellowship, 2023(II).",
+          "specialization": null,
+          "institution": "4. Participated in the Workshop on Quantile Regression organized by IISA at IIT Bombay,2019",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2023"
+        }
+      ],
+      "academic_experience_institutions": []
+    }
+  ]
+}

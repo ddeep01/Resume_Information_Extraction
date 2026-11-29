@@ -74,22 +74,46 @@ class CandidateService:
             conn.close()
 
         if row:
-            data = {
-                "candidate_id": row["candidate_id"],
-                "source_file": row["source_file"],
-                "personal_information": {
-                    "full_name": row["full_name"],
-                    "current_designation": row["current_designation"],
-                    "email": row["email"],
-                    "phone": row["phone"]
-                },
-                "education": json.loads(row["education_json"]),
-                "publications": json.loads(row["publications_json"]),
-                "experience": json.loads(row["experience_json"]),
-                "shortlisting": json.loads(row["shortlisting_json"])
-            }
-            return CandidateSchema(**data)
+            return self._row_to_candidate(row)
         return None
+
+    def _row_to_candidate(self, row) -> CandidateSchema:
+        exp_data = json.loads(row["experience_json"])
+        total_exp = 0.0
+        if isinstance(exp_data, dict):
+            if exp_data.get("calculated_total_years") is not None:
+                total_exp = float(exp_data.get("calculated_total_years") or 0.0)
+            else:
+                acad = exp_data.get("academic", []) or []
+                prof = exp_data.get("professional", []) or exp_data.get("industry", []) or []
+                total_exp = round(
+                    sum(float(x.get("duration_years") or 0.0) for x in acad + prof if isinstance(x, dict)),
+                    2,
+                )
+                if total_exp == 0.0 and exp_data.get("explicitly_mentioned_years"):
+                    total_exp = float(exp_data["explicitly_mentioned_years"])
+        elif isinstance(exp_data, list):
+            total_exp = round(
+                sum(float(x.get("duration_years") or 0.0) for x in exp_data if isinstance(x, dict)),
+                2,
+            )
+
+        data = {
+            "candidate_id": row["candidate_id"],
+            "source_file": row["source_file"],
+            "personal_information": {
+                "full_name": row["full_name"],
+                "current_designation": row["current_designation"],
+                "email": row["email"],
+                "phone": row["phone"]
+            },
+            "education": json.loads(row["education_json"]),
+            "publications": json.loads(row["publications_json"]),
+            "experience": exp_data,
+            "total_experience": total_exp,
+            "shortlisting": json.loads(row["shortlisting_json"])
+        }
+        return CandidateSchema(**data)
 
     def get_session_candidates(
         self,
@@ -118,21 +142,7 @@ class CandidateService:
                 rows = cursor.fetchall()
                 for row in rows:
                     try:
-                        data = {
-                            "candidate_id": row["candidate_id"],
-                            "source_file": row["source_file"],
-                            "personal_information": {
-                                "full_name": row["full_name"],
-                                "current_designation": row["current_designation"],
-                                "email": row["email"],
-                                "phone": row["phone"]
-                            },
-                            "education": json.loads(row["education_json"]),
-                            "publications": json.loads(row["publications_json"]),
-                            "experience": json.loads(row["experience_json"]),
-                            "shortlisting": json.loads(row["shortlisting_json"])
-                        }
-                        candidates.append(CandidateSchema(**data))
+                        candidates.append(self._row_to_candidate(row))
                     except Exception as e:
                         logger.warning(f"Error loading candidate from DB row: {e}")
             finally:
@@ -257,15 +267,64 @@ class CandidateService:
             logger.error(f"Error loading candidates from results for session {session_id}: {e}")
             return []
 
+    def save_failed_candidate(self, session_id: str, failed_data: Dict[str, Any]):
+        cand_id = failed_data["candidate_id"]
+        filename = failed_data.get("filename", "")
+        source_file = failed_data.get("source_file") or filename
+        error_msg = failed_data.get("error", "")
+        raw_text = failed_data.get("raw_text", "")
+
+        failed_dir = settings.SESSIONS_DIR / session_id / "failed_candidates"
+        failed_dir.mkdir(parents=True, exist_ok=True)
+        (failed_dir / f"{cand_id}.json").write_text(
+            json.dumps(failed_data, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
+
+        conn = get_db_connection(settings.DB_PATH)
+        try:
+            cursor = conn.cursor()
+            cursor.execute("""
+            INSERT OR REPLACE INTO failed_candidates (
+                candidate_id, session_id, filename, source_file, error, raw_text, created_at
+            ) VALUES (?, ?, ?, ?, ?, ?, ?)
+            """, (
+                cand_id, session_id, filename, source_file, error_msg, raw_text,
+                datetime.now().isoformat()
+            ))
+            conn.commit()
+        finally:
+            conn.close()
+
     def get_failed_candidates(self, session_id: str) -> List[Dict[str, Any]]:
         failed_dir = settings.SESSIONS_DIR / session_id / "failed_candidates"
-        failed_list = []
+        failed_by_id: Dict[str, Dict[str, Any]] = {}
         if failed_dir.exists():
-            for f in failed_dir.glob("*.json"):
+            for f in sorted(failed_dir.glob("*.json")):
                 try:
                     with open(f, "r", encoding="utf-8") as file:
-                        failed_list.append(json.load(file))
+                        item = json.load(file)
+                        cid = item.get("candidate_id") or f.stem
+                        failed_by_id[cid] = item
                 except Exception as e:
                     logger.warning(f"Error reading failed candidate file {f}: {e}")
-        return failed_list
+
+        conn = get_db_connection(settings.DB_PATH)
+        try:
+            cursor = conn.cursor()
+            cursor.execute("SELECT * FROM failed_candidates WHERE session_id=? ORDER BY candidate_id", (session_id,))
+            rows = cursor.fetchall()
+            for row in rows:
+                cid = row["candidate_id"]
+                if cid not in failed_by_id:
+                    failed_by_id[cid] = {
+                        "candidate_id": cid,
+                        "filename": row["filename"],
+                        "source_file": row["source_file"] or row["filename"],
+                        "error": row["error"],
+                        "raw_text": row["raw_text"] or ""
+                    }
+        finally:
+            conn.close()
+
+        return list(failed_by_id.values())
 

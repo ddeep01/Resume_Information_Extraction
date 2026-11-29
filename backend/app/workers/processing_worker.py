@@ -118,10 +118,11 @@ def run_session_processing(session_id: str):
                     failed_data = {
                         "candidate_id": cand_id,
                         "filename": file_path.name,
+                        "source_file": str(file_path),
                         "error": reason,
                         "raw_text": raw_text
                     }
-                    (failed_dir / f"{cand_id}.json").write_text(json.dumps(failed_data, indent=2), encoding="utf-8")
+                    candidate_service.save_failed_candidate(session_id, failed_data)
                     continue
 
                 # Stage 3: LLM STRUCTURED EXTRACTION
@@ -284,10 +285,11 @@ def run_session_processing(session_id: str):
                 failed_data = {
                     "candidate_id": cand_id,
                     "filename": file_path.name,
+                    "source_file": str(file_path),
                     "error": str(e),
                     "raw_text": raw_txt
                 }
-                (failed_dir / f"{cand_id}.json").write_text(json.dumps(failed_data, indent=2), encoding="utf-8")
+                candidate_service.save_failed_candidate(session_id, failed_data)
 
         # Stage 8: RANKING AND SHORTLISTING
         log_step("-" * 70)

@@ -44,3 +44,4 @@ class SessionResponse(BaseModel):
     shortlisted_candidates: int = 0
     created_at: str
     completed_at: Optional[str] = None
+    is_demo: bool = False

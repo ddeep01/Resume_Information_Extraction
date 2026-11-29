@@ -97,7 +97,8 @@ class SessionService:
             failed_candidates=row["failed_candidates"],
             shortlisted_candidates=row["shortlisted_candidates"],
             created_at=row["created_at"],
-            completed_at=row["completed_at"]
+            completed_at=row["completed_at"],
+            is_demo=bool(row["is_demo"]) if "is_demo" in row.keys() else False
         )
 
     def sync_sessions_from_results(self):
@@ -250,6 +251,7 @@ class SessionService:
         conn = get_db_connection(settings.DB_PATH)
         try:
             cursor = conn.cursor()
+            cursor.execute("DELETE FROM failed_candidates")
             cursor.execute("DELETE FROM candidates")
             cursor.execute("DELETE FROM sessions")
             conn.commit()
@@ -272,6 +274,7 @@ class SessionService:
         conn = get_db_connection(settings.DB_PATH)
         try:
             cursor = conn.cursor()
+            cursor.execute("DELETE FROM failed_candidates WHERE session_id=?", (session_id,))
             cursor.execute("DELETE FROM candidates WHERE session_id=?", (session_id,))
             cursor.execute("DELETE FROM sessions WHERE session_id=?", (session_id,))
             deleted_count = cursor.rowcount
