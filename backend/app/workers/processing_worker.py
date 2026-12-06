@@ -56,27 +56,33 @@ def run_session_processing(session_id: str):
 
     session_dir = settings.SESSIONS_DIR / session_id
     uploaded_dir = session_dir / "uploaded"
+    uploaded_files_dir = session_dir / "uploaded_files"
     zip_files = list(uploaded_dir.glob("*.zip"))
+    individual_files = [p for p in uploaded_files_dir.iterdir() if p.is_file()] if uploaded_files_dir.exists() else []
 
-    if not zip_files:
-        log_step(f"ERROR: No zip file found in {uploaded_dir}")
+    if not zip_files and not individual_files:
+        log_step(f"ERROR: No zip file or individual resume files found for session {session_id}")
         session_service.update_session_status(session_id, "FAILED", "NO_ZIP_FOUND")
         return
 
-    zip_path = zip_files[0]
-
     try:
-        # Stage 1: ZIP EXTRACTION
-        log_step(f"--> [STAGE 1/8] Extracting ZIP Archive: {zip_path.name}")
-        session_service.update_session_status(session_id, "PROCESSING", "ZIP_EXTRACTION")
-        extracted_dir = session_dir / "extracted"
-        candidates_with_files = ZipService.extract_zip_safely(zip_path, extracted_dir)
-        
+        # Stage 1: RESUME DISCOVERY (ZIP EXTRACTION OR INDIVIDUAL FILES)
+        if zip_files:
+            zip_path = zip_files[0]
+            log_step(f"--> [STAGE 1/8] Extracting ZIP Archive: {zip_path.name}")
+            session_service.update_session_status(session_id, "PROCESSING", "ZIP_EXTRACTION")
+            extracted_dir = session_dir / "extracted"
+            candidates_with_files = ZipService.extract_zip_safely(zip_path, extracted_dir)
+        else:
+            log_step(f"--> [STAGE 1/8] Discovering {len(individual_files)} Individual Resume File(s)...")
+            session_service.update_session_status(session_id, "PROCESSING", "FILE_DISCOVERY")
+            candidates_with_files = ZipService.discover_resume_files(uploaded_files_dir)
+
         total_files = len(candidates_with_files)
         log_step(f"    Discovered {total_files} candidate resume file(s).")
 
         if total_files == 0:
-            log_step("ERROR: No valid PDF, DOCX, or TXT resume files discovered inside ZIP archive.")
+            log_step("ERROR: No valid PDF, DOCX, or TXT resume files discovered.")
             session_service.update_session_status(session_id, "FAILED", "NO_RESUMES_FOUND", total=0)
             return
 

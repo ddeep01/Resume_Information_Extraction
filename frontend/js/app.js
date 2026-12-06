@@ -10,6 +10,8 @@ const API_BASE = (window.location.protocol === 'file:' || (window.location.port 
 let currentSessionId = null;
 let currentCandidates = [];
 let statusPollInterval = null;
+let uploadMode = 'zip'; // 'zip' | 'files'
+let selectedIndividualFiles = [];
 
 // DOM Views
 const views = {
@@ -280,19 +282,139 @@ function setupWeightSliders() {
 
 function setupUploadDropzone() {
     const dropzone = document.getElementById('upload-dropzone');
-    const fileInput = document.getElementById('zip_file_input');
+    const zipInput = document.getElementById('zip_file_input');
+    const filesInput = document.getElementById('individual_files_input');
     const browseBtn = document.getElementById('btn-browse-file');
     const fileNameDiv = document.getElementById('selected-file-name');
+    const filesListDiv = document.getElementById('selected-files-list');
+    const titleEl = document.getElementById('upload-dropzone-title');
+    const subtitleEl = document.getElementById('upload-dropzone-subtitle');
+    const modeTabs = document.querySelectorAll('.upload-mode-tab');
 
-    browseBtn.addEventListener('click', () => fileInput.click());
-    dropzone.addEventListener('click', (e) => {
-        if (e.target !== browseBtn) fileInput.click();
+    const ALLOWED_EXTS = ['.pdf', '.docx', '.txt'];
+
+    const renderIndividualFiles = () => {
+        if (!filesListDiv) return;
+        if (uploadMode !== 'files' || selectedIndividualFiles.length === 0) {
+            filesListDiv.innerHTML = '';
+            filesListDiv.classList.add('hidden');
+            return;
+        }
+        filesListDiv.classList.remove('hidden');
+        filesListDiv.innerHTML = selectedIndividualFiles.map((f, idx) => `
+            <div class="selected-file-item">
+                <span><i class="fa-solid fa-file-lines text-primary"></i> <strong>${f.name}</strong> <span class="text-muted">(${(f.size / 1024).toFixed(1)} KB)</span></span>
+                <button type="button" class="selected-file-remove" data-remove-idx="${idx}" title="Remove file">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        `).join('');
+
+        filesListDiv.querySelectorAll('.selected-file-remove').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const idx = parseInt(btn.getAttribute('data-remove-idx'));
+                selectedIndividualFiles.splice(idx, 1);
+                renderIndividualFiles();
+                updateSelectionSummary();
+            });
+        });
+    };
+
+    const updateSelectionSummary = () => {
+        if (uploadMode === 'zip') {
+            if (zipInput.files && zipInput.files.length > 0) {
+                fileNameDiv.textContent = `Selected Archive: ${zipInput.files[0].name} (${(zipInput.files[0].size / 1024 / 1024).toFixed(2)} MB)`;
+                fileNameDiv.classList.remove('hidden');
+            } else {
+                fileNameDiv.classList.add('hidden');
+            }
+        } else {
+            if (selectedIndividualFiles.length > 0) {
+                const totalKB = selectedIndividualFiles.reduce((acc, f) => acc + f.size, 0) / 1024;
+                fileNameDiv.textContent = `Selected ${selectedIndividualFiles.length} resume file(s) (${(totalKB / 1024).toFixed(2)} MB total)`;
+                fileNameDiv.classList.remove('hidden');
+            } else {
+                fileNameDiv.classList.add('hidden');
+            }
+        }
+    };
+
+    const addIndividualFiles = (fileList) => {
+        let skippedDuplicates = 0;
+        let skippedInvalid = 0;
+
+        Array.from(fileList).forEach(file => {
+            const lowerName = file.name.toLowerCase();
+            const hasValidExt = ALLOWED_EXTS.some(ext => lowerName.endsWith(ext));
+            if (!hasValidExt || file.size === 0) {
+                skippedInvalid++;
+                return;
+            }
+            const isDup = selectedIndividualFiles.some(
+                existing => existing.name === file.name && existing.size === file.size && existing.lastModified === file.lastModified
+            );
+            if (isDup) {
+                skippedDuplicates++;
+                return;
+            }
+            selectedIndividualFiles.push(file);
+        });
+
+        if (skippedInvalid > 0) {
+            showToast(`${skippedInvalid} file(s) skipped (only non-empty .pdf, .docx, .txt supported)`, "error");
+        }
+        if (skippedDuplicates > 0) {
+            showToast(`${skippedDuplicates} duplicate file(s) skipped`, "info");
+        }
+        renderIndividualFiles();
+        updateSelectionSummary();
+    };
+
+    const setUploadMode = (mode) => {
+        uploadMode = mode;
+        modeTabs.forEach(tab => {
+            tab.classList.toggle('active', tab.getAttribute('data-upload-mode') === mode);
+        });
+        if (mode === 'zip') {
+            titleEl.textContent = 'Drag & drop candidate resumes ZIP archive here';
+            subtitleEl.textContent = 'Supports .ZIP archive containing PDF, DOCX, or TXT resumes';
+        } else {
+            titleEl.textContent = 'Drag & drop single or multiple resume files here';
+            subtitleEl.textContent = 'Supports .PDF, .DOCX, or .TXT files (select 1 or more)';
+        }
+        renderIndividualFiles();
+        updateSelectionSummary();
+    };
+
+    modeTabs.forEach(tab => {
+        tab.addEventListener('click', () => setUploadMode(tab.getAttribute('data-upload-mode')));
     });
 
-    fileInput.addEventListener('change', () => {
-        if (fileInput.files.length > 0) {
-            fileNameDiv.textContent = `Selected Archive: ${fileInput.files[0].name} (${(fileInput.files[0].size / 1024 / 1024).toFixed(2)} MB)`;
-            fileNameDiv.classList.remove('hidden');
+    const openPicker = () => {
+        if (uploadMode === 'zip') {
+            zipInput.click();
+        } else {
+            filesInput.click();
+        }
+    };
+
+    browseBtn.addEventListener('click', openPicker);
+    dropzone.addEventListener('click', (e) => {
+        if (e.target !== browseBtn && !browseBtn.contains(e.target)) openPicker();
+    });
+
+    zipInput.addEventListener('change', () => {
+        if (zipInput.files.length > 0 && !zipInput.files[0].name.toLowerCase().endsWith('.zip')) {
+            showToast("Please select a valid .zip archive", "error");
+            zipInput.value = '';
+        }
+        updateSelectionSummary();
+    });
+
+    filesInput.addEventListener('change', () => {
+        if (filesInput.files.length > 0) {
+            addIndividualFiles(filesInput.files);
+            filesInput.value = '';
         }
     });
 
@@ -312,11 +434,40 @@ function setupUploadDropzone() {
 
     dropzone.addEventListener('drop', (e) => {
         const dt = e.dataTransfer;
-        if (dt.files.length > 0) {
-            fileInput.files = dt.files;
-            fileNameDiv.textContent = `Selected Archive: ${dt.files[0].name} (${(dt.files[0].size / 1024 / 1024).toFixed(2)} MB)`;
-            fileNameDiv.classList.remove('hidden');
+        if (!dt.files || dt.files.length === 0) return;
+        if (uploadMode === 'zip') {
+            if (!dt.files[0].name.toLowerCase().endsWith('.zip')) {
+                showToast("ZIP mode requires a .zip file (switch to Individual Resumes for PDF/DOCX/TXT)", "error");
+                return;
+            }
+            zipInput.files = dt.files;
+            updateSelectionSummary();
+        } else {
+            addIndividualFiles(dt.files);
         }
+    });
+}
+
+function uploadFormDataWithProgress(url, formData, onProgress) {
+    return new Promise((resolve, reject) => {
+        const xhr = new XMLHttpRequest();
+        xhr.open('POST', url, true);
+        xhr.upload.onprogress = (e) => {
+            if (e.lengthComputable && typeof onProgress === 'function') {
+                onProgress(Math.round((e.loaded / e.total) * 100));
+            }
+        };
+        xhr.onload = () => {
+            let data = {};
+            try { data = JSON.parse(xhr.responseText || '{}'); } catch (_) {}
+            if (xhr.status >= 200 && xhr.status < 300) {
+                resolve(data);
+            } else {
+                reject(new Error(data.detail || `Upload failed (${xhr.status})`));
+            }
+        };
+        xhr.onerror = () => reject(new Error("Network error during file upload"));
+        xhr.send(formData);
     });
 }
 
@@ -335,15 +486,24 @@ function setupFormSubmission() {
             return;
         }
 
-        const fileInput = document.getElementById('zip_file_input');
-        if (!fileInput.files || fileInput.files.length === 0) {
+        const zipInput = document.getElementById('zip_file_input');
+        if (uploadMode === 'zip' && (!zipInput.files || zipInput.files.length === 0)) {
             showToast("Please select a ZIP file containing candidate resumes", "error");
+            return;
+        }
+        if (uploadMode === 'files' && selectedIndividualFiles.length === 0) {
+            showToast("Please select at least one resume file (.pdf, .docx, or .txt)", "error");
             return;
         }
 
         const btnSubmit = document.getElementById('btn-submit-session');
+        const progressWrap = document.getElementById('upload-progress-wrap');
+        const progressFill = document.getElementById('upload-progress-fill');
+        const progressPct = document.getElementById('upload-progress-pct');
+        const progressLabel = document.getElementById('upload-progress-label');
+
         btnSubmit.disabled = true;
-        btnSubmit.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Creating Session & Uploading Archive...`;
+        btnSubmit.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> Creating Session & Uploading...`;
 
         try {
             // 1. Create Session
@@ -376,18 +536,30 @@ function setupFormSubmission() {
             const sessionData = await createRes.json();
             currentSessionId = sessionData.session_id;
 
-            // 2. Upload ZIP
+            // 2. Upload Resumes (ZIP or Individual Files) with Upload Progress
             const formData = new FormData();
-            formData.append('file', fileInput.files[0]);
-
-            const uploadRes = await fetch(`${API_BASE}/sessions/${currentSessionId}/upload`, {
-                method: 'POST',
-                body: formData
-            });
-            if (!uploadRes.ok) {
-                const errData = await uploadRes.json().catch(() => ({}));
-                throw new Error(errData.detail || "Failed to upload ZIP archive");
+            let uploadUrl = `${API_BASE}/sessions/${currentSessionId}/upload`;
+            if (uploadMode === 'zip') {
+                formData.append('file', zipInput.files[0]);
+                progressLabel.textContent = `Uploading ${zipInput.files[0].name}...`;
+            } else {
+                uploadUrl = `${API_BASE}/sessions/${currentSessionId}/upload_files`;
+                selectedIndividualFiles.forEach(file => formData.append('files', file));
+                progressLabel.textContent = `Uploading ${selectedIndividualFiles.length} resume file(s)...`;
             }
+
+            if (progressWrap) {
+                progressWrap.classList.remove('hidden');
+                progressFill.style.width = '0%';
+                progressPct.textContent = '0%';
+            }
+
+            await uploadFormDataWithProgress(uploadUrl, formData, (pct) => {
+                if (progressWrap) {
+                    progressFill.style.width = `${pct}%`;
+                    progressPct.textContent = `${pct}%`;
+                }
+            });
 
             // 3. Trigger Start Processing
             const startRes = await fetch(`${API_BASE}/sessions/${currentSessionId}/start`, {
@@ -401,6 +573,9 @@ function setupFormSubmission() {
             showToast(`Session ${currentSessionId} created! Processing started.`, "success");
             btnSubmit.disabled = false;
             btnSubmit.innerHTML = `<i class="fa-solid fa-play"></i> Create Selection Session & Start Processing`;
+            if (progressWrap) progressWrap.classList.add('hidden');
+            selectedIndividualFiles = [];
+            zipInput.value = '';
 
             // Transition to Processing View
             startProcessingMonitor(currentSessionId);
@@ -411,6 +586,7 @@ function setupFormSubmission() {
                 msg = "Browser blocked local file request. Please access the portal at http://localhost:8000";
             }
             showToast("Error creating session: " + msg, "error");
+            if (progressWrap) progressWrap.classList.add('hidden');
             btnSubmit.disabled = false;
             btnSubmit.innerHTML = `<i class="fa-solid fa-play"></i> Create Selection Session & Start Processing`;
         }

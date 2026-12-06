@@ -105,7 +105,7 @@ e:/LLM_Based_Extraction/
 
 Each resume batch progresses through 10 stages:
 
-1. **ZIP Extraction**: Safely unpacks uploaded ZIP file with path-traversal protection.
+1. **Resume Ingestion (ZIP or Individual Files)**: Safely unpacks uploaded ZIP archives (with ZipSlip path-traversal protection) or accepts single/multiple individual `.pdf`, `.docx`, and `.txt` files directly (with extension/size validation and SHA-256 duplicate detection).
 2. **Text Extraction**: Converts PDF (PyMuPDF -> PDFMiner -> OCR fallback) and DOCX files into raw text.
 3. **Text Cleaning**: Normalizes Unicode NFKC, removes control characters, fixes hyphenated word linebreaks, and normalizes space/bullet symbols.
 4. **LLM Structured Extraction**: Passes cleaned text to LLM to extract JSON matching Pydantic schema (Personal info, Education, Publications, Experience).
@@ -273,6 +273,7 @@ tests/test_shortlisting.py::test_scoring_and_ranking PASSED              [100%]
 | `GET` | `/api/sessions` | List all recruitment sessions |
 | `GET` | `/api/sessions/{session_id}` | Get session details & configuration |
 | `POST` | `/api/sessions/{session_id}/upload` | Upload resumes ZIP archive |
+| `POST` | `/api/sessions/{session_id}/upload_files` | Upload single or multiple individual resume files (`.pdf`, `.docx`, `.txt`) |
 | `POST` | `/api/sessions/{session_id}/start` | Start asynchronous resume processing |
 | `GET` | `/api/sessions/{session_id}/status` | Get real-time processing stage & progress |
 | `GET` | `/api/sessions/{session_id}/candidates` | List candidates (with search, filter, sort) |

@@ -1,13 +1,17 @@
+import hashlib
 import shutil
 from pathlib import Path
 from typing import List
-from fastapi import APIRouter, HTTPException, UploadFile, File, BackgroundTasks
+from fastapi import APIRouter, HTTPException, UploadFile, File
 
 from backend.app.config import settings
 from backend.app.schemas.recruiter import CreateSessionRequest, SessionResponse
 from backend.app.schemas.results import ProcessingStatusResponse
 from backend.app.services.session_service import SessionService
+from backend.app.services.zip_service import SUPPORTED_RESUME_EXTENSIONS
 from backend.app.workers.processing_worker import start_background_processing
+
+MAX_INDIVIDUAL_FILE_BYTES = 25 * 1024 * 1024  # 25 MB per resume file
 
 router = APIRouter(prefix="/sessions", tags=["Recruitment Sessions"])
 session_service = SessionService()
@@ -46,6 +50,73 @@ def upload_resumes(session_id: str, file: UploadFile = File(...)):
     session_service.update_session_status(session_id, "UPLOADED", "ZIP_UPLOADED")
     return session_service.get_session(session_id)
 
+
+@router.post("/{session_id}/upload_files", response_model=SessionResponse)
+async def upload_individual_resumes(session_id: str, files: List[UploadFile] = File(...)):
+    """
+    Upload one or more individual resume files (.pdf, .docx, .txt) for a session.
+    Validates file types/sizes and deduplicates identical content by SHA-256 hash.
+    """
+    session = session_service.get_session(session_id)
+    if not session:
+        raise HTTPException(status_code=404, detail="Session not found")
+
+    if not files:
+        raise HTTPException(status_code=400, detail="At least one resume file must be provided")
+
+    upload_dir = settings.SESSIONS_DIR / session_id / "uploaded_files"
+    upload_dir.mkdir(parents=True, exist_ok=True)
+
+    # Track hashes of already stored files to skip exact duplicates
+    seen_hashes = set()
+    for existing_file in upload_dir.iterdir():
+        if existing_file.is_file():
+            seen_hashes.add(hashlib.sha256(existing_file.read_bytes()).hexdigest())
+
+    for upload_file in files:
+        safe_name = Path(upload_file.filename or "").name
+        if not safe_name:
+            raise HTTPException(status_code=400, detail="Uploaded file is missing a valid filename")
+
+        ext = Path(safe_name).suffix.lower()
+        if ext not in SUPPORTED_RESUME_EXTENSIONS:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Unsupported file format for '{safe_name}'. Allowed formats: .pdf, .docx, .txt"
+            )
+
+        content = await upload_file.read()
+        if not content:
+            raise HTTPException(status_code=400, detail=f"Uploaded file '{safe_name}' is empty")
+        if len(content) > MAX_INDIVIDUAL_FILE_BYTES:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Uploaded file '{safe_name}' exceeds the 25 MB size limit"
+            )
+
+        content_hash = hashlib.sha256(content).hexdigest()
+        if content_hash in seen_hashes:
+            continue  # Skip exact duplicate file content
+        seen_hashes.add(content_hash)
+
+        # Disambiguate filename collision when content differs
+        target_path = upload_dir / safe_name
+        counter = 1
+        while target_path.exists():
+            stem = Path(safe_name).stem
+            target_path = upload_dir / f"{stem}_{counter}{ext}"
+            counter += 1
+
+        target_path.write_bytes(content)
+
+    stored_count = sum(1 for p in upload_dir.iterdir() if p.is_file())
+    if stored_count == 0:
+        raise HTTPException(status_code=400, detail="No valid resume files were stored")
+
+    session_service.update_session_status(session_id, "UPLOADED", "FILES_UPLOADED", total=stored_count)
+    return session_service.get_session(session_id)
+
+
 @router.post("/{session_id}/start", response_model=ProcessingStatusResponse)
 def start_processing(session_id: str):
     session = session_service.get_session(session_id)
@@ -53,8 +124,11 @@ def start_processing(session_id: str):
         raise HTTPException(status_code=404, detail="Session not found")
 
     uploaded_zip = settings.SESSIONS_DIR / session_id / "uploaded" / "resumes.zip"
-    if not uploaded_zip.exists():
-        raise HTTPException(status_code=400, detail="No uploaded resumes.zip file found for session")
+    uploaded_files_dir = settings.SESSIONS_DIR / session_id / "uploaded_files"
+    has_individual_files = uploaded_files_dir.exists() and any(p.is_file() for p in uploaded_files_dir.iterdir())
+
+    if not uploaded_zip.exists() and not has_individual_files:
+        raise HTTPException(status_code=400, detail="No uploaded resumes.zip or individual resume files found for session")
 
     session_service.update_session_status(session_id, "PROCESSING", "STARTING")
     start_background_processing(session_id)

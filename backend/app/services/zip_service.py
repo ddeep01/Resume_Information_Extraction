@@ -6,11 +6,38 @@ from typing import List, Tuple
 
 logger = logging.getLogger("ZipService")
 
+SUPPORTED_RESUME_EXTENSIONS = {".pdf", ".docx", ".txt"}
+
+
 class ZipService:
+    @staticmethod
+    def discover_resume_files(target_dir: Path) -> List[Tuple[str, Path]]:
+        """
+        Discover supported resume files (.pdf, .docx, .txt) under target_dir
+        and assign deterministic CAND-XXXX IDs sorted by filename.
+        """
+        target_dir = Path(target_dir)
+        if not target_dir.exists():
+            return []
+
+        discovered_files = []
+        for file_path in target_dir.rglob("*"):
+            if file_path.is_file() and file_path.suffix.lower() in SUPPORTED_RESUME_EXTENSIONS:
+                if not file_path.name.startswith("._") and "__MACOSX" not in str(file_path):
+                    discovered_files.append(file_path)
+
+        # Sort files to ensure deterministic candidate ID assignment
+        discovered_files.sort(key=lambda p: p.name.lower())
+
+        return [
+            (f"CAND-{index:04d}", f_path)
+            for index, f_path in enumerate(discovered_files, start=1)
+        ]
+
     @staticmethod
     def extract_zip_safely(zip_path: Path, target_dir: Path) -> List[Tuple[str, Path]]:
         """
-        Safely extracts ZIP archive to target_dir and discovers PDF/DOCX files.
+        Safely extracts ZIP archive to target_dir and discovers PDF/DOCX/TXT files.
         Returns: List of tuples (candidate_id, file_path)
         """
         target_dir = Path(target_dir)
@@ -25,19 +52,4 @@ class ZipService:
                     continue
                 zip_ref.extract(member, target_dir)
 
-        # Discover PDF, DOCX, and TXT files recursively
-        discovered_files = []
-        for file_path in target_dir.rglob("*"):
-            if file_path.is_file() and file_path.suffix.lower() in [".pdf", ".docx", ".txt"]:
-                if not file_path.name.startswith("._") and "__MACOSX" not in str(file_path):
-                    discovered_files.append(file_path)
-
-        # Sort files to ensure deterministic candidate ID assignment
-        discovered_files.sort(key=lambda p: p.name.lower())
-
-        candidates_with_id = []
-        for index, f_path in enumerate(discovered_files, start=1):
-            cand_id = f"CAND-{index:04d}"
-            candidates_with_id.append((cand_id, f_path))
-
-        return candidates_with_id
+        return ZipService.discover_resume_files(target_dir)
