@@ -1,7 +1,7 @@
 # Session Shortlisting & Ranking Report: SES-2026-0002
-**Job Title:** Associate Professor - Research & Development
-**Requirements:** PhD in Any | Min Experience: 3.0 yrs | Min Pubs: 2
-**Scoring Weights:** {"education": 0.3, "publication": 0.35, "academic_experience": 0.25, "industry_experience": 0.1}
+**Job Title:** Assistant Professor – Applied Mathematics
+**Requirements:** PhD in Mathematics | Min Experience: 0.0 yrs | Min Pubs: 2
+**Scoring Weights:** {"education": 0.2, "publication": 0.4, "academic_experience": 0.15, "industry_experience": 0.25}
 
 ## How Top 2 Candidates Were Selected & Listed
 The top candidates are shortlisted based on a 2-stage process:
@@ -10,50 +10,28 @@ The top candidates are shortlisted based on a 2-stage process:
 
 ### Top 2 Shortlisted Candidates Breakdown:
 
-### Rank #1: Arghya Maity (ID: CAND-0007)
-- **Final Weighted Score:** `50.14 / 100`
+### Rank #1: Aakash Choudhary (ID: CAND-0003)
+- **Final Weighted Score:** `53.82 / 100`
 - **Eligibility Status:** ✅ Eligible
-- **Education Score:** `52.7%`
-- **Publication Score:** `59.8%`
-- **Academic Exp Score:** `39.8%`
-- **Industry Exp Score:** `34.4%`
+- **Education Score:** `93.2%`
+- **Publication Score:** `44.8%`
+- **Academic Exp Score:** `78.0%`
+- **Industry Exp Score:** `22.3%`
 - **Why Selected:** Higher Tier 1/2 university degree, publication count in recognized venues, and total qualifying experience.
 
-### Rank #2: Bhumika Shah (ID: CAND-0001)
-- **Final Weighted Score:** `48.25 / 100`
+### Rank #2: Dr. Akash Thakkar (ID: CAND-0004)
+- **Final Weighted Score:** `49.56 / 100`
 - **Eligibility Status:** ✅ Eligible
 - **Education Score:** `66.0%`
-- **Publication Score:** `64.2%`
-- **Academic Exp Score:** `0.0%`
-- **Industry Exp Score:** `59.8%`
+- **Publication Score:** `49.8%`
+- **Academic Exp Score:** `51.6%`
+- **Industry Exp Score:** `34.8%`
 - **Why Selected:** Higher Tier 1/2 university degree, publication count in recognized venues, and total qualifying experience.
 
 ## All Candidates Summary Table
 | Rank | Candidate ID | Name | Eligible | Shortlisted | Final Score | Flags / Reasons |
 |------|--------------|------|----------|-------------|-------------|-----------------|
-| 1 | CAND-0007 | Arghya Maity | Yes | Yes | 50.14 | SHORTLISTED: Ranked #1 among eligible candidates (Score: 50.14/100); Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 7.92 yrs relevant experience (Academic: 5.0 yrs, Professional: 2.92 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 12 publications within the last 7 years vs required 2 |
-| 2 | CAND-0001 | Bhumika Shah | Yes | Yes | 48.25 | SHORTLISTED: Ranked #2 among eligible candidates (Score: 48.25/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 20.58 yrs relevant experience (Academic: 0 yrs, Professional: 20.58 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 9 publications within the last 7 years vs required 2 |
-| 3 | CAND-0021 | Dr. B. S. Ratanpal | Yes | Yes | 43.93 | SHORTLISTED: Ranked #3 among eligible candidates (Score: 43.93/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 7.67 yrs relevant experience (Academic: 4.67 yrs, Professional: 3.0 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 14 publications within the last 7 years vs required 2 |
-| 4 | CAND-0008 | Dr. Chandan Patra | Yes | Yes | 42.80 | SHORTLISTED: Ranked #4 among eligible candidates (Score: 42.8/100); Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 3.0 yrs relevant experience (Academic: 3.0 yrs, Professional: 0 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 12 publications within the last 7 years vs required 2 |
-| 5 | CAND-0017 | Dr. Lokendra Chouhan | Yes | Yes | 42.66 | SHORTLISTED: Ranked #5 among eligible candidates (Score: 42.66/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 12.25 yrs relevant experience (Academic: 5.5 yrs, Professional: 6.92 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 3 publications within the last 7 years vs required 2 |
-| - | CAND-0002 | Rakesh Ranjan | No | No | 50.41 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 3.0 yrs; Publication criteria met: 4 publications within the last 7 years vs required 2 |
-| - | CAND-0006 | Aakash Choudhary | No | No | 45.86 | Required degree 'PhD' not found. Candidate degrees: Master of Science, Bachelor of Science (Honours), Senior Secondary, Secondary School Examination, Master of Science, Mathematics and Computing., Bachelor of Science (Honours), Mathematics., Secondary School Examination; No specialization requirement; Minimum experience met: candidate has 5.58 yrs relevant experience (Academic: 5.25 yrs, Professional: 0.33 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria NOT met: 1 publications within the last 7 years vs required 2 |
-| 6 | CAND-0018 | Priya Ranjan Sahoo | Yes | No | 41.80 | NOT SHORTLISTED: Ranked #6 (Top 5 cutoff, Score: 41.8/100); Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 4.75 yrs relevant experience (Academic: 3.25 yrs, Professional: 1.58 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 31 publications within the last 7 years vs required 2 |
-| 7 | CAND-0014 | C.V.Ravi kumar | Yes | No | 39.56 | NOT SHORTLISTED: Ranked #7 (Top 5 cutoff, Score: 39.56/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 17.42 yrs relevant experience (Academic: 0 yrs, Professional: 18.5 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 9 publications within the last 7 years vs required 2 |
-| 8 | CAND-0019 | Dr. Priyanka Sharma | Yes | No | 38.95 | NOT SHORTLISTED: Ranked #8 (Top 5 cutoff, Score: 38.95/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 4.92 yrs relevant experience (Academic: 4.92 yrs, Professional: 0 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 7 publications within the last 7 years vs required 2 |
-| - | CAND-0009 | Ashish Kumar Soni | No | No | 38.22 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 3.0 yrs; Publication criteria met: 6 publications within the last 7 years vs required 2 |
-| 9 | CAND-0020 | Sanam Preet Kour | Yes | No | 32.81 | NOT SHORTLISTED: Ranked #9 (Top 5 cutoff, Score: 32.81/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 4.0 yrs relevant experience (Academic: 0 yrs, Professional: 0.0 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria met: 27 publications within the last 7 years vs required 2 |
-| - | CAND-0010 | Isha Sharma | No | No | 31.46 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 3.0 yrs; Publication criteria met: 3 publications within the last 7 years vs required 2 |
-| - | CAND-0023 | Kritishnu Sanyal | No | No | 25.51 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 3.0 yrs; Publication criteria NOT met: 1 publications within the last 7 years vs required 2 |
-| - | CAND-0005 | Sampurna Sengupta | No | No | 22.77 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 4.42 yrs relevant experience (Academic: 0 yrs, Professional: 4.42 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria NOT met: 1 publications within the last 7 years vs required 2 |
-| - | CAND-0026 | SUJIT SANGRAM SAHOO | No | No | 21.89 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 2.67 yrs relevant experience vs required 3.0 yrs; Publication criteria NOT met: 1 publications within the last 7 years vs required 2 |
-| - | CAND-0024 | Snehamoy Pramanik | No | No | 20.56 | Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 3.0 yrs; Publication criteria NOT met: 1 publications within the last 7 years vs required 2 |
-| - | CAND-0011 | Dr. Rakesh Bhatnagar | No | No | 18.58 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 18.25 yrs relevant experience (Academic: 0 yrs, Professional: 20.75 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0004 | Dr. Anurag Choudhary | No | No | 16.83 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0003 | Nitiraj Shete | No | No | 15.88 | Required degree 'PhD' not found. Candidate degrees: M.Sc. in Statistics, B.Sc. in Statistics, 12th STD, 10th STD; No specialization requirement; Minimum experience met: candidate has 9.0 yrs relevant experience (Academic: 0 yrs, Professional: 9.0 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0012 | DHWANILNATH GAUTAM | No | No | 15.88 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 5.25 yrs relevant experience (Academic: 0 yrs, Professional: 8.59 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0016 | Dr. Aju Aravind | No | No | 15.88 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 16.0 yrs relevant experience (Academic: 0 yrs, Professional: 19.0 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0013 | Dr. Akash Thakkar | No | No | 15.32 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience met: candidate has 4.25 yrs relevant experience (Academic: 0 yrs, Professional: 4.25 yrs) [calculated_from_history] vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0025 | Sourabh Pal | No | No | 14.85 | Required degree 'PhD' not found. Candidate degrees: M.Tech, B.Tech, Diploma, 12th, 10th; No specialization requirement; Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0015 | Dr. Dharmendra Pathak | No | No | 12.59 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 1.42 yrs relevant experience vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
-| - | CAND-0022 | Dr. Abhisek Ghosal | No | No | 11.88 | Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); No specialization requirement; Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 3.0 yrs; Publication criteria NOT met: 0 publications within the last 7 years vs required 2 |
+| 1 | CAND-0003 | Aakash Choudhary | Yes | Yes | 53.82 | SHORTLISTED: Ranked #1 among eligible candidates (Score: 53.82/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization matched: 'Mathematics and Computing' matches required 'Mathematics'; Minimum experience met: candidate has 5.58 yrs relevant experience (Academic: 4.5 yrs, Professional: 0.5 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 4 publications within the last 5 years vs required 2 |
+| 2 | CAND-0004 | Dr. Akash Thakkar | Yes | Yes | 49.56 | SHORTLISTED: Ranked #2 among eligible candidates (Score: 49.56/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization matched: 'Mathematics' matches required 'Mathematics'; Minimum experience met: candidate has 6.5 yrs relevant experience (Academic: 3.0 yrs, Professional: 3.0 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 6 publications within the last 5 years vs required 2 |
+| 3 | CAND-0002 | Sampurna Sengupta | Yes | Yes | 46.81 | SHORTLISTED: Ranked #3 among eligible candidates (Score: 46.81/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization matched: 'Mathematics' matches required 'Mathematics'; Minimum experience met: candidate has 10.75 yrs relevant experience (Academic: 4.08 yrs, Professional: 11.0 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 2 publications within the last 5 years vs required 2 |
+| - | CAND-0006 | Snehamoy Pramanik | No | No | 52.70 | Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80); Required specialization 'Mathematics' not matched in candidate streams: None; Minimum experience met: candidate has 20.0 yrs relevant experience (Academic: 3.0 yrs, Professional: 17.0 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria NOT met: 1 publications within the last 5 years vs required 2 |

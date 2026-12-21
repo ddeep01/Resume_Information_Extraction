@@ -2,8 +2,8 @@
  * Faculty Selection Portal - Web Application Logic
  */
 
-const API_BASE = (window.location.protocol === 'file:' || (window.location.port !== '8000' && window.location.port !== ''))
-    ? `${window.location.protocol === 'https:' ? 'https:' : 'http:'}//${window.location.hostname && window.location.hostname !== '' ? window.location.hostname : 'localhost'}:8000/api`
+const API_BASE = (window.location.protocol === 'file:')
+    ? `http://localhost:8000/api`
     : "/api";
 
 // State
