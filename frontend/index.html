@@ -3,569 +3,910 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Faculty Recruitment & Academic Selection Portal</title>
-    
-    <!-- Google Fonts -->
+    <title>Faculty Recruitment</title>
+
+    <!-- Google Fonts: Inter + Source Serif 4 (Academic Headings) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600;700;800&display=swap" rel="stylesheet">
+
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="css/app.css">
+
+    <!-- Academic Design System CSS -->
+    <link rel="stylesheet" href="css/app.css?v=5">
 </head>
 <body>
 
-    <div class="app-layout">
-
-        <!-- ================= INSTITUTIONAL SIDEBAR ================= -->
-        <aside class="sidebar">
-            <div class="sidebar-header" id="btn-brand" style="cursor: pointer;">
-                <div class="university-crest-icon">
+    <!-- ================= HORIZONTAL TOP NAVIGATION BAR ================= -->
+    <header class="topnav">
+        <div class="topnav-inner">
+            <!-- Left: Brand -->
+            <button type="button" class="topnav-brand" id="btn-brand" aria-label="Go to Dashboard">
+                <span class="brand-crest" aria-hidden="true">
                     <i class="fa-solid fa-graduation-cap"></i>
-                </div>
-                <div class="sidebar-title">
-                    <h2>Faculty Selection</h2>
-                    <p>Academic Portal</p>
-                </div>
-            </div>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-title">Faculty Recruitment</span>
+                </span>
+            </button>
 
-            <nav class="sidebar-nav">
-                <button class="nav-item active" id="nav-dashboard" data-view="dashboard">
-                    <i class="fa-solid fa-chart-pie"></i>
+            <!-- Centre: Navigation Links -->
+            <nav class="topnav-links" aria-label="Primary navigation">
+                <button type="button" class="nav-link active" id="nav-dashboard" data-view="dashboard">
+                    <i class="fa-solid fa-chart-pie" aria-hidden="true"></i>
                     <span>Dashboard</span>
                 </button>
-                <button class="nav-item" id="nav-sessions" data-view="dashboard">
-                    <i class="fa-solid fa-folder-tree"></i>
-                    <span>Selection Sessions</span>
-                </button>
             </nav>
-        </aside>
 
-        <!-- ================= MAIN WRAPPER ================= -->
-        <div class="main-wrapper">
+            <!-- Right: Actions -->
+            <div class="topnav-actions">
+                <button type="button" class="btn-nav-refresh" id="btn-refresh-data" title="Refresh Sessions Data" aria-label="Refresh sessions data">
+                    <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                    <span class="nav-action-label">Refresh</span>
+                </button>
 
-            <!-- Top Header Bar -->
-            <header class="top-header">
-                <div class="header-portal-name">
-                    <i class="fa-solid fa-building-columns text-primary"></i>
-                    <span>Official Portal</span>
-                    Faculty Recruitment & Academic Selection
-                </div>
-                <div class="header-actions">
-                    <button class="btn btn-secondary btn-sm" id="btn-refresh-data" title="Refresh Sessions Data">
-                        <i class="fa-solid fa-rotate"></i> Refresh
+                <div class="nav-menu-wrap">
+                    <button type="button" class="btn-nav-more" id="btn-nav-more" title="More actions" aria-haspopup="true" aria-expanded="false" aria-controls="nav-more-menu">
+                        <i class="fa-solid fa-ellipsis-vertical" aria-hidden="true"></i>
                     </button>
-                    <button class="btn btn-danger btn-sm" id="btn-clear-all-data" title="Clear All Sessions Data">
-                        <i class="fa-solid fa-trash-can"></i> Clear All Data
-                    </button>
-                </div>
-            </header>
-
-            <!-- Notification Toast Container -->
-            <div id="toast-container" style="position: fixed; top: 72px; right: 24px; z-index: 300;"></div>
-
-            <!-- Content Body Area -->
-            <main class="content-body">
-
-                <!-- ================= PAGE 1: FACULTY SELECTION DASHBOARD ================= -->
-                <section id="page-dashboard" class="page-view active">
-                    
-                    <!-- Refined Academic Hero Card -->
-                    <div class="hero-academic-card">
-                        <div class="hero-text">
-                            <h2>Faculty Recruitment & Academic Selection</h2>
-                            <p>Manage recruitment sessions and evaluate candidate resumes through structured academic criteria, university accreditation tiers, and research publication benchmarks.</p>
-                        </div>
-                        <button class="btn btn-primary btn-lg" id="btn-create-session">
-                            <i class="fa-solid fa-plus"></i> New Selection Session
+                    <div class="nav-dropdown hidden" id="nav-more-menu" role="menu">
+                        <button type="button" class="nav-dropdown-item danger" id="btn-clear-all-data" role="menuitem">
+                            <i class="fa-solid fa-trash-can" aria-hidden="true"></i>
+                            <span>Clear All Data</span>
                         </button>
                     </div>
-
-                    <!-- Compact Real Statistic KPI Cards -->
-                    <div class="kpi-row">
-                        <div class="kpi-card">
-                            <div class="kpi-data-wrap">
-                                <span class="kpi-label">Selection Sessions</span>
-                                <span class="kpi-number" id="stat-sessions-count">0</span>
-                            </div>
-                            <div class="kpi-icon-box blue">
-                                <i class="fa-solid fa-folder-open"></i>
-                            </div>
-                        </div>
-
-                        <div class="kpi-card">
-                            <div class="kpi-data-wrap">
-                                <span class="kpi-label">Resumes Screened</span>
-                                <span class="kpi-number" id="stat-resumes-count">0</span>
-                            </div>
-                            <div class="kpi-icon-box gold">
-                                <i class="fa-solid fa-file-invoice"></i>
-                            </div>
-                        </div>
-
-                        <div class="kpi-card">
-                            <div class="kpi-data-wrap">
-                                <span class="kpi-label">Shortlisted Candidates</span>
-                                <span class="kpi-number" id="stat-shortlisted-count">0</span>
-                            </div>
-                            <div class="kpi-icon-box green">
-                                <i class="fa-solid fa-award"></i>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Selection Sessions Data Table Section -->
-                    <div class="card">
-                        <div class="card-header">
-                            <h3><i class="fa-solid fa-list-check text-muted"></i> Faculty Selection Sessions</h3>
-                            <button class="btn btn-secondary btn-sm" id="btn-refresh-sessions">
-                                <i class="fa-solid fa-arrows-rotate"></i> Refresh List
-                            </button>
-                        </div>
-                        <div class="table-container">
-                            <table class="custom-table" id="table-sessions">
-                                <thead>
-                                    <tr>
-                                        <th>Session ID</th>
-                                        <th>Position Title</th>
-                                        <th>Required Degree</th>
-                                        <th>Min Exp</th>
-                                        <th>Top N</th>
-                                        <th>Resumes</th>
-                                        <th>Shortlisted</th>
-                                        <th>Status</th>
-                                        <th>Created Date</th>
-                                        <th>Actions</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="tbody-sessions">
-                                    <tr>
-                                        <td colspan="10" class="text-center py-8 text-muted">
-                                            <i class="fa-solid fa-spinner fa-spin fa-lg"></i>
-                                            <p class="mt-2">Loading selection sessions...</p>
-                                        </td>
-                                    </tr>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- ================= PAGE 2: CREATE SELECTION SESSION ================= -->
-                <section id="page-create-session" class="page-view">
-                    <div class="page-header">
-                        <div class="page-title">
-                            <h1>Create Selection Session</h1>
-                            <p>Define candidate eligibility requirements, scoring weights, and upload candidate resume archive.</p>
-                        </div>
-                        <button class="btn btn-secondary" id="btn-cancel-create">
-                            <i class="fa-solid fa-arrow-left"></i> Cancel
-                        </button>
-                    </div>
-
-                    <form id="form-create-session">
-                        <!-- Section 01: Position Requirements -->
-                        <div class="form-section-card">
-                            <div class="form-section-title-bar">
-                                <span class="section-num">01</span>
-                                <h3>Position Requirements</h3>
-                            </div>
-                            <div class="form-body">
-                                <div class="form-grid-2">
-                                    <div class="form-group">
-                                        <label for="job_title">Position / Post Title <span class="required">*</span></label>
-                                        <input type="text" id="job_title" class="form-control" placeholder="e.g. Assistant Professor - Computer Science" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="required_degree">Required Qualification <span class="required">*</span></label>
-                                        <select id="required_degree" class="form-control" required>
-                                            <option value="PhD" selected>PhD / Doctorate</option>
-                                            <option value="M.Tech">M.Tech / M.E. / M.S.</option>
-                                            <option value="B.Tech">B.Tech / B.E. / B.Sc.</option>
-                                            <option value="MCA">MCA</option>
-                                            <option value="MBA">MBA</option>
-                                            <option value="None">None (Any Qualification)</option>
-                                        </select>
-                                    </div>
-                                </div>
-                                <div class="form-grid-2 mt-3">
-                                    <div class="form-group">
-                                        <label for="required_specialization">Required Specialization / Department <span class="required">*</span></label>
-                                        <input type="text" id="required_specialization" class="form-control" placeholder="e.g. Computer Science" value="Computer Science" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="job_description">Position Description / Notes</label>
-                                        <input type="text" id="job_description" class="form-control" placeholder="Describe essential focus areas or departmental notes...">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Section 02: Screening & Experience Criteria -->
-                        <div class="form-section-card">
-                            <div class="form-section-title-bar">
-                                <span class="section-num">02</span>
-                                <h3>Screening & Experience Criteria</h3>
-                            </div>
-                            <div class="form-body">
-                                <div class="form-grid-4">
-                                    <div class="form-group">
-                                        <label for="minimum_experience">Min Exp (Yrs)</label>
-                                        <input type="number" id="minimum_experience" class="form-control" min="0" step="0.5" value="3.0" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="minimum_publications">Min Publications</label>
-                                        <input type="number" id="minimum_publications" class="form-control" min="0" step="1" value="5" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="publication_window_years">Pub Window (Yrs)</label>
-                                        <input type="number" id="publication_window_years" class="form-control" min="1" max="20" value="5" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="top_n">Top N Shortlist <span class="required">*</span></label>
-                                        <input type="number" id="top_n" class="form-control" min="1" max="100" value="10" required>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Section 03: Evaluation Weights -->
-                        <div class="form-section-card">
-                            <div class="form-section-title-bar justify-between">
-                                <div class="flex items-center gap-2">
-                                    <span class="section-num">03</span>
-                                    <h3>Institutional Evaluation Weights (%)</h3>
-                                </div>
-                                <span class="badge badge-completed" id="weight-total-indicator">Total: 100%</span>
-                            </div>
-                            <div class="form-body">
-                                <div class="form-grid-2">
-                                    <div class="weight-slider-box">
-                                        <div class="weight-row">
-                                            <span>Education Qualification & Tier</span>
-                                            <span id="weight-edu-val" class="text-primary font-bold">35%</span>
-                                        </div>
-                                        <input type="range" id="weight_education" min="0" max="100" value="35" class="weight-slider">
-                                    </div>
-                                    <div class="weight-slider-box">
-                                        <div class="weight-row">
-                                            <span>Research Publications & Indexing</span>
-                                            <span id="weight-pub-val" class="text-primary font-bold">30%</span>
-                                        </div>
-                                        <input type="range" id="weight_publication" min="0" max="100" value="30" class="weight-slider">
-                                    </div>
-                                    <div class="weight-slider-box mt-2">
-                                        <div class="weight-row">
-                                            <span>Academic Experience</span>
-                                            <span id="weight-acad-val" class="text-primary font-bold">20%</span>
-                                        </div>
-                                        <input type="range" id="weight_academic" min="0" max="100" value="20" class="weight-slider">
-                                    </div>
-                                    <div class="weight-slider-box mt-2">
-                                        <div class="weight-row">
-                                            <span>Industry Experience</span>
-                                            <span id="weight-ind-val" class="text-primary font-bold">15%</span>
-                                        </div>
-                                        <input type="range" id="weight_industry" min="0" max="100" value="15" class="weight-slider">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Section 04: Resume Upload -->
-                        <div class="form-section-card">
-                            <div class="form-section-title-bar justify-between">
-                                <div class="flex items-center gap-2">
-                                    <span class="section-num">04</span>
-                                    <h3>Upload Candidate Resumes</h3>
-                                </div>
-                                <div class="upload-mode-tabs" role="tablist" aria-label="Upload mode">
-                                    <button type="button" class="upload-mode-tab active" id="tab-mode-zip" data-upload-mode="zip">
-                                        <i class="fa-solid fa-file-zipper"></i> ZIP Archive
-                                    </button>
-                                    <button type="button" class="upload-mode-tab" id="tab-mode-files" data-upload-mode="files">
-                                        <i class="fa-solid fa-file-lines"></i> Individual Resumes
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="form-body">
-                                <div class="upload-dropzone-box" id="upload-dropzone">
-                                    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
-                                    <div class="font-bold text-primary mb-1" id="upload-dropzone-title">Drag & drop candidate resumes ZIP archive here</div>
-                                    <p class="text-xs text-muted mb-3" id="upload-dropzone-subtitle">Supports .ZIP archive containing PDF, DOCX, or TXT resumes</p>
-                                    <input type="file" id="zip_file_input" accept=".zip" class="hidden">
-                                    <input type="file" id="individual_files_input" accept=".pdf,.docx,.txt" multiple class="hidden">
-                                    <button type="button" class="btn btn-secondary" id="btn-browse-file">
-                                        <i class="fa-solid fa-folder-open"></i> Browse Files
-                                    </button>
-                                    <div id="selected-file-name" class="mt-2 text-xs font-semibold text-primary hidden"></div>
-                                </div>
-                                <div id="selected-files-list" class="selected-files-list hidden"></div>
-                                <div id="upload-progress-wrap" class="mt-3 hidden">
-                                    <div class="flex justify-between text-xs font-semibold mb-1">
-                                        <span id="upload-progress-label">Uploading resumes...</span>
-                                        <span id="upload-progress-pct">0%</span>
-                                    </div>
-                                    <div style="width: 100%; height: 6px; background: var(--bg-subtle); border-radius: 4px; overflow: hidden;">
-                                        <div id="upload-progress-fill" style="width: 0%; height: 100%; background: var(--blue-primary); transition: width 0.15s ease;"></div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-4 flex justify-between">
-                            <button type="button" class="btn btn-secondary" id="btn-cancel-create-bottom">Cancel</button>
-                            <button type="submit" class="btn btn-primary btn-lg" id="btn-submit-session">
-                                <i class="fa-solid fa-play"></i> Create Selection Session & Start Processing
-                            </button>
-                        </div>
-                    </form>
-                </section>
-
-                <!-- ================= PAGE 3: PROCESSING MONITOR ================= -->
-                <section id="page-processing" class="page-view">
-                    <div class="page-header">
-                        <div class="page-title">
-                            <h1>Session Processing Monitor</h1>
-                            <p id="proc-session-title">Session ID: SES-2026-0001</p>
-                        </div>
-                    </div>
-
-                    <div class="card">
-                        <div class="card-body">
-                            <div class="flex justify-between items-center mb-3">
-                                <div>
-                                    <span class="badge badge-processing" id="proc-stage-badge">ZIP EXTRACTION</span>
-                                    <p class="text-xs text-muted mt-2" id="proc-detail-msg">Processing candidate resumes...</p>
-                                </div>
-                                <div class="text-right">
-                                    <div class="text-2xl font-bold text-primary" id="proc-percentage-text">0%</div>
-                                    <div class="text-xs text-muted">Progress</div>
-                                </div>
-                            </div>
-
-                            <div style="width: 100%; height: 8px; background: var(--bg-subtle); border-radius: 4px; overflow: hidden;" class="mb-4">
-                                <div id="proc-bar-fill" style="width: 0%; height: 100%; background: var(--blue-primary); transition: width 0.3s ease;"></div>
-                            </div>
-
-                            <div class="form-grid-3 text-center mb-4">
-                                <div class="card-inner">
-                                    <div class="text-xs text-muted">Total Resumes</div>
-                                    <div class="font-bold text-base" id="proc-stat-total">0</div>
-                                </div>
-                                <div class="card-inner">
-                                    <div class="text-xs text-muted">Processed</div>
-                                    <div class="font-bold text-base text-primary" id="proc-stat-processed">0</div>
-                                </div>
-                                <div class="card-inner">
-                                    <div class="text-xs text-muted">Processing Errors</div>
-                                    <div class="font-bold text-base text-danger" id="proc-stat-failed">0</div>
-                                </div>
-                            </div>
-
-                            <div class="mt-4 text-center hidden" id="proc-action-bar">
-                                <button class="btn btn-primary btn-lg" id="btn-view-results">
-                                    <i class="fa-solid fa-trophy"></i> View Candidates & Shortlist
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- ================= PAGE 4: SESSION CANDIDATES & RESULTS ================= -->
-                <section id="page-results" class="page-view">
-                    <div class="page-header">
-                        <div class="page-title">
-                            <span class="badge badge-processing mb-1" id="res-session-id">SES-2026-0001</span>
-                            <h1 id="res-job-title">Candidate Evaluation Results</h1>
-                            <p id="res-session-meta">Required Qualification Criteria & Shortlist</p>
-                        </div>
-                        <div class="flex gap-2">
-                            <button class="btn btn-primary" id="btn-download-report" title="Download Shortlisting Report (CSV)">
-                                <i class="fa-solid fa-file-arrow-down"></i> Download Report
-                            </button>
-                            <button class="btn btn-warning" id="btn-view-failed">
-                                <i class="fa-solid fa-triangle-exclamation"></i> Flagged Resumes (<span id="failed-count-badge">0</span>)
-                            </button>
-                            <button class="btn btn-secondary" id="btn-back-dashboard">
-                                <i class="fa-solid fa-arrow-left"></i> Back to Sessions
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Candidates Table Toolbar & Filters -->
-                    <div class="card">
-                        <div class="table-toolbar">
-                            <div style="max-width: 320px; flex: 1;">
-                                <input type="text" id="search-candidate" class="form-control" placeholder="Search candidate name, email, designation...">
-                            </div>
-                            <div class="flex gap-2">
-                                <select id="filter-status" class="form-control">
-                                    <option value="">All Statuses</option>
-                                    <option value="shortlisted">Shortlisted Only</option>
-                                    <option value="eligible">Eligible Only</option>
-                                    <option value="ineligible">Ineligible Only</option>
-                                </select>
-                                <select id="sort-by" class="form-control">
-                                    <option value="final_score">Sort: Final Score</option>
-                                    <option value="rank">Sort: Rank</option>
-                                    <option value="name">Sort: Candidate Name</option>
-                                </select>
-                            </div>
-                        </div>
-                        <div class="table-container">
-                            <table class="custom-table" id="table-candidates">
-                                <thead>
-                                    <tr>
-                                        <th>Rank</th>
-                                        <th>Candidate Name</th>
-                                        <th>Current Designation</th>
-                                        <th>Highest Degree</th>
-                                        <th>Specialization</th>
-                                        <th>Exp</th>
-                                        <th>Pubs</th>
-                                        <th>Edu</th>
-                                        <th>Pub</th>
-                                        <th>Acad Exp</th>
-                                        <th>Ind Exp</th>
-                                        <th>Final Score</th>
-                                        <th>Status</th>
-                                        <th>Action</th>
-                                    </tr>
-                                </thead>
-                                <tbody id="tbody-candidates">
-                                    <!-- Populated dynamically -->
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </section>
-
-            </main>
-        </div>
-    </div>
-
-    <!-- ================= CANDIDATE PROFILE MODAL ================= -->
-    <div id="modal-candidate" class="modal-backdrop hidden">
-        <div class="modal-dialog">
-            <div class="modal-header">
-                <div>
-                    <h3 id="modal-cand-name" style="font-size: 1.1rem;">Candidate Profile</h3>
-                    <p id="modal-cand-desig" class="text-xs text-muted">Designation</p>
                 </div>
-                <button class="modal-close" id="btn-close-modal"><i class="fa-solid fa-xmark"></i></button>
+
+                <button type="button" class="btn-nav-cta" id="btn-create-session">
+                    <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                    <span>New Session</span>
+                </button>
             </div>
-            <div class="modal-body">
-                <div class="card-inner mb-3 flex justify-between items-center" style="background: var(--blue-light); border-color: var(--blue-border);">
+        </div>
+    </header>
+
+    <!-- Notification Toast Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Main Page Container -->
+    <main class="page-container">
+
+        <!-- ================= PAGE 1: DASHBOARD ================= -->
+        <section id="page-dashboard" class="page-view active" aria-label="Recruitment Dashboard">
+
+            <!-- Academic Gradient Hero Banner -->
+            <div class="campus-banner dashboard-banner">
+                <div class="banner-content">
+                    <h1 class="banner-title">Faculty Recruitment</h1>
+                    <p class="banner-subtitle">Evaluate faculty candidates across academic credentials, institution tiers, research publications, and documented experience in one unified committee workspace.</p>
+                    <div class="banner-actions">
+                        <button type="button" class="btn btn-coral btn-banner" id="btn-hero-create-session">
+                            <i class="fa-solid fa-plus" aria-hidden="true"></i> New Selection Session
+                        </button>
+                    </div>
+                </div>
+                <div class="banner-illustration" aria-hidden="true">
+                    <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+                        <circle cx="290" cy="48" r="30" fill="#FFBD56" fill-opacity="0.92"/>
+                        <path d="M58 26c6-5 12-5 17 0 5-5 11-5 17 0" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M98 18c4-4 9-4 13 0 4-4 9-4 13 0" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.8" stroke-linecap="round"/>
+                        <path d="M0 150C40 105 95 96 165 115C225 132 295 85 360 100V150H0Z" fill="#0E6F68" fill-opacity="0.48"/>
+                        <path d="M88 150C140 122 215 118 290 132C325 138 348 134 360 130V150H88Z" fill="#095652" fill-opacity="0.5"/>
+                        <!-- Main Academic Building -->
+                        <rect x="132" y="54" width="136" height="96" rx="3" fill="#E9966E"/>
+                        <rect x="132" y="54" width="136" height="8" fill="#C96F4B"/>
+                        <rect x="122" y="70" width="54" height="80" rx="2" fill="#DC835B"/>
+                        <rect x="268" y="62" width="56" height="88" rx="2" fill="#C9704D"/>
+                        <rect x="268" y="62" width="56" height="7" fill="#A9583B"/>
+                        <rect x="190" y="34" width="44" height="22" rx="2" fill="#F2AA84"/>
+                        <polygon points="184,34 212,18 240,34" fill="#B85D3E"/>
+                        <!-- Windows -->
+                        <g fill="#1E3F60">
+                            <rect x="196" y="40" width="8" height="10" rx="1"/>
+                            <rect x="210" y="40" width="8" height="10" rx="1"/>
+                            <rect x="224" y="40" width="4" height="10" rx="1"/>
+                            <rect x="182" y="68" width="11" height="14" rx="1"/>
+                            <rect x="199" y="68" width="11" height="14" rx="1"/>
+                            <rect x="216" y="68" width="11" height="14" rx="1"/>
+                            <rect x="233" y="68" width="11" height="14" rx="1"/>
+                            <rect x="250" y="68" width="11" height="14" rx="1"/>
+                            <rect x="182" y="90" width="11" height="14" rx="1"/>
+                            <rect x="199" y="90" width="11" height="14" rx="1"/>
+                            <rect x="216" y="90" width="11" height="14" rx="1"/>
+                            <rect x="233" y="90" width="11" height="14" rx="1"/>
+                            <rect x="250" y="90" width="11" height="14" rx="1"/>
+                            <rect x="132" y="82" width="9" height="13" rx="1"/>
+                            <rect x="147" y="82" width="9" height="13" rx="1"/>
+                            <rect x="161" y="82" width="9" height="13" rx="1"/>
+                            <rect x="132" y="102" width="9" height="13" rx="1"/>
+                            <rect x="147" y="102" width="9" height="13" rx="1"/>
+                            <rect x="161" y="102" width="9" height="13" rx="1"/>
+                            <rect x="278" y="78" width="10" height="13" rx="1"/>
+                            <rect x="294" y="78" width="10" height="13" rx="1"/>
+                            <rect x="309" y="78" width="10" height="13" rx="1"/>
+                            <rect x="278" y="99" width="10" height="13" rx="1"/>
+                            <rect x="294" y="99" width="10" height="13" rx="1"/>
+                            <rect x="309" y="99" width="10" height="13" rx="1"/>
+                            <path d="M208 150v-22a11 11 0 0 1 22 0v22z"/>
+                            <rect x="184" y="124" width="12" height="26" rx="1"/>
+                            <rect x="242" y="124" width="12" height="26" rx="1"/>
+                        </g>
+                        <!-- Campus Trees -->
+                        <g>
+                            <rect x="74" y="114" width="4" height="36" fill="#133A38"/>
+                            <circle cx="76" cy="100" r="18" fill="#1A8A73"/>
+                            <circle cx="82" cy="96" r="10" fill="#27A88C"/>
+                            <rect x="108" y="122" width="4" height="28" fill="#133A38"/>
+                            <circle cx="110" cy="112" r="14" fill="#127563"/>
+                            <rect x="334" y="110" width="4" height="40" fill="#133A38"/>
+                            <circle cx="336" cy="96" r="17" fill="#1A8A73"/>
+                            <rect x="312" y="122" width="3" height="28" fill="#133A38"/>
+                            <circle cx="313" cy="114" r="12" fill="#27A88C"/>
+                            <rect x="50" y="124" width="3" height="26" fill="#133A38"/>
+                            <circle cx="51" cy="114" r="13" fill="#127563"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- 4 Colourful Summary KPI Cards -->
+            <div class="kpi-grid">
+                <div class="kpi-card kpi-blue">
+                    <div class="kpi-icon"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></div>
+                    <div class="kpi-meta">
+                        <span class="kpi-label">Selection Sessions</span>
+                        <span class="kpi-value" id="stat-sessions-count">0</span>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-purple">
+                    <div class="kpi-icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></div>
+                    <div class="kpi-meta">
+                        <span class="kpi-label">Resumes Screened</span>
+                        <span class="kpi-value" id="stat-resumes-count">0</span>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-teal">
+                    <div class="kpi-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                    <div class="kpi-meta">
+                        <span class="kpi-label">Shortlisted Candidates</span>
+                        <span class="kpi-value" id="stat-shortlisted-count">0</span>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-amber">
+                    <div class="kpi-icon"><i class="fa-solid fa-flag" aria-hidden="true"></i></div>
+                    <div class="kpi-meta">
+                        <span class="kpi-label">Flagged Resumes</span>
+                        <span class="kpi-value" id="stat-flagged-count">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- All Selection Sessions -->
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-heading">
+                        <i class="fa-solid fa-folder-tree icon-blue" aria-hidden="true"></i>
+                        <h2>All Selection Sessions</h2>
+                        <span class="count-pill" id="sessions-page-count">0</span>
+                    </div>
+                    <div class="panel-actions">
+                        <button type="button" class="btn btn-outline btn-sm" id="btn-refresh-sessions">
+                            <i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Refresh List
+                        </button>
+                    </div>
+                </div>
+                <div class="table-wrap">
+                    <table class="data-table sessions-table" id="table-sessions">
+                        <thead>
+                            <tr>
+                                <th class="col-pos">Position &amp; Session ID</th>
+                                <th class="col-req">Requirements</th>
+                                <th class="col-num">Resumes</th>
+                                <th class="col-num">Target</th>
+                                <th class="col-num">Shortlisted</th>
+                                <th class="col-status">Status</th>
+                                <th class="col-date">Created Date</th>
+                                <th class="col-actions">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-sessions">
+                            <tr>
+                                <td colspan="8" class="table-state">
+                                    <i class="fa-solid fa-spinner fa-spin fa-lg" aria-hidden="true"></i>
+                                    <p>Loading selection sessions...</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 2: CREATE SELECTION SESSION ================= -->
+        <section id="page-create-session" class="page-view" aria-label="Create Selection Session">
+            <div class="section-page-header">
+                <div>
+                    <h1 class="page-heading-serif">New Selection Session</h1>
+                    <p class="page-subheading">Define position eligibility requirements, scoring weights, and upload candidate resumes.</p>
+                </div>
+                <button type="button" class="btn btn-outline" id="btn-cancel-create">
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Cancel
+                </button>
+            </div>
+
+            <form id="form-create-session">
+                <!-- Section A: Position Information -->
+                <div class="form-panel">
+                    <div class="form-panel-header">
+                        <span class="section-badge">A</span>
+                        <div>
+                            <h3>Position Information</h3>
+                            <p>Title, required qualification, and accepted specializations</p>
+                        </div>
+                    </div>
+                    <div class="form-panel-body">
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="job_title">Position / Post Title <span class="required">*</span></label>
+                                <input type="text" id="job_title" class="form-control" placeholder="e.g. Associate Professor – Computer Science & AI" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="required_degree">Required Qualification <span class="required">*</span></label>
+                                <select id="required_degree" class="form-control" required>
+                                    <option value="PhD" selected>PhD / Doctorate</option>
+                                    <option value="M.Tech">M.Tech / M.E. / M.S.</option>
+                                    <option value="B.Tech">B.Tech / B.E. / B.Sc.</option>
+                                    <option value="MCA">MCA</option>
+                                    <option value="MBA">MBA</option>
+                                    <option value="None">None (Any Qualification)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-grid-2">
+                            <div class="form-group">
+                                <label for="required_specialization">Accepted Specializations (comma-separated) <span class="required">*</span></label>
+                                <input type="text" id="required_specialization" class="form-control" placeholder="e.g. Computer Science, Artificial Intelligence, Machine Learning" value="Computer Science" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="job_description">Position Description / Notes</label>
+                                <input type="text" id="job_description" class="form-control" placeholder="Optional departmental focus areas or notes...">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section B: Eligibility Requirements -->
+                <div class="form-panel">
+                    <div class="form-panel-header">
+                        <span class="section-badge teal">B</span>
+                        <div>
+                            <h3>Eligibility Requirements</h3>
+                            <p>Minimum experience, publication thresholds, and shortlist target</p>
+                        </div>
+                    </div>
+                    <div class="form-panel-body">
+                        <div class="form-grid-4">
+                            <div class="form-group">
+                                <label for="minimum_experience">Minimum Experience (Yrs)</label>
+                                <input type="number" id="minimum_experience" class="form-control" min="0" step="0.5" value="3.0" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="minimum_publications">Minimum Publications</label>
+                                <input type="number" id="minimum_publications" class="form-control" min="0" step="1" value="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="publication_window_years">Publication Window (Yrs)</label>
+                                <input type="number" id="publication_window_years" class="form-control" min="1" max="20" value="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="top_n">Candidates to Shortlist <span class="required">*</span></label>
+                                <input type="number" id="top_n" class="form-control" min="1" max="100" value="10" required>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section C: Scoring Configuration -->
+                <div class="form-panel">
+                    <div class="form-panel-header justify-between">
+                        <div class="form-header-left">
+                            <span class="section-badge purple">C</span>
+                            <div>
+                                <h3>Scoring Configuration (%)</h3>
+                                <p>Weights must sum to exactly 100%</p>
+                            </div>
+                        </div>
+                        <span class="status-badge status-completed" id="weight-total-indicator">Total: 100%</span>
+                    </div>
+                    <div class="form-panel-body">
+                        <div class="form-grid-2">
+                            <div class="weight-card weight-blue">
+                                <div class="weight-row">
+                                    <span><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Education Weight</span>
+                                    <strong id="weight-edu-val">35%</strong>
+                                </div>
+                                <input type="range" id="weight_education" min="0" max="100" value="35" class="weight-slider">
+                            </div>
+                            <div class="weight-card weight-teal">
+                                <div class="weight-row">
+                                    <span><i class="fa-solid fa-book-bookmark" aria-hidden="true"></i> Publications Weight</span>
+                                    <strong id="weight-pub-val">30%</strong>
+                                </div>
+                                <input type="range" id="weight_publication" min="0" max="100" value="30" class="weight-slider">
+                            </div>
+                            <div class="weight-card weight-purple">
+                                <div class="weight-row">
+                                    <span><i class="fa-solid fa-microscope" aria-hidden="true"></i> Academic Experience Weight</span>
+                                    <strong id="weight-acad-val">20%</strong>
+                                </div>
+                                <input type="range" id="weight_academic" min="0" max="100" value="20" class="weight-slider">
+                            </div>
+                            <div class="weight-card weight-gold">
+                                <div class="weight-row">
+                                    <span><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Professional Experience Weight</span>
+                                    <strong id="weight-ind-val">15%</strong>
+                                </div>
+                                <input type="range" id="weight_industry" min="0" max="100" value="15" class="weight-slider">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section D: Resume Upload -->
+                <div class="form-panel">
+                    <div class="form-panel-header justify-between">
+                        <div class="form-header-left">
+                            <span class="section-badge amber">D</span>
+                            <div>
+                                <h3>Resume Upload</h3>
+                                <p>Upload a ZIP archive or select individual resume files</p>
+                            </div>
+                        </div>
+                        <div class="upload-mode-tabs" role="tablist" aria-label="Upload mode">
+                            <button type="button" class="upload-mode-tab active" id="tab-mode-zip" data-upload-mode="zip" role="tab" aria-selected="true">
+                                <i class="fa-solid fa-file-zipper" aria-hidden="true"></i> ZIP Archive
+                            </button>
+                            <button type="button" class="upload-mode-tab" id="tab-mode-files" data-upload-mode="files" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-file-lines" aria-hidden="true"></i> Individual Resumes
+                            </button>
+                        </div>
+                    </div>
+                    <div class="form-panel-body">
+                        <div class="upload-dropzone" id="upload-dropzone">
+                            <div class="upload-icon-circle"><i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i></div>
+                            <div class="upload-title" id="upload-dropzone-title">Drag &amp; drop candidate resumes ZIP archive here</div>
+                            <p class="upload-subtitle" id="upload-dropzone-subtitle">Supports .ZIP archive containing PDF, DOCX, or TXT resumes</p>
+                            <input type="file" id="zip_file_input" accept=".zip" class="hidden">
+                            <input type="file" id="individual_files_input" accept=".pdf,.docx,.txt" multiple class="hidden">
+                            <button type="button" class="btn btn-outline" id="btn-browse-file">
+                                <i class="fa-solid fa-folder-open" aria-hidden="true"></i> Browse Files
+                            </button>
+                            <div id="selected-file-name" class="selected-file-summary hidden"></div>
+                        </div>
+                        <div id="selected-files-list" class="selected-files-list hidden"></div>
+                        <div id="upload-progress-wrap" class="upload-progress-wrap hidden">
+                            <div class="upload-progress-row">
+                                <span id="upload-progress-label">Uploading resumes...</span>
+                                <span id="upload-progress-pct">0%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill fill-blue" id="upload-progress-fill" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-footer-bar">
+                    <button type="button" class="btn btn-outline" id="btn-cancel-create-bottom">Cancel</button>
+                    <button type="submit" class="btn btn-coral btn-lg" id="btn-submit-session">
+                        <i class="fa-solid fa-play" aria-hidden="true"></i> Create Selection Session &amp; Start Processing
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- ================= PAGE 4: PROCESSING MONITOR ================= -->
+        <section id="page-processing" class="page-view" aria-label="Session Processing Monitor">
+            <div class="campus-banner compact-banner">
+                <div class="banner-content">
+                    <div class="banner-eyebrow">
+                        <span id="proc-session-title">Session ID: —</span>
+                    </div>
+                    <h1 class="banner-title">Processing Candidate Resumes</h1>
+                    <p class="banner-subtitle" id="proc-detail-msg">Preparing resume screening pipeline...</p>
+                </div>
+            </div>
+
+            <div class="panel processing-panel">
+                <div class="processing-top">
+                    <div class="processing-stage-info">
+                        <span class="status-badge status-processing" id="proc-stage-badge">STARTING</span>
+                        <span class="processing-hint" id="proc-status-hint">Live updates refresh automatically every 2 seconds.</span>
+                    </div>
+                    <div class="processing-pct-box">
+                        <span class="processing-pct" id="proc-percentage-text">0%</span>
+                        <span class="processing-pct-label">Complete</span>
+                    </div>
+                </div>
+
+                <div class="progress-track progress-track-lg">
+                    <div class="progress-fill fill-teal" id="proc-bar-fill" style="width: 0%;"></div>
+                </div>
+
+                <div class="processing-stats-grid">
+                    <div class="mini-stat mini-blue">
+                        <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                        <span class="mini-stat-label">Total Resumes</span>
+                        <strong class="mini-stat-value" id="proc-stat-total">0</strong>
+                    </div>
+                    <div class="mini-stat mini-teal">
+                        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                        <span class="mini-stat-label">Processed</span>
+                        <strong class="mini-stat-value" id="proc-stat-processed">0</strong>
+                    </div>
+                    <div class="mini-stat mini-amber">
+                        <i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i>
+                        <span class="mini-stat-label">Failed / Flagged</span>
+                        <strong class="mini-stat-value" id="proc-stat-failed">0</strong>
+                    </div>
+                </div>
+
+                <div class="processing-action-bar hidden" id="proc-action-bar">
+                    <button type="button" class="btn btn-teal btn-lg" id="btn-view-results">
+                        <i class="fa-solid fa-award" aria-hidden="true"></i> View Candidates &amp; Shortlist
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 5: INDIVIDUAL SESSION RESULTS ================= -->
+        <section id="page-results" class="page-view" aria-label="Session Results">
+
+            <!-- Session Gradient Banner with Campus Illustration -->
+            <div class="campus-banner session-banner">
+                <div class="banner-content">
+                    <div class="banner-breadcrumb">
+                        <button type="button" class="breadcrumb-back" id="btn-back-dashboard">
+                            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Dashboard
+                        </button>
+                        <span class="breadcrumb-sep">/</span>
+                        <span id="res-session-id">SES-2026-0001</span>
+                        <span class="banner-status-pill" id="res-session-status-pill">● Completed</span>
+                    </div>
+                    <h1 class="banner-title" id="res-job-title">Candidate Evaluation Results</h1>
+                    <div class="banner-meta-row">
+                        <span id="res-session-date">—</span>
+                        <span class="meta-dot">·</span>
+                        <span id="res-session-total">0 resumes</span>
+                        <button type="button" class="btn-banner-download" id="btn-download-report" title="Download Shortlisting Report (CSV)">
+                            <i class="fa-solid fa-arrow-down" aria-hidden="true"></i> Download report
+                        </button>
+                    </div>
+                </div>
+                <div class="banner-illustration" aria-hidden="true">
+                    <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet">
+                        <circle cx="290" cy="48" r="30" fill="#FFBD56" fill-opacity="0.92"/>
+                        <path d="M58 26c6-5 12-5 17 0 5-5 11-5 17 0" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M98 18c4-4 9-4 13 0 4-4 9-4 13 0" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.8" stroke-linecap="round"/>
+                        <path d="M0 150C40 105 95 96 165 115C225 132 295 85 360 100V150H0Z" fill="#0E6F68" fill-opacity="0.48"/>
+                        <path d="M88 150C140 122 215 118 290 132C325 138 348 134 360 130V150H88Z" fill="#095652" fill-opacity="0.5"/>
+                        <rect x="132" y="54" width="136" height="96" rx="3" fill="#E9966E"/>
+                        <rect x="132" y="54" width="136" height="8" fill="#C96F4B"/>
+                        <rect x="122" y="70" width="54" height="80" rx="2" fill="#DC835B"/>
+                        <rect x="268" y="62" width="56" height="88" rx="2" fill="#C9704D"/>
+                        <rect x="268" y="62" width="56" height="7" fill="#A9583B"/>
+                        <rect x="190" y="34" width="44" height="22" rx="2" fill="#F2AA84"/>
+                        <polygon points="184,34 212,18 240,34" fill="#B85D3E"/>
+                        <g fill="#1E3F60">
+                            <rect x="196" y="40" width="8" height="10" rx="1"/>
+                            <rect x="210" y="40" width="8" height="10" rx="1"/>
+                            <rect x="224" y="40" width="4" height="10" rx="1"/>
+                            <rect x="182" y="68" width="11" height="14" rx="1"/>
+                            <rect x="199" y="68" width="11" height="14" rx="1"/>
+                            <rect x="216" y="68" width="11" height="14" rx="1"/>
+                            <rect x="233" y="68" width="11" height="14" rx="1"/>
+                            <rect x="250" y="68" width="11" height="14" rx="1"/>
+                            <rect x="182" y="90" width="11" height="14" rx="1"/>
+                            <rect x="199" y="90" width="11" height="14" rx="1"/>
+                            <rect x="216" y="90" width="11" height="14" rx="1"/>
+                            <rect x="233" y="90" width="11" height="14" rx="1"/>
+                            <rect x="250" y="90" width="11" height="14" rx="1"/>
+                            <rect x="132" y="82" width="9" height="13" rx="1"/>
+                            <rect x="147" y="82" width="9" height="13" rx="1"/>
+                            <rect x="161" y="82" width="9" height="13" rx="1"/>
+                            <rect x="132" y="102" width="9" height="13" rx="1"/>
+                            <rect x="147" y="102" width="9" height="13" rx="1"/>
+                            <rect x="161" y="102" width="9" height="13" rx="1"/>
+                            <rect x="278" y="78" width="10" height="13" rx="1"/>
+                            <rect x="294" y="78" width="10" height="13" rx="1"/>
+                            <rect x="309" y="78" width="10" height="13" rx="1"/>
+                            <rect x="278" y="99" width="10" height="13" rx="1"/>
+                            <rect x="294" y="99" width="10" height="13" rx="1"/>
+                            <rect x="309" y="99" width="10" height="13" rx="1"/>
+                            <path d="M208 150v-22a11 11 0 0 1 22 0v22z"/>
+                            <rect x="184" y="124" width="12" height="26" rx="1"/>
+                            <rect x="242" y="124" width="12" height="26" rx="1"/>
+                        </g>
+                        <g>
+                            <rect x="74" y="114" width="4" height="36" fill="#133A38"/>
+                            <circle cx="76" cy="100" r="18" fill="#1A8A73"/>
+                            <circle cx="82" cy="96" r="10" fill="#27A88C"/>
+                            <rect x="108" y="122" width="4" height="28" fill="#133A38"/>
+                            <circle cx="110" cy="112" r="14" fill="#127563"/>
+                            <rect x="334" y="110" width="4" height="40" fill="#133A38"/>
+                            <circle cx="336" cy="96" r="17" fill="#1A8A73"/>
+                            <rect x="312" y="122" width="3" height="28" fill="#133A38"/>
+                            <circle cx="313" cy="114" r="12" fill="#27A88C"/>
+                            <rect x="50" y="124" width="3" height="26" fill="#133A38"/>
+                            <circle cx="51" cy="114" r="13" fill="#127563"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Dedicated High-Visibility Session Requirements Panel -->
+            <div class="requirements-panel">
+                <div class="req-header">
+                    <h2>Session requirements</h2>
+                    <button type="button" class="weights-toggle" id="btn-toggle-weights" aria-expanded="false" aria-controls="req-weights-drawer">
+                        <i class="fa-solid fa-caret-right" id="weights-toggle-icon" aria-hidden="true"></i>
+                        <span>Scoring weights</span>
+                    </button>
+                </div>
+
+                <div class="req-grid-row">
+                    <div class="req-item">
+                        <span class="req-label"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Required degree</span>
+                        <strong class="req-value" id="req-degree">—</strong>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-label"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Minimum experience</span>
+                        <strong class="req-value" id="req-min-exp">—</strong>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-label"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Minimum publications</span>
+                        <strong class="req-value" id="req-min-pubs">—</strong>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-label"><i class="fa-regular fa-calendar" aria-hidden="true"></i> Publication window</span>
+                        <strong class="req-value" id="req-pub-window">—</strong>
+                    </div>
+                    <div class="req-item">
+                        <span class="req-label"><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Shortlist target</span>
+                        <strong class="req-value" id="req-top-n">—</strong>
+                    </div>
+                </div>
+
+                <div class="req-specializations-strip">
+                    <span class="req-spec-label">Accepted specializations</span>
+                    <div class="req-spec-badges" id="req-spec-badges"></div>
+                </div>
+
+                <!-- Expandable Scoring Weights -->
+                <div class="weights-drawer hidden" id="req-weights-drawer">
+                    <div class="weights-display-grid" id="req-weights-grid"></div>
+                </div>
+            </div>
+
+            <!-- EXACTLY FOUR INTERACTIVE RESULT CARDS -->
+            <div class="result-cards-grid" role="tablist" aria-label="Candidate result filters">
+                <button type="button" class="result-card card-blue active" id="rcard-all" data-filter="all" role="tab" aria-selected="true">
+                    <span class="rcard-icon"><i class="fa-solid fa-bars" aria-hidden="true"></i></span>
+                    <span class="rcard-body">
+                        <span class="rcard-label">All candidates</span>
+                        <span class="rcard-count" id="rcount-all">0</span>
+                    </span>
+                </button>
+
+                <button type="button" class="result-card card-teal" id="rcard-shortlisted-eligible" data-filter="shortlisted_eligible" role="tab" aria-selected="false">
+                    <span class="rcard-icon"><i class="fa-regular fa-star" aria-hidden="true"></i></span>
+                    <span class="rcard-body">
+                        <span class="rcard-label">Shortlisted &amp; eligible</span>
+                        <span class="rcard-count" id="rcount-shortlisted-eligible">0</span>
+                    </span>
+                </button>
+
+                <button type="button" class="result-card card-coral" id="rcard-ineligible" data-filter="ineligible" role="tab" aria-selected="false">
+                    <span class="rcard-icon"><i class="fa-solid fa-xmark" aria-hidden="true"></i></span>
+                    <span class="rcard-body">
+                        <span class="rcard-label">Ineligible</span>
+                        <span class="rcard-count" id="rcount-ineligible">0</span>
+                    </span>
+                </button>
+
+                <button type="button" class="result-card card-amber" id="rcard-flagged" data-filter="flagged" role="tab" aria-selected="false">
+                    <span class="rcard-icon"><i class="fa-regular fa-flag" aria-hidden="true"></i></span>
+                    <span class="rcard-body">
+                        <span class="rcard-label">Flagged</span>
+                        <span class="rcard-count" id="rcount-flagged">0</span>
+                    </span>
+                </button>
+            </div>
+
+            <!-- Candidate Results Panel -->
+            <div class="panel results-panel">
+                <div class="results-toolbar">
+                    <div class="panel-heading">
+                        <h2 id="results-panel-title">Candidate results</h2>
+                    </div>
+                    <div class="results-controls" id="results-controls-wrap">
+                        <div class="search-wrap">
+                            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                            <input type="text" id="search-candidate" class="form-control search-input" placeholder="Search candidates..." aria-label="Search candidates by name, email, or designation">
+                        </div>
+                        <select id="sort-by" class="form-control sort-select" aria-label="Sort candidates">
+                            <option value="rank" selected>Sort by rank</option>
+                            <option value="final_score">Sort by final score</option>
+                            <option value="name">Sort by candidate name</option>
+                        </select>
+                        <!-- Kept hidden for compatibility with existing JS/filters if referenced -->
+                        <select id="filter-status" class="hidden" aria-hidden="true">
+                            <option value="">All Statuses</option>
+                            <option value="shortlisted">Shortlisted Only</option>
+                            <option value="eligible">Eligible Only</option>
+                            <option value="ineligible">Ineligible Only</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Standard Candidate Results Table (8 clean columns, zero horizontal scroll) -->
+                <div class="table-wrap" id="candidates-table-wrap">
+                    <table class="data-table candidates-table" id="table-candidates">
+                        <thead>
+                            <tr>
+                                <th class="col-rank">Rank</th>
+                                <th class="col-cand">Candidate</th>
+                                <th class="col-qual">Qualification</th>
+                                <th class="col-exp">Exp.</th>
+                                <th class="col-pubs">Pubs</th>
+                                <th class="col-score">Score</th>
+                                <th class="col-cstatus">Status</th>
+                                <th class="col-profile">Profile</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody-candidates">
+                            <tr>
+                                <td colspan="8" class="table-state">
+                                    <i class="fa-solid fa-spinner fa-spin fa-lg" aria-hidden="true"></i>
+                                    <p>Loading candidate evaluations...</p>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Simplified Flagged Resumes Strip (NO raw extracted text ever!) -->
+                <div id="flagged-resumes-section" class="flagged-strip-list hidden"></div>
+            </div>
+        </section>
+
+        <!-- ================= PAGE 6: SINGLE-PAGE CANDIDATE PROFILE (NO TABS) ================= -->
+        <section id="page-candidate-profile" class="page-view" aria-label="Candidate Profile">
+
+            <!-- 10.1 Profile Header Banner -->
+            <div class="campus-banner profile-banner">
+                <div class="profile-banner-top">
+                    <button type="button" class="breadcrumb-back" id="btn-back-to-results">
+                        <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Session Results
+                    </button>
+                    <button type="button" class="btn-banner-download" id="btn-prof-view-resume">
+                        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i> View Resume
+                    </button>
+                </div>
+
+                <div class="profile-banner-main">
+                    <div class="profile-identity">
+                        <div class="profile-avatar-lg" id="prof-avatar">AB</div>
+                        <div class="profile-identity-text">
+                            <div class="profile-status-row">
+                                <span class="status-badge" id="prof-status-badge">—</span>
+                                <span class="profile-rank-chip" id="prof-rank-chip">—</span>
+                                <span class="profile-id-chip" id="prof-id-chip">—</span>
+                            </div>
+                            <h1 class="profile-name" id="prof-name">Candidate Name</h1>
+                            <p class="profile-desig" id="prof-desig">—</p>
+                            <div class="profile-qual-line" id="prof-qual-line"></div>
+                            <div class="profile-contact-row">
+                                <span><i class="fa-regular fa-envelope" aria-hidden="true"></i> <span id="prof-email">N/A</span></span>
+                                <span><i class="fa-solid fa-phone" aria-hidden="true"></i> <span id="prof-phone">N/A</span></span>
+                                <span><i class="fa-regular fa-file-lines" aria-hidden="true"></i> <span id="prof-file">N/A</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-score-hero">
+                        <div class="profile-score-num" id="prof-hero-score">0</div>
+                        <div class="profile-score-denom">out of 100</div>
+                        <div class="profile-score-label">Final Score</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10.2 Compact Summary Cards -->
+            <div class="profile-summary-grid">
+                <div class="summary-stat s-blue">
+                    <span class="summary-stat-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
                     <div>
-                        <span class="badge badge-shortlisted" id="modal-cand-status-badge">SHORTLISTED</span>
-                        <div class="text-xs text-muted mt-1" id="modal-cand-rank-text">Ranked #1</div>
+                        <span class="summary-stat-label">Final Score</span>
+                        <strong class="summary-stat-val" id="prof-sum-score">N/A</strong>
                     </div>
-                    <div class="flex gap-4 items-center">
-                        <div class="text-right text-xs" style="line-height: 1.4;">
-                            <div>Edu: <strong id="modal-cand-edu-score">-</strong> | Pub: <strong id="modal-cand-pub-score">-</strong></div>
-                            <div>Acad Exp (40% Dur / 60% Tier): <strong id="modal-cand-acad-score">-</strong></div>
-                            <div>Ind Exp (40% Dur / 60% Tier): <strong id="modal-cand-ind-score">-</strong></div>
+                </div>
+                <div class="summary-stat s-teal">
+                    <span class="summary-stat-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="summary-stat-label">Candidate Rank</span>
+                        <strong class="summary-stat-val" id="prof-sum-rank">N/A</strong>
+                    </div>
+                </div>
+                <div class="summary-stat s-gold">
+                    <span class="summary-stat-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="summary-stat-label">Highest Inst. Tier</span>
+                        <div class="summary-stat-val" id="prof-sum-tier">N/A</div>
+                    </div>
+                </div>
+                <div class="summary-stat s-purple">
+                    <span class="summary-stat-icon"><i class="fa-solid fa-microscope" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="summary-stat-label">Academic Exp.</span>
+                        <strong class="summary-stat-val" id="prof-sum-acad">0 years</strong>
+                    </div>
+                </div>
+                <div class="summary-stat s-navy">
+                    <span class="summary-stat-icon"><i class="fa-solid fa-briefcase" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="summary-stat-label">Professional Exp.</span>
+                        <strong class="summary-stat-val" id="prof-sum-prof">0 years</strong>
+                    </div>
+                </div>
+                <div class="summary-stat s-coral">
+                    <span class="summary-stat-icon"><i class="fa-solid fa-book-bookmark" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="summary-stat-label">Publications</span>
+                        <strong class="summary-stat-val" id="prof-sum-pubs">0</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10.3 Two-Column Score Breakdown & Eligibility Evaluation -->
+            <div class="profile-two-col">
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-heading">
+                            <i class="fa-solid fa-chart-bar icon-blue" aria-hidden="true"></i>
+                            <h2>Score Breakdown</h2>
                         </div>
-                        <div class="text-right">
-                            <div class="font-bold text-xl text-primary" id="modal-cand-final-score">89.5</div>
-                            <div class="text-xs text-muted">Final Score</div>
+                        <span class="score-pill-total" id="prof-breakdown-total">0 / 100</span>
+                    </div>
+                    <div class="panel-body">
+                        <div class="breakdown-list" id="prof-score-breakdown"></div>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-heading">
+                            <i class="fa-solid fa-clipboard-check icon-teal" aria-hidden="true"></i>
+                            <h2>Eligibility Evaluation</h2>
                         </div>
+                        <span class="status-badge" id="prof-elig-badge">—</span>
                     </div>
-                </div>
-
-                <div class="card-inner mb-3">
-                    <h4 class="mb-2"><i class="fa-solid fa-id-card text-muted"></i> Contact & Personal Info</h4>
-                    <div class="form-grid-2 text-xs">
-                        <div><strong>Email:</strong> <span id="modal-cand-email">-</span></div>
-                        <div><strong>Phone:</strong> <span id="modal-cand-phone">-</span></div>
-                        <div><strong>Source File:</strong> <span id="modal-cand-file">-</span></div>
-                        <div><strong>Candidate ID:</strong> <span id="modal-cand-id">-</span></div>
-                    </div>
-                </div>
-
-                <div class="card-inner mb-3">
-                    <h4 class="mb-2"><i class="fa-solid fa-clipboard-check text-muted"></i> Evaluation Flags</h4>
-                    <ul class="text-xs text-muted" id="modal-cand-reasons" style="padding-left: 1.25rem;"></ul>
-                </div>
-
-                <div class="card-inner mb-3">
-                    <h4 class="mb-2"><i class="fa-solid fa-graduation-cap text-muted"></i> Education Qualifications</h4>
-                    <div class="table-container">
-                        <table class="custom-table sm">
-                            <thead>
-                                <tr>
-                                    <th>Level</th>
-                                    <th>Degree</th>
-                                    <th>Specialization</th>
-                                    <th>University</th>
-                                    <th>Year</th>
-                                    <th>Tier</th>
-                                </tr>
-                            </thead>
-                            <tbody id="modal-tbody-education"></tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <div class="card-inner mb-3">
-                    <h4 class="mb-2"><i class="fa-solid fa-book-bookmark text-muted"></i> Research Publications</h4>
-                    <div class="table-container">
-                        <table class="custom-table sm">
-                            <thead>
-                                <tr>
-                                    <th>Type</th>
-                                    <th>Title</th>
-                                    <th>Venue / Publisher</th>
-                                    <th>Year</th>
-                                    <th>Tier</th>
-                                </tr>
-                            </thead>
-                            <tbody id="modal-tbody-publications"></tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <div class="form-grid-2">
-                    <div class="card-inner">
-                        <h4 class="mb-2"><i class="fa-solid fa-graduation-cap text-muted"></i> Academic Fellowships</h4>
-                        <div id="modal-list-academic" class="text-xs"></div>
-                    </div>
-                    <div class="card-inner">
-                        <h4 class="mb-2"><i class="fa-solid fa-chalkboard-user text-muted"></i> Professional / Teaching Experience</h4>
-                        <div id="modal-list-industry" class="text-xs"></div>
+                    <div class="panel-body">
+                        <div class="elig-checks-list" id="prof-eligibility-list"></div>
                     </div>
                 </div>
             </div>
-            <div class="modal-footer">
-                <button class="btn btn-secondary" id="btn-close-modal-footer">Close Profile</button>
-            </div>
-        </div>
-    </div>
 
-    <!-- ================= FLAGGED RESUMES MODAL ================= -->
-    <div id="modal-failed-candidates" class="modal-backdrop hidden">
-        <div class="modal-dialog">
-            <div class="modal-header">
-                <div>
-                    <h3 class="modal-title" style="color: var(--rose-danger);"><i class="fa-solid fa-triangle-exclamation"></i> Flagged Candidate Resumes</h3>
-                    <p class="text-xs text-muted">Faculty Review Console</p>
+            <!-- 10.4 Educational Qualifications -->
+            <div class="panel">
+                <div class="panel-header">
+                    <div class="panel-heading">
+                        <i class="fa-solid fa-graduation-cap icon-purple" aria-hidden="true"></i>
+                        <h2>Educational Qualifications</h2>
+                        <span class="count-pill" id="prof-edu-count">0</span>
+                    </div>
                 </div>
-                <button class="modal-close" id="btn-close-failed-modal"><i class="fa-solid fa-xmark"></i></button>
+                <div class="table-wrap">
+                    <table class="data-table profile-table">
+                        <thead>
+                            <tr>
+                                <th class="col-lvl">Level</th>
+                                <th class="col-deg">Degree</th>
+                                <th class="col-spec">Specialization</th>
+                                <th class="col-uni">University / Institution</th>
+                                <th class="col-yr">Year</th>
+                                <th class="col-tier">Tier</th>
+                            </tr>
+                        </thead>
+                        <tbody id="prof-tbody-education"></tbody>
+                    </table>
+                </div>
             </div>
-            <div class="modal-body">
-                <div id="failed-candidates-list"></div>
+
+            <!-- 10.5 & 10.6 Professional / Teaching & Academic / Research Experience -->
+            <div class="profile-two-col">
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-heading">
+                            <i class="fa-solid fa-briefcase icon-gold" aria-hidden="true"></i>
+                            <h2>Professional &amp; Teaching Experience</h2>
+                        </div>
+                        <span class="count-pill pill-gold" id="prof-exp-total-badge">0 years</span>
+                    </div>
+                    <div class="panel-body" id="prof-list-professional"></div>
+                </div>
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <div class="panel-heading">
+                            <i class="fa-solid fa-microscope icon-purple" aria-hidden="true"></i>
+                            <h2>Academic &amp; Research Experience</h2>
+                        </div>
+                        <span class="count-pill pill-purple" id="prof-acad-total-badge">0 years</span>
+                    </div>
+                    <div class="panel-body" id="prof-list-academic"></div>
+                </div>
             </div>
-            <div class="modal-footer">
-                <button class="btn btn-secondary" id="btn-close-failed-modal-footer">Close Console</button>
+
+            <!-- 10.7 Research Publications -->
+            <div class="panel">
+                <div class="panel-header flex-wrap">
+                    <div class="panel-heading">
+                        <i class="fa-solid fa-book-bookmark icon-teal" aria-hidden="true"></i>
+                        <h2>Research Publications</h2>
+                        <span class="count-pill pill-teal" id="prof-pub-count">0</span>
+                    </div>
+                    <div class="pub-header-meta" id="prof-pub-meta"></div>
+                </div>
+                <div class="table-wrap">
+                    <table class="data-table profile-table pub-table">
+                        <thead>
+                            <tr>
+                                <th class="col-ptype">Type</th>
+                                <th class="col-ptitle">Title</th>
+                                <th class="col-pvenue">Venue / Publisher</th>
+                                <th class="col-yr">Year</th>
+                                <th class="col-tier">Tier</th>
+                            </tr>
+                        </thead>
+                        <tbody id="prof-tbody-publications"></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="profile-bottom-bar">
+                <button type="button" class="btn btn-outline" id="btn-back-to-results-bottom">
+                    <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to Session Results
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= INFO MODAL FOR ORIGINAL RESUME PREVIEW LIMITATION ================= -->
+    <div id="modal-resume-info" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-resume-info-title">
+        <div class="modal-card">
+            <div class="modal-card-header">
+                <h3 id="modal-resume-info-title"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i> Original Resume Access</h3>
+                <button type="button" class="modal-close-btn" id="btn-close-resume-info" aria-label="Close dialog">
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                </button>
+            </div>
+            <div class="modal-card-body">
+                <p class="modal-lead">Direct browser preview for <strong id="resume-info-filename">this resume</strong> is not yet supported by the existing backend API.</p>
+                <p class="modal-note">To keep backend files unchanged as requested, no file-serving endpoint was added and raw extracted text is hidden. Once a backend download/preview endpoint is enabled, this button will open the original document directly.</p>
+            </div>
+            <div class="modal-card-footer">
+                <button type="button" class="btn btn-blue" id="btn-ok-resume-info">Got it</button>
             </div>
         </div>
     </div>
 
     <!-- JavaScript App -->
-    <script src="js/app.js"></script>
+    <script src="js/app.js?v=5"></script>
 </body>
 </html>
