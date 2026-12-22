@@ -1,90 +1,190 @@
 {
   "session_id": "SES-2026-0003",
   "job_meta": {
-    "job_title": "Assistant Professor – Computer Science",
+    "job_title": "Teaching Faculty – Computer Science and Engineering",
     "required_degree": "PhD",
-    "required_specialization": "Mathematics",
-    "minimum_experience_years": 3.0,
-    "minimum_publications": 2,
-    "publication_window_years": 5,
-    "top_n_requested": 3,
+    "required_specialization": "Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications",
+    "minimum_experience_years": 1.0,
+    "minimum_publications": 1,
+    "publication_window_years": 7,
+    "top_n_requested": 5,
     "scoring_weights": {
-      "education": 0.3,
-      "publication": 0.18,
-      "academic_experience": 0.1,
-      "industry_experience": 0.42
+      "education": 0.25,
+      "publication": 0.15,
+      "academic_experience": 0.4,
+      "industry_experience": 0.2
     }
   },
-  "top_shortlisted_candidates": [],
+  "top_shortlisted_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND-0008",
+      "candidate_name": "SUJIT SANGRAM SAHOO",
+      "final_score": 44.11,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.762,
+        "publication_score": 0.8114,
+        "academic_experience_score": 0.0,
+        "industry_experience_score": 0.6445
+      }
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND-0002",
+      "candidate_name": "BHUMIKA SHAH",
+      "final_score": 40.13,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.66,
+        "publication_score": 0.646,
+        "academic_experience_score": 0.0,
+        "industry_experience_score": 0.697
+      }
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "final_score": 38.0,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.63,
+        "publication_score": 0.686,
+        "academic_experience_score": 0.0,
+        "industry_experience_score": 0.598
+      }
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Ashish Kumar Soni",
+      "final_score": 36.1,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.594,
+        "publication_score": 0.4876,
+        "academic_experience_score": 0.0,
+        "industry_experience_score": 0.697
+      }
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. AFZAL BEG",
+      "final_score": 34.27,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.5838,
+        "publication_score": 0.448,
+        "academic_experience_score": 0.0,
+        "industry_experience_score": 0.6475
+      }
+    }
+  ],
   "all_evaluated_candidates": [
     {
-      "rank": null,
-      "candidate_id": "CAND-0005",
-      "candidate_name": "Sujit Sangram Sahoo",
-      "eligible": false,
-      "shortlisted": false,
-      "final_score": 64.56,
+      "rank": 1,
+      "candidate_id": "CAND-0008",
+      "candidate_name": "SUJIT SANGRAM SAHOO",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 44.11,
       "reasons": [
+        "SHORTLISTED: Ranked #1 among eligible candidates (Score: 44.11/100)",
         "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
-        "Required specialization 'Mathematics' not matched in candidate streams: Information Technology, Information security, Information Technology",
-        "Minimum experience met: candidate has 6.5 yrs relevant experience (Academic: 0 yrs, Professional: 6.25 yrs) [calculated_from_history] vs required 3.0 yrs",
-        "Publication criteria met: 13 publications within the last 5 years vs required 2"
+        "Specialization matched: 'Information Technology' matches required 'Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications'",
+        "Minimum experience met: candidate has 6.5 yrs relevant experience (Academic: 0 yrs, Professional: 6.25 yrs) [calculated_from_history] vs required 1.0 yrs",
+        "Publication criteria met: 14 publications within the last 7 years vs required 1"
       ]
     },
     {
-      "rank": null,
-      "candidate_id": "CAND-0001",
-      "candidate_name": "BHUMIKA SHAH",
-      "eligible": false,
-      "shortlisted": false,
-      "final_score": 58.91,
-      "reasons": [
-        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
-        "Required specialization 'Mathematics' not matched in candidate streams: Computer Science, Computer Science",
-        "Minimum experience met: candidate has 20.67 yrs relevant experience (Academic: 0 yrs, Professional: 17.25 yrs) [calculated_from_history] vs required 3.0 yrs",
-        "Publication criteria met: 4 publications within the last 5 years vs required 2"
-      ]
-    },
-    {
-      "rank": null,
-      "candidate_id": "CAND-0003",
-      "candidate_name": "Dr. Dharmendra Pathak",
-      "eligible": false,
-      "shortlisted": false,
-      "final_score": 56.82,
-      "reasons": [
-        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
-        "Required specialization 'Mathematics' not matched in candidate streams: Computer Science Engineering, Information Architecture & Software Engineering, Computer Science & Engineering",
-        "Minimum experience met: candidate has 15.5 yrs relevant experience (Academic: 0 yrs, Professional: 13.84 yrs) [calculated_from_history] vs required 3.0 yrs",
-        "Publication criteria met: 7 publications within the last 5 years vs required 2"
-      ]
-    },
-    {
-      "rank": null,
+      "rank": 2,
       "candidate_id": "CAND-0002",
-      "candidate_name": "Dr. Rakesh Bhatnagar",
-      "eligible": false,
-      "shortlisted": false,
-      "final_score": 46.27,
+      "candidate_name": "BHUMIKA SHAH",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 40.13,
       "reasons": [
+        "SHORTLISTED: Ranked #2 among eligible candidates (Score: 40.13/100)",
         "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
-        "Required specialization 'Mathematics' not matched in candidate streams: Computer Science, Computer Science, Computer Application, Electronics",
-        "Minimum experience met: candidate has 24.25 yrs relevant experience (Academic: 0 yrs, Professional: 83.51 yrs) [calculated_from_history] vs required 3.0 yrs",
-        "Publication criteria NOT met: 1 publications within the last 5 years vs required 2"
+        "Specialization matched: 'Computer Science' matches required 'Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications'",
+        "Minimum experience met: candidate has 20.67 yrs relevant experience (Academic: 0 yrs, Professional: 20.5 yrs) [calculated_from_history] vs required 1.0 yrs",
+        "Publication criteria met: 5 publications within the last 7 years vs required 1"
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 38.0,
+      "reasons": [
+        "SHORTLISTED: Ranked #3 among eligible candidates (Score: 38.0/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization token match: 'Computer Science Engineering' matches 'Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications'",
+        "Minimum experience met: candidate has 15.5 yrs relevant experience (Academic: 0 yrs, Professional: 13.84 yrs) [calculated_from_history] vs required 1.0 yrs",
+        "Publication criteria met: 9 publications within the last 7 years vs required 1"
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Ashish Kumar Soni",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 36.1,
+      "reasons": [
+        "SHORTLISTED: Ranked #4 among eligible candidates (Score: 36.1/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization alias match: 'Computer Science and Engineering' matches required category 'Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications'",
+        "Minimum experience met: candidate has 13.2 yrs relevant experience (Academic: 0 yrs, Professional: 13.200000000000001 yrs) [calculated_from_history] vs required 1.0 yrs",
+        "Publication criteria met: 5 publications within the last 7 years vs required 1"
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. AFZAL BEG",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 34.27,
+      "reasons": [
+        "SHORTLISTED: Ranked #5 among eligible candidates (Score: 34.27/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Computer Science' matches required 'Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications'",
+        "Minimum experience met: candidate has 13.5 yrs relevant experience (Academic: 0 yrs, Professional: 13.42 yrs) [calculated_from_history] vs required 1.0 yrs",
+        "Publication criteria met: 5 publications within the last 7 years vs required 1"
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Dr. Rakesh Bhatnagar",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 28.52,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #6 (Top 5 cutoff, Score: 28.52/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Computer Science' matches required 'Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications'",
+        "Minimum experience met: candidate has 24.25 yrs relevant experience (Academic: 0 yrs, Professional: 63.57 yrs) [calculated_from_history] vs required 1.0 yrs",
+        "Publication criteria met: 1 publications within the last 7 years vs required 1"
       ]
     },
     {
       "rank": null,
-      "candidate_id": "CAND-0004",
+      "candidate_id": "CAND-0007",
       "candidate_name": "Sourabh Pal",
       "eligible": false,
       "shortlisted": false,
-      "final_score": 27.08,
+      "final_score": 22.56,
       "reasons": [
         "Required degree 'PhD' not found. Candidate degrees: M.Tech, B.Tech, Diploma, 12th, 10th",
-        "Required specialization 'Mathematics' not matched in candidate streams: CSE, CSE, CSE",
-        "Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 3.0 yrs",
-        "Publication criteria met: 2 publications within the last 5 years vs required 2"
+        "Specialization alias match: 'CSE' matches required category 'Computer Science, Computer Engineering, Information Technology, Software Engineering, Computer Applications'",
+        "Minimum experience NOT met: candidate has 0 yrs relevant experience vs required 1.0 yrs",
+        "Publication criteria met: 2 publications within the last 7 years vs required 1"
       ]
     }
   ]

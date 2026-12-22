@@ -1,88 +1,16 @@
 {
   "session_id": "SES-2026-0005",
-  "total_candidates": 5,
+  "total_candidates": 7,
   "publication_classifications_by_candidate": [
     {
-      "candidate_id": "CAND-0004",
-      "candidate_name": "Dr. Chandan Patra",
-      "total_publications_evaluated": 12,
-      "publication_score": 0.9495,
+      "candidate_id": "CAND-0007",
+      "candidate_name": "KRITISHNU SANYAL",
+      "total_publications_evaluated": 3,
+      "publication_score": 0.48,
       "publications": [
         {
           "title": null,
-          "venue_name": "Phys. Rev. B",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Adv. Quantum Technol.",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "arXiv",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Scientific reports",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. Rev. Materials",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. Rev. Materials",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. Rev. B",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. Rev. B",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. Rev. B",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Supercond. Sci. Technol.",
+          "venue_name": "Economic and Political Weekly",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -90,31 +18,31 @@
         },
         {
           "title": null,
-          "venue_name": "Phys. Rev. B",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
+          "venue_name": "Ecology, Economy and Society - the INSEE Journal",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
           "year": null,
           "in_publication_window": true
         },
         {
           "title": null,
-          "venue_name": "Phys. Rev. B",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
+          "venue_name": "Redefining the Diversity and Dynamism of Natural Resources Management in the Global South (Volume VI)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
           "year": null,
           "in_publication_window": true
         }
       ]
     },
     {
-      "candidate_id": "CAND-0001",
-      "candidate_name": "Dr. Mitesh Kumar Solanki",
-      "total_publications_evaluated": 19,
-      "publication_score": 0.7335,
+      "candidate_id": "CAND-0005",
+      "candidate_name": "Dr. Amit Kumar",
+      "total_publications_evaluated": 3,
+      "publication_score": 0.48,
       "publications": [
         {
           "title": null,
-          "venue_name": "RSC Adv",
+          "venue_name": "Economic and Political Weekly",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -122,119 +50,7 @@
         },
         {
           "title": null,
-          "venue_name": "Next Materials",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys Status Solidi B Basic Res",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Journal of Materials Science: Materials in Electronics",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Applied Physics A",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Current Microwave Chemistry",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "J Cryst Growth",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Indian Journal of Physics",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Proceedings of the Institution of Mechanical Engineers, Part E: Journal of Process Mechanical Engineering",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "J. Process Mech. Eng. XRD",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Unknown",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Appl. Sci.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Mater. Today Proc.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Polycycl. Aromat. Compd.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Ferroelectrics",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Adsorpt. Sci. Technol.",
+          "venue_name": "National Academy Science Letters",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -247,10 +63,18 @@
           "venue_score": 0.33,
           "year": null,
           "in_publication_window": true
-        },
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Dr. Abhisek Ghosal",
+      "total_publications_evaluated": 27,
+      "publication_score": 0.7447,
+      "publications": [
         {
           "title": null,
-          "venue_name": "Nanomaterials",
+          "venue_name": "De Gruyter, Germany",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -258,9 +82,249 @@
         },
         {
           "title": null,
-          "venue_name": "IOP Conf Ser Mater Sci Eng",
+          "venue_name": "eTropic: Electronic Journal of Studies in the Tropics James Cook University, Australia",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "SYMPLOKE Sponsored by University of Nebraska Press",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "eTropic: Electronic Journal of Studies in the Tropics James Cook University, Australia",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Studies in the Novel",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "SYMPLOKE Sponsored by University of Nebraska Press",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Angelaki",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Deleuze and Guattari Studies",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "LIT: Literature Interpretation Theory",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "SARE",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "E-Tropic",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Indian Ocean World Studies / ISLE (Oxford) John Hopkins University Press",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Environment, Space, Place",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Visual Communication",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Modern Fiction Studies John Hopkins University Press",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Postcolonial Writing",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "The Routledge Companion to Humanism and Literature",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "History and Myth: Postcolonial Dimensions",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "The Monarch and (Non)human in Literature and Cinema: Western and Global Perspectives",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Literature Edited by Goutam Karmakar",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Horror Capital",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Routledge History of Senses",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Routledge Companion to Literature and Sound",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Śaudraka's Mḭbchakatika: A Reader",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Vernon Press, Spain",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Routledge, UK",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Lexington Books",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Dr. Aju Aravind",
+      "total_publications_evaluated": 4,
+      "publication_score": 0.4475,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Journal Of Literary and Cultural Disability Studies",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Film and Video",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "South Asian Popular Culture",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Annual Conference of Interdisciplinary Intersectional, and International Disability Studies, Centre for Culture and Disability Studies (CCDS), Liverpool Hope University, United Kingdom",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
           "year": null,
           "in_publication_window": true
         }
@@ -268,13 +332,13 @@
     },
     {
       "candidate_id": "CAND-0003",
-      "candidate_name": "Arghya Maity",
-      "total_publications_evaluated": 9,
-      "publication_score": 0.798,
+      "candidate_name": "Doyel Mukherjee",
+      "total_publications_evaluated": 6,
+      "publication_score": 0.531,
       "publications": [
         {
           "title": null,
-          "venue_name": "arXiv",
+          "venue_name": "Allied Publishers Pvt. Ltd.",
           "classified_tier": "Tier 3",
           "venue_score": 0.33,
           "year": null,
@@ -282,47 +346,7 @@
         },
         {
           "title": null,
-          "venue_name": "Physical Review A",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "arXiv",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "arXiv",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Physical Review A",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Physical Review A",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Physica A: Statistical Mechanics and its Applications",
+          "venue_name": "International Conference On Innovation and Sustainability: Research And Practice",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -330,7 +354,55 @@
         },
         {
           "title": null,
-          "venue_name": "Entropy",
+          "venue_name": "Globsyn Management Journal",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Globsyn Management Journal",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Globsyn Blog",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Globsyn Blog",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "candidate_name": "NITIRAJ SHETE",
+      "total_publications_evaluated": 10,
+      "publication_score": 0.7168,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "American Journal of Experimental Urology",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Urolithiasis",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -338,7 +410,63 @@
         },
         {
           "title": null,
-          "venue_name": "Advances in Computational Modeling and Simulation",
+          "venue_name": "The Journal of Vascular Access",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "American Journal of Experimental Urology",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Urology and Nephrology",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "American Journal of Experimental Urology",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Urolithiasis",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Urology",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Statistics and Applied Mathematics",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Endourology",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -348,13 +476,13 @@
     },
     {
       "candidate_id": "CAND-0002",
-      "candidate_name": "Anil Babubhai Hirpara",
-      "total_publications_evaluated": 13,
-      "publication_score": 0.7812,
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "total_publications_evaluated": 4,
+      "publication_score": 0.596,
       "publications": [
         {
           "title": null,
-          "venue_name": "Int. J. Thermophys.",
+          "venue_name": "J. Earth Syst. Sci.",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -362,7 +490,7 @@
         },
         {
           "title": null,
-          "venue_name": "J. Mater. Sci. Mater. Electron.",
+          "venue_name": "J. Earth Syst. Sci.",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -370,7 +498,7 @@
         },
         {
           "title": null,
-          "venue_name": "Appl. Surf. Sci. Adv.",
+          "venue_name": "Remote Sensing Applications: Society and Environment",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
           "year": null,
@@ -378,185 +506,9 @@
         },
         {
           "title": null,
-          "venue_name": "Appl. Phys. A.",
+          "venue_name": "Journal of Applied Remote Sensing",
           "classified_tier": "Tier 2",
           "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. Status Solidi Appl. Mater. Sci.",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. B Condens. Matter.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Phys. B Condens. Matter.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "J. Mater. Sci. Mater. Electron.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Mater. Today Proc.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Chem. Phys. Impact.",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Appl. Surf. Sci.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "J. Alloys Compd.",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Surfaces and Interfaces.",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0005",
-      "candidate_name": "Kaushal Purohit",
-      "total_publications_evaluated": 12,
-      "publication_score": 0.731,
-      "publications": [
-        {
-          "title": null,
-          "venue_name": "Annals of Physics",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Journal of Molecular Modeling",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Physica Scripta",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Journal of Mathematical Chemistry",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "The European Physical Journal Plus",
-          "classified_tier": "Tier 1",
-          "venue_score": 1.0,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Molecular Physics",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Unknown",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Unknown",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Proceeding of the DAE Syymp. on Nuclear Physics",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "National Conference on Advances in Physics Sciences for Sustainable Development",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "66th DAE Symposium on Nuclear Physics",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "XXV DAE-BRNS High Energy Physics Symposiums",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
           "year": null,
           "in_publication_window": true
         }

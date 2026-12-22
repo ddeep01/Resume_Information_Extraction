@@ -1,0 +1,438 @@
+{
+  "session_id": "SES-2026-0007",
+  "total_candidates": 9,
+  "university_classifications_by_candidate": [
+    {
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "education_degrees": [
+        {
+          "degree": "Doctor of Philosophy",
+          "specialization": "Electrical and Electronics Engineering",
+          "institution": "Indian Institute of Technology Delhi",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "Master of Engineering",
+          "specialization": "Instrumentation and Control",
+          "institution": "National Institute of Technical Teachers Training and Research (NITTTR)",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "Bachelor of Technology",
+          "specialization": "Electrical and Electronics Engineering",
+          "institution": "Uttarakhand Technical University (UTU)",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2015"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Junior Research Fellow",
+          "institution": "Centre for Automotive Research and Tribology, Indian Institute of Technology Delhi",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 0.5
+        },
+        {
+          "designation": "Post-doctoral Fellow",
+          "institution": "University of Hong Kong",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 4.3
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Delhi",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 0.0
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0010",
+      "candidate_name": "VIJAY KUMAR",
+      "education_degrees": [
+        {
+          "degree": "Ph.D. in Statistics",
+          "specialization": "Statistics",
+          "institution": "Indian Institute of Technology, Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "M.Sc. in Applied Statistics and Informatics",
+          "specialization": "Applied Statistics and Informatics",
+          "institution": "Indian Institute of Technology, Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2013"
+        },
+        {
+          "degree": "B.Sc. in Statistics and Mathematics",
+          "specialization": "Statistics and Mathematics",
+          "institution": "PPN Degree College, CSJM University, Kanpur",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2009"
+        },
+        {
+          "degree": "Intermediate",
+          "specialization": "Science",
+          "institution": "UP Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2005"
+        },
+        {
+          "degree": "High school",
+          "specialization": "Science",
+          "institution": "UP Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2003"
+        }
+      ],
+      "academic_experience_institutions": [
+        {
+          "designation": "Teaching Assistant",
+          "institution": "UPES Dehradun",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "duration_years": 0.25
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 0.25
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 0.25
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 0.25
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 0.25
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "duration_years": 0.25
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Sujit Sangram Sahoo",
+      "education_degrees": [
+        {
+          "degree": "Ph.D. in Information Technology",
+          "specialization": "Information Technology",
+          "institution": "Indian Institute of Information Technology Allahabad",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "M. Tech. in Computer Science",
+          "specialization": "Information security",
+          "institution": "National Institute of Technology Rourkela",
+          "classified_tier": "Tier 1",
+          "tier_score": 1.0,
+          "year_of_completion": "2014"
+        },
+        {
+          "degree": "B. Tech. in Information Technology",
+          "specialization": "Information Technology",
+          "institution": "Biju Patnaik University of Technology",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2008"
+        },
+        {
+          "degree": "12th in science",
+          "specialization": null,
+          "institution": "Council of Higher Secondary Education Odisha",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006"
+        },
+        {
+          "degree": "10th in Mathematics, Science and English",
+          "specialization": null,
+          "institution": "Board of Secondary Education Odisha",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0008",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Computer Science Engineering",
+          "institution": "Amity University Chhattisgarh",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "M.Tech.",
+          "specialization": "Information Architecture & Software Engineering",
+          "institution": "Devi Ahilya University (D.A.V.V.)",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2012"
+        },
+        {
+          "degree": "B.E.",
+          "specialization": "Computer Science & Engineering",
+          "institution": "Rajiv Gandhi Technical University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2009"
+        },
+        {
+          "degree": null,
+          "specialization": null,
+          "institution": "New Pink Flower H.S. School",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2005"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "candidate_name": "BHUMIKA SHAH",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Computer Science",
+          "institution": "Gujarat University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2020"
+        },
+        {
+          "degree": "MCA",
+          "specialization": "Computer Science",
+          "institution": "IGNOU",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2007"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Geomatics",
+          "institution": "Nirma University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2022"
+        },
+        {
+          "degree": "M.Tech.",
+          "specialization": "Geomatics",
+          "institution": "CEPT University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2017"
+        },
+        {
+          "degree": "B.E.",
+          "specialization": "Electronics and Communication",
+          "institution": "Silver Oak University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2015"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "candidate_name": "Dr. Akash Thakkar",
+      "education_degrees": [
+        {
+          "degree": "Ph.D. (Applied Mathematical Science)",
+          "specialization": "Applied Mathematical Science",
+          "institution": "Gujarat University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "M.Sc. (Mathematics)",
+          "specialization": "Mathematics",
+          "institution": "Gujarat University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2020"
+        },
+        {
+          "degree": "B.Sc. (Mathematics)",
+          "specialization": "Mathematics",
+          "institution": "Bhavan's Sheth R. A. College of Science, Gujarat University",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "HSC",
+          "specialization": null,
+          "institution": "Prakash High School, Gujarat Secondary and Higher Secondary Education Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2015"
+        },
+        {
+          "degree": "SSC",
+          "specialization": null,
+          "institution": "Prakash High School, Gujarat Secondary Education Board",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2013"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Ashish Kumar Soni",
+      "education_degrees": [
+        {
+          "degree": "PhD-CSE(P)",
+          "specialization": "Computer Science and Engineering",
+          "institution": "VNIT,NAGPUR",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2023"
+        },
+        {
+          "degree": "M.E (Software Engineering)",
+          "specialization": "Software Engineering",
+          "institution": "IET,DAVV,INDORE",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2018"
+        },
+        {
+          "degree": "Bachelor of Engineering(CSE)",
+          "specialization": "Computer Science and Engineering",
+          "institution": "Shree Institute of science & technology, Bhopal",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2010"
+        },
+        {
+          "degree": "Higher Secondary",
+          "specialization": null,
+          "institution": "School for excellence Seoni(M.P)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2006"
+        },
+        {
+          "degree": "High School",
+          "specialization": null,
+          "institution": "School for excellence Seoni(M.P)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2004"
+        }
+      ],
+      "academic_experience_institutions": []
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. AFZAL BEG",
+      "education_degrees": [
+        {
+          "degree": "Ph.D.",
+          "specialization": "Computer Science",
+          "institution": "Sarveapalli RadhaKrishnan University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2024"
+        },
+        {
+          "degree": "Master of Computer Science",
+          "specialization": "Computer Science",
+          "institution": "MakhanLal Chaturvedi Rastriya Patrakarita Avam sanchar Vishwavidhyalay (MCURPV)",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2014"
+        },
+        {
+          "degree": "Master of Social Work",
+          "specialization": "Social Work",
+          "institution": "Maharishi Mahesh Yogi Vedic Vishwavidhyalay",
+          "classified_tier": "Tier 3",
+          "tier_score": 0.33,
+          "year_of_completion": "2020"
+        },
+        {
+          "degree": "Bachelor of Computer Application",
+          "specialization": "Computer Application",
+          "institution": "Awadhesh Pratap Singh University",
+          "classified_tier": "Tier 2",
+          "tier_score": 0.66,
+          "year_of_completion": "2010"
+        },
+        {
+          "degree": "12th",
+          "specialization": null,
+          "institution": "BSEMP Bhopal (MP Board)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2007"
+        },
+        {
+          "degree": "10th",
+          "specialization": null,
+          "institution": "BSEMP Bhopal (MP Board)",
+          "classified_tier": null,
+          "tier_score": null,
+          "year_of_completion": "2005"
+        }
+      ],
+      "academic_experience_institutions": []
+    }
+  ]
+}

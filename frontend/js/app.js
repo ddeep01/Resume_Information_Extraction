@@ -678,7 +678,13 @@ async function loadFailedCandidatesCount() {
         if (res.ok) {
             const data = await res.json();
             const badge = document.getElementById('failed-count-badge');
-            if (badge) badge.textContent = data.failed_count || 0;
+            if (badge) {
+                const manual = data.manual_screening_count || 0;
+                const procFailed = data.processing_failed_count || 0;
+                badge.textContent = (manual > 0 || procFailed > 0)
+                    ? `${manual} manual / ${procFailed} failed`
+                    : (data.failed_count || 0);
+            }
         }
     } catch (e) {
         console.error("Failed candidates fetch error:", e);
@@ -928,18 +934,19 @@ async function openFailedCandidatesModal() {
                 </div>`;
         } else {
             data.failed_candidates.forEach(f => {
+                const isManual = f.error && (f.error.toLowerCase().includes('manual screening required') || f.error.includes('25,000'));
                 const item = document.createElement('div');
                 item.className = 'card-inner mb-3';
-                item.style.borderColor = 'var(--rose-border)';
+                item.style.borderColor = isManual ? 'var(--amber-border, #f59e0b)' : 'var(--rose-border)';
                 item.innerHTML = `
                     <div class="flex justify-between items-center mb-2">
                         <div>
-                            <strong class="text-danger font-semibold"><i class="fa-solid fa-file-excel"></i> ${escapeHtml(f.filename)}</strong>
+                            <strong class="${isManual ? 'text-warning' : 'text-danger'} font-semibold"><i class="fa-solid ${isManual ? 'fa-user-check' : 'fa-file-excel'}"></i> ${escapeHtml(f.filename)}</strong>
                             <span class="text-xs text-muted ml-2">ID: ${f.candidate_id}</span>
                         </div>
-                        <span class="badge ${f.error && f.error.includes('25,000') ? 'badge-tier2' : 'badge-failed'}">${f.error && f.error.includes('25,000') ? 'MANUAL SCREENING REQUIRED' : 'EXTRACTION ERROR'}</span>
+                        <span class="badge ${isManual ? 'badge-tier2' : 'badge-failed'}">${isManual ? 'MANUAL SCREENING REQUIRED' : 'EXTRACTION ERROR'}</span>
                     </div>
-                    <div class="text-xs text-danger mb-2"><strong>Reason / Log:</strong> ${escapeHtml(f.error)}</div>
+                    <div class="text-xs ${isManual ? 'text-muted' : 'text-danger'} mb-2"><strong>Reason / Log:</strong> ${escapeHtml(f.error)}</div>
                     <div class="text-xs font-semibold mb-1 text-muted">Raw Extracted Resume Text (Faculty Review):</div>
                     <div class="raw-code-box">${escapeHtml(f.raw_text)}</div>
                 `;

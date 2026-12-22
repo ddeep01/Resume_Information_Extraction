@@ -375,12 +375,12 @@ def test_filter_publications_by_window():
     ]
     # Current year = 2026, window = 3 years -> min_year = 2023
     filtered = filter_publications_by_window(pubs, window_years=3, current_year=2026)
-    # 2026 (yes), 2024 (yes), 2020 (no), 2015 (no), No Date (yes by default)
-    assert len(filtered) == 3
+    # 2026 (yes), 2024 (yes), 2020 (no), 2015 (no), No Date (excluded)
+    assert len(filtered) == 2
     valid_titles = [p["publication_name"] for p in filtered]
     assert "Paper 2026" in valid_titles
     assert "Paper 2024" in valid_titles
-    assert "Paper No Date" in valid_titles
+    assert "Paper No Date" not in valid_titles
     assert "Paper 2020" not in valid_titles
 
 

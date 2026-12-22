@@ -1,0 +1,822 @@
+{
+  "session_id": "SES-2026-0007",
+  "total_candidates": 9,
+  "publication_classifications_by_candidate": [
+    {
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "total_publications_evaluated": 37,
+      "publication_score": 0.8742,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Indian Patent Application No: 202311064917",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE Transactions on Transportation Electrification",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE Transactions on Transportation Electrification",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE Transactions on Industry Applications",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE Sensor Journal",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE Sensor Journal",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE Sensors Journal",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IET Power Electronics",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Expert system, Wiley",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Computers & Electrical Engineering",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Vibration Engineering & Technologies",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Engineering Applications of Artificial Intelligence",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Vibration Engineering & Technologies",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Applied Acoustics",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Non-destructive Testing and Evaluation",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Measurement Science and Technology",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Proceedings of the Institution of Mechanical Engineers",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Measurement",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Mathematical Problems in Engineering",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Australian Journal of Electrical and Electronics Engineering",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Intelligent Manufacturing",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Recent Advances in Machines, Mechanisms, Materials and Design: Select Proceedings of iNaCoMM 2023",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2023 IEEE 49th Annual Conference of the IEEE Industrial Electronics Society (IES)",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2023 IEEE 3rd International Conference on Sustainable Energy and Future Electric Transportation (SeFeT)",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "6th International Conference on Electronics, Communications and Control Engineering (ICECC 2023)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "The 6th International Conference on Electronics, Communications and Control Engineering (ICECC 2023)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2022 IEEE 2nd International Conference on Sustainable Energy and Future Electric Transportation (SeFeT)",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "28th International Congress on Sound and Vibration (ICSV28)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "28th International Congress on Sound and Vibration (ICSV28)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2022 IEEE IAS Global Conference on Emerging Technologies (GlobConET)",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2022 Prognostics and Health Management Conference (PHM-2022)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE 4th International Conference on Computing, Power and Communication Technologies (GUCON)",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Lecture Notes in Mechanical Engineering",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Recent Advances in Mechanical Engineering. Lecture Notes in Mechanical Engineering",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0010",
+      "candidate_name": "VIJAY KUMAR",
+      "total_publications_evaluated": 9,
+      "publication_score": 0.796,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Stochastic Analysis and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Stochastic Analysis and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Communications in Statistics-Simulation and Computation",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Mathematical and Computational Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Sujit Sangram Sahoo",
+      "total_publications_evaluated": 13,
+      "publication_score": 0.8126,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "IEEE Transaction",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "ACM Transactions on Internet Technology",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Internet of Things",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Multimedia Tools and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Arabian Journal for Science and Engineering",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Multimedia Tools and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "The Journal of Supercomputing",
+          "classified_tier": "Tier 1",
+          "venue_score": 1.0,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Wireless Personal Communication",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Information Technology Security: Modern Trends and Challenges",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Blockchain in Smart Networks",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2022 IEEE India Council International Subsections Conference (INDISCON)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2022 IEEE India Council International Subsections Conference (INDICON)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "2022 International Conference on Emerging Global Trends in Engineering and Technology",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0008",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "total_publications_evaluated": 9,
+      "publication_score": 0.686,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Traitement du Signal",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Intelligent Information and Database Systems (IJIIDS)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Artificial Intelligence and Machine Learning for Edge Computing",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "5th International Springer Conference on Computer and Communication Technologies (IC3T)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "5th International IEEE Conference on Information Systems and Computer Networks (ISCON)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "candidate_name": "BHUMIKA SHAH",
+      "total_publications_evaluated": 4,
+      "publication_score": 0.596,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Evolution in Computational Intelligence",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Advanced Computer Research",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "T4E 2023",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Intelligent Data Engineering and Analytics: Proceedings of the 9th International Conference on Frontiers in Intelligent Computing: Theory and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "total_publications_evaluated": 4,
+      "publication_score": 0.596,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "J. Earth Syst. Sci.",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "J. Earth Syst. Sci.",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Remote Sensing Applications: Society and Environment",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Journal of Applied Remote Sensing",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "candidate_name": "Dr. Akash Thakkar",
+      "total_publications_evaluated": 7,
+      "publication_score": 0.548,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Proceeding of International Conference on Mathematical Modelling and Simulation in Physical Sciences (MMSPS-2021)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IOSR Journal of Computer Engineering (IOSR-JCE)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IOSR Journal of Computer Engineering (IOSR-JCE)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IOSR Journal of Mathematics (IOSR-JM)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Engineering Science Technologies (IJOEST)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Quest Journal of Research in Applied Mathematics",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal for Research in Applied Science and Engineering Technology (IJRASET)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Ashish Kumar Soni",
+      "total_publications_evaluated": 5,
+      "publication_score": 0.4876,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "IEEE-SCEECS-2024",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE-SCEECS-2023",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE-SCEECS-2023",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Neuro Quantology",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Research Journal Of Modernization In Engineering Technology And Science (IRJMETS)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. AFZAL BEG",
+      "total_publications_evaluated": 5,
+      "publication_score": 0.448,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Design Engineering",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Design Engineering",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Advanced Technology in Engineering and Science",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Advanced Technology in Engineering and Science",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Parishodh Journal",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    }
+  ]
+}

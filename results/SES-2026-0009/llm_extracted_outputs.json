@@ -1,0 +1,4073 @@
+{
+  "session_id": "SES-2026-0009",
+  "job_title": "Associate Professor – Computer Science and Artificial Intelligence",
+  "total_candidates": 19,
+  "candidates_llm_extracted_data": [
+    {
+      "candidate_id": "CAND-0017",
+      "source_file": "Snehamoy_P_CV.pdf",
+      "candidate_name": "Snehamoy Pramanik",
+      "email": "snehamoy.pramanik@gmail.com",
+      "phone": "+91 9262339404",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "Post Doctoral",
+          "degree": "Post Doctoral",
+          "stream": null,
+          "university": "Tufts University",
+          "year": "2021",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": null,
+          "university": "Indian Institute of Technology (Indian School of Mines)",
+          "year": "2023",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Sc.",
+          "stream": "Mathematics and Computing",
+          "university": "Indian Institute of Technology (Indian School of Mines)",
+          "year": "2015",
+          "cgpa": "8.89",
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc.",
+          "stream": "Mathematics",
+          "university": "West Bengal State University",
+          "year": "2013",
+          "cgpa": "57.57",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "HSC (10+2)",
+          "stream": null,
+          "university": "West Bengal Council of Higher Secondary Education (W.B.C.H.S.E)",
+          "year": "2010",
+          "cgpa": "77.60",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "SSC (10)",
+          "stream": null,
+          "university": "West Bengal Board of Secondary Education (W.B.B.S.E)",
+          "year": "2008",
+          "cgpa": "78.87",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "Tufts University",
+            "role": "Post Doctoral",
+            "start_date": "2020",
+            "end_date": "2021",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology (Indian School of Mines)",
+            "role": "Senior Research Fellowship",
+            "start_date": "2017",
+            "end_date": "2020",
+            "duration_years": 3.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology (Indian School of Mines)",
+            "role": "Junior Research Fellowship",
+            "start_date": "2015",
+            "end_date": "2017",
+            "duration_years": 2.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "CHRIST (Deemed to be university)",
+            "role": "Assistant Professor",
+            "start_date": "2022",
+            "end_date": "Present",
+            "duration_years": 4.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "CHRIST (Deemed to be university)",
+            "role": "Assistant Professor",
+            "start_date": "2022",
+            "end_date": "Present",
+            "duration_years": 4.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Nonlocal analysis of rayleigh-type wave propagating in a gradient layered structure",
+          "venue_name": "The European Physical Journal Plus",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Analysis of three dimensional rayleigh-type waves in a layered structure",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Reflection and transmission phenomena of sh waves in fluid saturated porous medium with corrugated interface",
+          "venue_name": "Mechanics of Advanced Materials and Structures",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "source_file": "BResume-Summary2023_jul24.pdf",
+      "candidate_name": "BHUMIKA SHAH",
+      "email": "drbhumikashah@gmail.com",
+      "phone": "+91 9727797105",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Computer Science",
+          "university": "Gujarat University",
+          "year": "2020",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "MCA",
+          "stream": "Computer Science",
+          "university": "IGNOU",
+          "year": "2007",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Gujarat University",
+            "role": "Assistant Professor",
+            "start_date": "2011-08",
+            "end_date": "Present",
+            "duration_years": 12.0,
+            "description": "Provided comprehensive academic support, taught MCA and M.Sc courses, developed syllabi, mentored students, organized workshops, and contributed to research funding proposals.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "IBMR College",
+            "role": "Lecturer",
+            "start_date": "2006-01",
+            "end_date": "2011-03",
+            "duration_years": 5.25,
+            "description": "Conducted lectures and tutorials for undergraduate and graduate students, organized workshops, and managed placement processes.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Gujarat University",
+            "role": "Assistant Professor",
+            "start_date": "2011-08",
+            "end_date": "Present",
+            "duration_years": 12.0,
+            "description": "Provided comprehensive academic support, taught MCA and M.Sc courses, developed syllabi, mentored students, organized workshops, and contributed to research funding proposals.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "IBMR College",
+            "role": "Lecturer",
+            "start_date": "2006-01",
+            "end_date": "2011-03",
+            "duration_years": 5.25,
+            "description": "Conducted lectures and tutorials for undergraduate and graduate students, organized workshops, and managed placement processes.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "book",
+          "publication_name": "Automated Evaluation of SQL Queries: Eval_SQL",
+          "venue_name": "Evolution in Computational Intelligence",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Smart Laboratories : Learning Data Structures through Games",
+          "venue_name": "T4E 2023",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Image GPT with Super Resolution",
+          "venue_name": "Intelligent Data Engineering and Analytics: Proceedings of the 9th International Conference on Frontiers in Intelligent Computing: Theory and Applications",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0013",
+      "source_file": "Dr. CVR Latest CV with scholars status 261224.pdf",
+      "candidate_name": "Ravi Kumar",
+      "email": "cvrkvit@gmail.com",
+      "phone": "+91 8309450722",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Wireless Communication",
+          "university": "VIT",
+          "year": null,
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Tech",
+          "stream": "Digital Electronics & Communication Systems",
+          "university": "JNTU, Ananthapur",
+          "year": null,
+          "cgpa": "71%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Tech",
+          "stream": "Electronics and Communications Engineering",
+          "university": "Anna University",
+          "year": null,
+          "cgpa": "67%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Intermediate",
+          "stream": "Science + Maths Stream",
+          "university": "B.I.E",
+          "year": null,
+          "cgpa": "83%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "SSC",
+          "stream": null,
+          "university": "SSC",
+          "year": null,
+          "cgpa": "59",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Associate Professor",
+            "start_date": "2023-01",
+            "end_date": "Present",
+            "duration_years": 2.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Assistant Professor Senior Grade",
+            "start_date": "2012-06",
+            "end_date": "2023-12",
+            "duration_years": 11.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VBIT (Institute of Technology, Ghatkesar, Hyderabad)",
+            "role": "Assistant Professor",
+            "start_date": "2009-07",
+            "end_date": "2012-06",
+            "duration_years": 2.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Associate Professor",
+            "start_date": "2023-01",
+            "end_date": "Present",
+            "duration_years": 2.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Assistant Professor Senior Grade",
+            "start_date": "2012-06",
+            "end_date": "2023-12",
+            "duration_years": 11.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VBIT (Institute of Technology, Ghatkesar, Hyderabad)",
+            "role": "Assistant Professor",
+            "start_date": "2009-07",
+            "end_date": "2012-06",
+            "duration_years": 2.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "CNN-Based Approach for Enhancing 5G LDPC Code Decoding Performance",
+          "venue_name": "IEEE Access",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Offloading computational tasks for MIMO-NOMA in mobile edge computing utilizing a hybrid Pufferfish and Osprey optimization algorithm",
+          "venue_name": "Ain Shams Engineering Journal",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Improved migration algorithms for uplink transmission secrecy sum rate maximization in MIMO-NOMA",
+          "venue_name": "Results in Engineering",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Enhancing handwritten text recognition accuracy with gated mechanisms",
+          "venue_name": "Scientific Reports",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Electrochemical Sensors for Heavy Metal Ion Detection in Aqueous Medium: A Systematic Review",
+          "venue_name": "ACS omega",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Sensitivity analysis of bi-metal stacked-gate-oxide hetero-juncture tunnel fet with Si0. 6Ge0. 4 source biosensor considering non-ideal factors",
+          "venue_name": "Plos one",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Enhancing visual clarity in rainy conditions based on single-frame filtering algorithm",
+          "venue_name": "Ain Shams Engineering Journal",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Enhancing underwater target localization through proximity-driven recurrent neural networks",
+          "venue_name": "Heliyon",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Metaatom loaded circularly polarized triple band patch antenna for Wi-Fi, ISM and X-band communications",
+          "venue_name": "Heliyon",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A novel optimized neural network model for cyber attack detection using enhanced whale optimization algorithm",
+          "venue_name": "Scientific Reports",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A novel exploratory hybrid deep neural network to predict breast cancer for mammography based on wavelet features",
+          "venue_name": "Multimedia Tools and Applications",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Clustering-based dragonfly optimization algorithm for underwater wireless sensor networks",
+          "venue_name": "Alexandria Engineering Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Dingo optimization influenced arithmetic optimization-Clustering and localization algorithm for underwater acoustic sensor networks",
+          "venue_name": "Alexandria Engineering Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Study of Complementary Loop Integrated Metasurface for 6G THz Communication",
+          "venue_name": "IEEE Access",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Submarine Acoustic Target Strength Modeling at High-Frequency Asymptotic Scattering",
+          "venue_name": "IEEE Access",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0015",
+      "source_file": "Lokendra_CV_Revised1_DAIICT.pdf",
+      "candidate_name": "Lokendra Chouhan",
+      "email": "lokendrachouhan22@gmail.com",
+      "phone": "+91 8889 345 941",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Doctor of Philosophy",
+          "stream": "Electronics and Communication Engineering",
+          "university": "Visvesvaraya National Institute of Technology, Nagpur",
+          "year": "2020",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Engineering",
+          "stream": "Electronics and Communication Engineering",
+          "university": "Institute of Engineering, DAVV, Indore",
+          "year": "2015",
+          "cgpa": "76%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Engineering",
+          "stream": "Electronics and Communication Engineering",
+          "university": "Medicaps Institute of Technology and Management (RGTU, Bhopal), Indore",
+          "year": "2008",
+          "cgpa": "68.09%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Higher Secondary",
+          "stream": "Physics, Chemistry and Maths",
+          "university": "Govt Higher Secondary School, MP Board, Satwas, Dewas",
+          "year": "2003",
+          "cgpa": "73.4%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "High Secondary",
+          "stream": null,
+          "university": "New Diamond Higher Secondary School, MP Board, Satwas, Dewas",
+          "year": "2001",
+          "cgpa": "71.2%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "PhD",
+          "degree": "PhD Research",
+          "stream": null,
+          "university": "Visvesvaraya National Institute of Technology, Nagpur",
+          "year": "2020-09",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "King Abdullah University of Science and Technology, Thuwal, KSA",
+            "role": "Postdoctoral Research Fellow",
+            "start_date": "2021-07",
+            "end_date": "2022-11",
+            "duration_years": 1.42,
+            "description": "Project Title: Diffusive Molecular Communication and Tera-Hertz Wireless Communications.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology, Indore, CSIR Govt. of India",
+            "role": "Senior Research Fellow",
+            "start_date": "2020-09",
+            "end_date": "2021-06",
+            "duration_years": 0.75,
+            "description": "Project Title: Performance Analysis of Diffusive Molecular Communication with Active Receiver.",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Visvesvaraya National Institute of Technology, Nagpur",
+            "role": "Teaching Assistant",
+            "start_date": "2017-07",
+            "end_date": "2020-09",
+            "duration_years": 3.17,
+            "description": "Key Subjects: Signals and systems, Analog Communication, Digital Electronics, Wireless communication systems lab etc.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Indian Institute of Information Technology, Sri City, AP",
+            "role": "Assistant Professor",
+            "start_date": "2022-11",
+            "end_date": "Present",
+            "duration_years": 1.83,
+            "description": "Key Subjects: Signals and systems, Information Theory and Coding, EMTL, Digital Electronics, Wireless communication systems lab etc.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Medi-Caps University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2010-09",
+            "end_date": "2017-07",
+            "duration_years": 6.83,
+            "description": "Key Subjects: Electromagnetic, Communication System, Signals and systems, Analog Communication, Digital Electronics, Wireless communication systems lab etc. Key Responsibilities: Mentored several B.tech and M.tech students in their final year projects. Involved in supervision of extracurricular activities such as sports and cultural events.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Oriental University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2009-01",
+            "end_date": "2010-12",
+            "duration_years": 1.0,
+            "description": "Key Subjects: Electromagnetic, Control System, VHDL lab etc.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Indian Institute of Information Technology, Sri City, AP",
+            "role": "Assistant Professor",
+            "start_date": "2022-11",
+            "end_date": "Present",
+            "duration_years": 1.83,
+            "description": "Key Subjects: Signals and systems, Information Theory and Coding, EMTL, Digital Electronics, Wireless communication systems lab etc.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Medi-Caps University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2010-09",
+            "end_date": "2017-07",
+            "duration_years": 6.83,
+            "description": "Key Subjects: Electromagnetic, Communication System, Signals and systems, Analog Communication, Digital Electronics, Wireless communication systems lab etc. Key Responsibilities: Mentored several B.tech and M.tech students in their final year projects. Involved in supervision of extracurricular activities such as sports and cultural events.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Oriental University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2009-01",
+            "end_date": "2010-12",
+            "duration_years": 1.0,
+            "description": "Key Subjects: Electromagnetic, Control System, VHDL lab etc.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Interfacing of Molecular Communication System with Various Communication Systems over Internet of Every Nano Things",
+          "venue_name": "IEEE Internet of Things Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Rescaled Brownian Motion of Molecules and Devices in Three-Dimensional Multiuser Mobile Molecular Communication Systems",
+          "venue_name": "IEEE Transactions on Wireless Communications",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Effect of Time-Dependent Drift and Diffusion in Molecular Communication Systems",
+          "venue_name": "IEEE Communications Letters",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Time-Scaled Brownian Motion of Transmitter and Receiver in Anomalous-Diffusive Molecular Communication Channel",
+          "venue_name": "IEEE Transactions on Molecular Biology and Multi-scale Communications Systems",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Impact of Evanescence Process on Three-Dimensional Sub-Diffusion based Molecular Communication Channel",
+          "venue_name": "IEEE Transactions on NanoBioscience",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Impact of Anomalous Diffusion Phenomenon on Molecular Information Delivery in Bounded Environment",
+          "venue_name": "IEEE Transactions on NanoBioscience",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "other",
+          "publication_name": "Molecular Communication in Bounded Spherical Region with Anomalous Diffusion Phenomenon",
+          "venue_name": "IEEE Transactions on Molecular Biology and Multi-scale Communications",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "other",
+          "publication_name": "Localization of Nanomachines in Anomalous Diffusion Based Molecular Communication",
+          "venue_name": "IEEE Communications Letters",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Mobile Sub-diffusion Molecular Communication Channel",
+          "venue_name": "Proceedings of the 10th ACM International Conference on Nanoscale Computing and Communication (NANOCOM '23)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Evanescence reaction in subdiffusion molecular communication channel",
+          "venue_name": "Proceedings of the 9th ACM International Conference on Nanoscale Computing and Communication (NANOCOM '22)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "On the transport of molecular information in sub-diffusion media with reflecting boundary",
+          "venue_name": "Proceedings of the 9th ACM International Conference on Nanoscale Computing and Communication (NANOCOM '22)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Range Expansion in Neuro-spike Synaptic Communication: Error Performance Analysis",
+          "venue_name": "Bio-inspired Information and Communications Technologies. BICT 2023, Okinawa, Japan, Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering, vol 512. Springer.",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0008",
+      "source_file": "CV_CSE_ASHISH SONI .pdf",
+      "candidate_name": "Ashish Kumar Soni",
+      "email": "ashishsn9@gmail.com",
+      "phone": "+91 7974630940",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D. Computer Science and Engineering (P)",
+          "stream": "Computer Science and Engineering",
+          "university": "VNIT, Nagpur",
+          "year": "2023",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.E. (Software Engineering)",
+          "stream": "Software Engineering",
+          "university": "IET, DAVV, Indore",
+          "year": "2018",
+          "cgpa": "9.4",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.E. (CSE)",
+          "stream": "Computer Science and Engineering",
+          "university": "Shree Institute of Science & Technology, Bhopal",
+          "year": "2010",
+          "cgpa": "76.12",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Higher Secondary",
+          "stream": null,
+          "university": "M.P. Educational Board, Bhopal",
+          "year": "2006",
+          "cgpa": "73.3",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "High School",
+          "stream": null,
+          "university": "M.P. Educational Board, Bhopal",
+          "year": "2004",
+          "cgpa": "77.1",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "MIST (MALWA), Indore",
+            "role": "Assistant Professor",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 10.8,
+            "description": "Regular experience as Assistant Professor in CSE Department",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "GHRCE, Nagpur",
+            "role": "Assistant Professor",
+            "start_date": null,
+            "end_date": "Present",
+            "duration_years": 2.4,
+            "description": "Assistant Professor in CSE Department",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "MIST (MALWA), Indore",
+            "role": "Assistant Professor",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 10.8,
+            "description": "Regular experience as Assistant Professor in CSE Department",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "GHRCE, Nagpur",
+            "role": "Assistant Professor",
+            "start_date": null,
+            "end_date": "Present",
+            "duration_years": 2.4,
+            "description": "Assistant Professor in CSE Department",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "conference",
+          "publication_name": "Earthquake Prediction Using QSVM",
+          "venue_name": "IEEE-SCEECS-2024",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "DEEP LEARNING TECHNIQUE TO GENERATE LIP-SYNC FOR LIVE 2-D ANIMATION",
+          "venue_name": "IEEE-SCEECS-2023",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Music Streaming Using Blockchain - Blockics",
+          "venue_name": "IEEE-SCEECS-2023",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Monitoring, Tracking and Detecting of Cardiovascular Diseases Using by IoT",
+          "venue_name": "Neuro Quantology",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "ADVICE-BUDDY (STOCK COMPARISON WEBSITE)",
+          "venue_name": "International Research Journal Of Modernization In Engineering Technology And Science (IRJMETS)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0014",
+      "source_file": "Dr. Dharmendra Pathak_Resume.pdf",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "email": "dharmendra.pathak281086@gmail.com",
+      "phone": "+91 9202238453",
+      "current_designation": "Associate Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Computer Science Engineering",
+          "university": "Amity University Chhattisgarh",
+          "year": "2024",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Tech.",
+          "stream": "Information Architecture & Software Engineering",
+          "university": "Devi Ahilya University (D.A.V.V.)",
+          "year": "2012",
+          "cgpa": "9.51 GGPA",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.E.",
+          "stream": "Computer Science & Engineering",
+          "university": "Rajiv Gandhi Technical University",
+          "year": "2009",
+          "cgpa": "76.38% (Hons.)",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "Other",
+          "degree": null,
+          "stream": null,
+          "university": "New Pink Flower H.S. School",
+          "year": "2005",
+          "cgpa": "86.22%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Chameli Devi Group of Institutions, Indore, M.P.",
+            "role": "Associate Professor",
+            "start_date": "2012-07",
+            "end_date": "Present",
+            "duration_years": 12.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Sanghvi Institute of Management and Science, Indore, M.P.",
+            "role": "Lecturer",
+            "start_date": "2009-08",
+            "end_date": "2010-07",
+            "duration_years": 0.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Chameli Devi Group of Institutions, Indore, M.P.",
+            "role": "Associate Professor",
+            "start_date": "2012-07",
+            "end_date": "Present",
+            "duration_years": 12.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Sanghvi Institute of Management and Science, Indore, M.P.",
+            "role": "Lecturer",
+            "start_date": "2009-08",
+            "end_date": "2010-07",
+            "duration_years": 0.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Neural Correlate-Based E-Learning Validation and Classification Using Convolutional and Long Short-Term Memory Networks",
+          "venue_name": "Traitement du Signal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Electroencephalogram-based deep learning framework for the proposed solution of e-learning challenges and limitations",
+          "venue_name": "International Journal of Intelligent Information and Database Systems (IJIIDS)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "A study of deep learning approach for the classification of Electroencephalogram (EEG) brain signals",
+          "venue_name": "Artificial Intelligence and Machine Learning for Edge Computing",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "patent",
+          "publication_name": "SYSTEM AND METHOD FOR IMPLEMENTING AN INTELLIGENT SURVEILLANCE DRONE FOR RESCUE OPERATIONS DURING A DISASTER",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Evaluating E-learning Engagement through EEG Signal Analysis with Convolutional Neural Networks",
+          "venue_name": "5th International Springer Conference on Computer and Communication Technologies (IC3T)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0010",
+      "source_file": "Dhwanil G_CV (2024).pdf",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "email": "dhwanilnath@gmail.com",
+      "phone": "+91 89808 88847",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Geomatics",
+          "university": "Nirma University",
+          "year": "2022",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Tech.",
+          "stream": "Geomatics",
+          "university": "CEPT University",
+          "year": "2017",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.E.",
+          "stream": "Electronics and Communication",
+          "university": "Silver Oak University",
+          "year": "2015",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Gujarat University, Ahmedabad, India",
+            "role": "Visiting Faculty",
+            "start_date": "2017-07",
+            "end_date": "2018-06",
+            "duration_years": 0.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "St. Xavier's College, Ahmedabad, India",
+            "role": "Researcher",
+            "start_date": "2017-10",
+            "end_date": "2018-06",
+            "duration_years": 0.75,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "ISRO, Ahmedabad, India",
+            "role": "Graduate Student Researcher",
+            "start_date": "2018-06",
+            "end_date": "2021-01",
+            "duration_years": 2.58,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Orbrick Consulting Pvt. Ltd., Ahmedabad, India",
+            "role": "Corporate Consultant",
+            "start_date": "2024-03",
+            "end_date": "Present",
+            "duration_years": 2.75,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "CEPT University, Ahmedabad, India",
+            "role": "Assistant Professor",
+            "start_date": "2022-08",
+            "end_date": "Present",
+            "duration_years": 4.42,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Nirma University, Ahmedabad, India",
+            "role": "Lecturer",
+            "start_date": "2018-08",
+            "end_date": "2022-09",
+            "duration_years": 4.08,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Gujarat University, Ahmedabad, India",
+            "role": "Visiting Faculty",
+            "start_date": "2017-07",
+            "end_date": "2018-06",
+            "duration_years": 0.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "St. Xavier's College, Ahmedabad, India",
+            "role": "Researcher",
+            "start_date": "2017-10",
+            "end_date": "2018-06",
+            "duration_years": 0.75,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "ISRO, Ahmedabad, India",
+            "role": "Graduate Student Researcher",
+            "start_date": "2018-06",
+            "end_date": "2021-01",
+            "duration_years": 2.58,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Orbrick Consulting Pvt. Ltd., Ahmedabad, India",
+            "role": "Corporate Consultant",
+            "start_date": "2024-03",
+            "end_date": "Present",
+            "duration_years": 2.75,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "CEPT University, Ahmedabad, India",
+            "role": "Assistant Professor",
+            "start_date": "2022-08",
+            "end_date": "Present",
+            "duration_years": 4.42,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Nirma University, Ahmedabad, India",
+            "role": "Lecturer",
+            "start_date": "2018-08",
+            "end_date": "2022-09",
+            "duration_years": 4.08,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Glacier retreat delineation using machine learning and deep learning: A case of a lower Himalayan region",
+          "venue_name": "J. Earth Syst. Sci.",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Estimating regionalscale daytime net surface radiation in cloudless skies from GEO-LEO satellite observations using data fusion approach",
+          "venue_name": "J. Earth Syst. Sci.",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Modelling of Downwelling Longwave Radiation over Multiple Agro-Climate Settings of India Under Foggy Sky Conditions - A Neural Network Approach",
+          "venue_name": "Remote Sensing Applications: Society and Environment",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "source_file": "Afzal Beg (Resume).pdf",
+      "candidate_name": "Dr. AFZAL BEG",
+      "email": "afzalbeg09@gmail.com",
+      "phone": "+91 9098248646",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Computer Science",
+          "university": "Sarveapalli RadhaKrishnan University",
+          "year": "2024",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Computer Science",
+          "stream": "Computer Science",
+          "university": "MakhanLal Chaturvedi Rastriya Patrakarita Avam sanchar Vishwavidhyalay (MCURPV)",
+          "year": "2014",
+          "cgpa": "70%",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Social Work",
+          "stream": "Social Work",
+          "university": "Maharishi Mahesh Yogi Vedic Vishwavidhyalay",
+          "year": "2020",
+          "cgpa": "70%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Computer Application",
+          "stream": "Computer Application",
+          "university": "Awadhesh Pratap Singh University",
+          "year": "2010",
+          "cgpa": "58%",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "12th",
+          "stream": null,
+          "university": "BSEMP Bhopal (MP Board)",
+          "year": "2007",
+          "cgpa": "74%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "10th",
+          "stream": null,
+          "university": "BSEMP Bhopal (MP Board)",
+          "year": "2005",
+          "cgpa": "72%",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Rai University, Ahmadabad Gujarat",
+            "role": "Assistant Professor",
+            "start_date": "2024-07",
+            "end_date": "Present",
+            "duration_years": 2.5,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Vindhya Institute of Technology and Science, Satna (M.P.)",
+            "role": "Assistant Professor",
+            "start_date": "2023-03",
+            "end_date": "2023-12",
+            "duration_years": 0.75,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Shri Rama Krishna College of Commerce & Science, Satna (M.P.)",
+            "role": "Assistant Professor",
+            "start_date": "2016-07",
+            "end_date": "2023-03",
+            "duration_years": 6.67,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "SSICAIT College Maihar, Distt-Satna (M.P.)",
+            "role": "Assistant Professor",
+            "start_date": "2012-07",
+            "end_date": "2015-12",
+            "duration_years": 3.5,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Rai University, Ahmadabad Gujarat",
+            "role": "Assistant Professor",
+            "start_date": "2024-07",
+            "end_date": "Present",
+            "duration_years": 2.5,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Vindhya Institute of Technology and Science, Satna (M.P.)",
+            "role": "Assistant Professor",
+            "start_date": "2023-03",
+            "end_date": "2023-12",
+            "duration_years": 0.75,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Shri Rama Krishna College of Commerce & Science, Satna (M.P.)",
+            "role": "Assistant Professor",
+            "start_date": "2016-07",
+            "end_date": "2023-03",
+            "duration_years": 6.67,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "SSICAIT College Maihar, Distt-Satna (M.P.)",
+            "role": "Assistant Professor",
+            "start_date": "2012-07",
+            "end_date": "2015-12",
+            "duration_years": 3.5,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": []
+    },
+    {
+      "candidate_id": "CAND-0003",
+      "source_file": "Curriculum_Vitae_Rakesh.pdf",
+      "candidate_name": "Rakesh Ranjan",
+      "email": "rakeshranjan2911@gmail.com",
+      "phone": "+91-8287526006",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Doctor of Philosophy (Ph.D)",
+          "stream": "Communication and Signal Processing",
+          "university": "Indian Institute of Technology (IIT), Dhanbad",
+          "year": "2024",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Technology (M.Tech.)",
+          "stream": "Communication and Signal Processing",
+          "university": "Indian Institute of Technology (IIT), Dhanbad",
+          "year": "2019",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Technology",
+          "stream": "Electronics and Communication Engineering",
+          "university": "The University of Burdwan",
+          "year": "2013",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology (IIT), Dhanbad",
+            "role": "Junior Research Fellowship (JRF)",
+            "start_date": "2019",
+            "end_date": "2021",
+            "duration_years": 2.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology (IIT), Dhanbad",
+            "role": "Senior Research Fellowship (SRF)",
+            "start_date": "2021",
+            "end_date": "2023",
+            "duration_years": 2.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          }
+        ],
+        "professional": [],
+        "industry": []
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "A Gradient Ascent Based Low Complexity Rate Maximization Algorithm for Intelligent Reflecting Surface-Aided OFDM Systems",
+          "venue_name": "IEEE Communications Letters",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "A Low-Complexity Phase Shift Optimization to Achieve Security in IRS-Assisted MISO Systems",
+          "venue_name": "IEEE National Conference on Communications (NCC)",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Achievable Rate Maximization for Reconfigurable Intelligent Surface-Assisted MIMO Systems: A Novel Low-Complexity Solution",
+          "venue_name": "Elsevier Signal Processing",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Robust STAR-RIS-aided MU-MIMO System for Integrated Sensing and Communication",
+          "venue_name": "IEEE Transactions on Wireless Communications",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "source_file": "CV Updated 20240416.pdf",
+      "candidate_name": "NITIRAJ SHETE",
+      "email": "nit.shete@gmail.com",
+      "phone": "+91 8000717702",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PG",
+          "degree": "M.Sc. Statistics",
+          "stream": "Statistics",
+          "university": "Sardar Patel University",
+          "year": "2010",
+          "cgpa": "62.69%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc. Statistics",
+          "stream": "Statistics",
+          "university": "Shivaji University",
+          "year": "2008",
+          "cgpa": "62%",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "12th STD",
+          "stream": "Science",
+          "university": "Maharashtra Board",
+          "year": "2005",
+          "cgpa": "63.33%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "10th STD",
+          "stream": null,
+          "university": "Maharashtra Board",
+          "year": "2003",
+          "cgpa": "68.26%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "PGP-AIFL",
+          "stream": "Artificial Intelligence",
+          "university": "Great Lakes and The University of Texas at Austin, McCombs School of Business",
+          "year": "2023",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Sardar Patel University",
+            "role": "Assistant Professor (Adhoc)",
+            "start_date": "2011-08",
+            "end_date": "2019-12",
+            "duration_years": 8.33,
+            "description": "Guided 93 projects, taught statistics subjects and practicals, served as academic incharge and project/job placement incharge, organized committee for workshops and seminars, provided consultancy to students.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Muljibhai Patel Urological Hospital (MPUH)",
+            "role": "Bio-statistician",
+            "start_date": "2019-12",
+            "end_date": "Present",
+            "duration_years": 7.0,
+            "description": "Responsible for writing Statistical Analysis Plans, preparing master files, analyzing hospital data using SPSS, R, MEDCALC, creating graphics, reporting and interpreting analysis outcomes, reviewing statistical parts of DNB projects, company grants, and government projects.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Sardar Patel University",
+            "role": "Assistant Professor (Adhoc)",
+            "start_date": "2011-08",
+            "end_date": "2019-12",
+            "duration_years": 8.33,
+            "description": "Guided 93 projects, taught statistics subjects and practicals, served as academic incharge and project/job placement incharge, organized committee for workshops and seminars, provided consultancy to students.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Muljibhai Patel Urological Hospital (MPUH)",
+            "role": "Bio-statistician",
+            "start_date": "2019-12",
+            "end_date": "Present",
+            "duration_years": 7.0,
+            "description": "Responsible for writing Statistical Analysis Plans, preparing master files, analyzing hospital data using SPSS, R, MEDCALC, creating graphics, reporting and interpreting analysis outcomes, reviewing statistical parts of DNB projects, company grants, and government projects.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Haplotype of CaSR gene is associated with risk of renal stone disease in West Indian population",
+          "venue_name": "Urolithiasis",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Role of Short-dwell daily ethanol-lock therapy in the management of haemodialysis tunnelled cuffed catheter-related bloodstream infection",
+          "venue_name": "The Journal of Vascular Access",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Robot-assisted versus conventional open kidney transplantation: a propensity matched comparison with median follow-up of 5 years",
+          "venue_name": "American Journal of Experimental Urology",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Study of the predictive factors affecting outcomes of patients undergoing transperitoneal laparoscopic donor nephrectomy",
+          "venue_name": "International Urology and Nephrology",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Review Article: A systematic review and meta-analysis recite the efficacy of Tacrolimus treatment in renal transplant patients in association with genetic variants of CYP3A5 gene",
+          "venue_name": "American Journal of Experimental Urology",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A randomized controlled trial comparing infectious complications using mini perc with and without suction for renal stones less than 3 cm in size",
+          "venue_name": "Urolithiasis",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Outcomes and predictors of clinical T1 renal mass (cT1) upstaged to pathological T3a (pT3a) after partial nephrectomy: A single-center experience",
+          "venue_name": "International Journal of Urology",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Frailty Model Approach to the Randomized Control Design",
+          "venue_name": "International Journal of Statistics and Applied Mathematics",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Prospective Randomised Controlled Trial to compare dusting versus fragmentation using Thulium Fiber Laser in Retrograde Intrarenal Surgery",
+          "venue_name": "Journal of Endourology",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "source_file": "CV-Anurag Choudhary.pdf",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "email": "anurag.choudhary087@gmail.com",
+      "phone": "+91 8534066345",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Doctor of Philosophy",
+          "stream": "Electrical and Electronics Engineering",
+          "university": "Indian Institute of Technology Delhi",
+          "year": "2024",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Engineering",
+          "stream": "Instrumentation and Control",
+          "university": "National Institute of Technical Teachers Training and Research (NITTTR)",
+          "year": "2018",
+          "cgpa": "7.4",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Technology",
+          "stream": "Electrical and Electronics Engineering",
+          "university": "Uttarakhand Technical University (UTU)",
+          "year": "2015",
+          "cgpa": "66.67%",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "University of Hong Kong",
+            "role": "Post-doctoral Fellow",
+            "start_date": "2022-09",
+            "end_date": "Present",
+            "duration_years": 4.33,
+            "description": "Post-doctoral Fellow, at the University of Hong Kong",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Centre for Automotive Research and Tribology, Indian Institute of Technology Delhi",
+            "role": "Junior Research Fellow",
+            "start_date": "2020-02",
+            "end_date": "2020-08",
+            "duration_years": 0.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 0.0,
+            "description": "Teaching Assistant at Center for Automotive Research and Tribology, IIT Delhi",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "CSIR-Central Scientific Instruments Organisation, Chandigarh, India",
+            "role": "Project Assistant III",
+            "start_date": "2018-09",
+            "end_date": "2020-02",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "College of Engineering Roorkee (COER), Roorkee, India",
+            "role": "Lecturer",
+            "start_date": "2015-06",
+            "end_date": "2016-07",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "CSIR-Central Scientific Instruments Organisation, Chandigarh, India",
+            "role": "Project Assistant III",
+            "start_date": "2018-09",
+            "end_date": "2020-02",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "College of Engineering Roorkee (COER), Roorkee, India",
+            "role": "Lecturer",
+            "start_date": "2015-06",
+            "end_date": "2016-07",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "patent",
+          "publication_name": "Two-Wheeler Electric Vehicle Fault Simulator",
+          "venue_name": "Indian Patent Application No: 202311064917",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "patent",
+          "publication_name": "On-Board Fault Diagnosis of Electric vehicle Motor",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Multi-modal Fusion Based Fault Diagnosis of Electric Vehicle Motor for Sustainable Transportation",
+          "venue_name": "IEEE Transactions on Transportation Electrification",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "State of the Art Technologies in Fault Diagnosis of Electric Vehicles: A Component-Based Review",
+          "venue_name": "IEEE Transactions on Transportation Electrification",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Multi-Sensor Fault Diagnosis for Misalignment and Unbalance Detection using Machine Learning",
+          "venue_name": "IEEE Transactions on Industry Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Fault Diagnosis of Electric Two-Wheeler under Pragmatic Operating Conditions using Wavelet Synchrosqueezing Transform and CNN",
+          "venue_name": "IEEE Sensor Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Passive Thermography Based Bearing Fault Diagnosis using Transfer Learning with Varying Working Conditions",
+          "venue_name": "IEEE Sensor Journal",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Review of recent trends of advancements in multilevel inverter topologies with reduced power switches and control techniques",
+          "venue_name": "IET Power Electronics",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Nature-inspired artificial bee colony-based hyperparameter optimization of CNN for anomaly detection in induction motor",
+          "venue_name": "Expert system, Wiley",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Artificial Intelligence of Things based Approach for Anomaly Detection in Rotating Machines",
+          "venue_name": "Computers & Electrical Engineering",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Multifault Diagnosis of Rotating Machine Under Uncertain Speed Conditions",
+          "venue_name": "Journal of Vibration Engineering & Technologies",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Generalized Method for Diagnosing Multi-Faults in Rotating Machines Using Imbalance Datasets of Different Sensor Modalities",
+          "venue_name": "Engineering Applications of Artificial Intelligence",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Fault Diagnosis Approach Based On 2D Vibration Imaging for Bearing Faults",
+          "venue_name": "Journal of Vibration Engineering & Technologies",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "An efficient diagnosis approach for bearing faults using sound quality metrics",
+          "venue_name": "Applied Acoustics",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Vibration and infrared thermography based multiple fault diagnosis of bearing using deep learning",
+          "venue_name": "IEEE Sensor Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Self-adaptive Multiple Fault Diagnosis System for Rolling Element Bearing",
+          "venue_name": "Measurement Science and Technology",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "An intelligent bearing fault diagnosis based on hybrid signal processing and Henry gas solubility optimization",
+          "venue_name": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Sensor Fusion Based Approach for Bearing Fault Diagnosis of Rotating Machine",
+          "venue_name": "Proceedings of the Institution of Mechanical Engineers",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Support Vector Machines Based Non-Contact Fault Diagnosis System for Bearings",
+          "venue_name": "Journal of Intelligent Manufacturing",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Fault Diagnosis of Ball Bearing Using Low-Cost Edge Device and Deep",
+          "venue_name": "Recent Advances in Machines, Mechanisms, Materials and Design: Select Proceedings of iNaCoMM 2023",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Thermography-based Fault Identification in Induction Motor across Dynamic Speed Conditions",
+          "venue_name": "2023 IEEE 49th Annual Conference of the IEEE Industrial Electronics Society (IES)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Realistic Condition-based Anomaly Detection of Multi-faults in Rotating Machines",
+          "venue_name": "2023 IEEE 3rd International Conference on Sustainable Energy and Future Electric Transportation (SeFeT)",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Multi Sensor based Bearing Fault Diagnosis of Switched Reluctance Motor for Electric Vehicle",
+          "venue_name": "6th International Conference on Electronics, Communications and Control Engineering (ICECC 2023)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Mel-spectrogram Based Approach for Fault Detection in Ball Bearing using Convolutional Neural Network",
+          "venue_name": "The 6th International Conference on Electronics, Communications and Control Engineering (ICECC 2023)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Deep Transfer Learning Based Fault Diagnosis of Electric Vehicle Motor",
+          "venue_name": "2022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Passive Thermal Imaging-based Fault Detection in Induction Motor Under Varying Speed Conditions",
+          "venue_name": "2022 IEEE 2nd International Conference on Sustainable Energy and Future Electric Transportation (SeFeT)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Sound Signal Based Gear Fault Diagnosis Under Varying Working Conditions",
+          "venue_name": "28th International Congress on Sound and Vibration (ICSV28)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "A Comparative Study of Time-Frequency Analysis for The Application of Fault Diagnosis System",
+          "venue_name": "28th International Congress on Sound and Vibration (ICSV28)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Fault Diagnosis of Induction Motor Under Varying Operating Condition for Electric Vehicle",
+          "venue_name": "2022 IEEE IAS Global Conference on Emerging Technologies (GlobConET)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Performance Evaluation of Support Vector Machine for System Level Multi-fault Diagnosis",
+          "venue_name": "2022 Prognostics and Health Management Conference (PHM-2022)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book",
+          "publication_name": "Application of Wavelet Analysis in Condition Monitoring of Induction Motors",
+          "venue_name": "Lecture Notes in Mechanical Engineering",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0006",
+      "source_file": "CV.pdf",
+      "candidate_name": "SAMPURNA SENGUPTA",
+      "email": "sampurna2492@gmail.com",
+      "phone": "+91 9540734746",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D. in Mathematics",
+          "stream": "Mathematics",
+          "university": "Indian Institute of Engineering Science and Technology, Shibpur, West Bengal, India",
+          "year": "2020",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Science in Applied Mathematics",
+          "stream": "Applied Mathematics",
+          "university": "South Asian University, New Delhi, India",
+          "year": "2015",
+          "cgpa": "8.05 out of 9",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Science with Honours in Mathematics",
+          "stream": "Mathematics",
+          "university": "University of Calcutta, West Bengal, India",
+          "year": "2013",
+          "cgpa": "56.5",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Higher Secondary (12th) in Science",
+          "stream": null,
+          "university": "West Bengal Council of Higher Secondary Education, West Bengal, India",
+          "year": "2009",
+          "cgpa": "74.17",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Secondary (10th)",
+          "stream": null,
+          "university": "West Bengal Board of Secondary Education, West Bengal, India",
+          "year": "2007",
+          "cgpa": "76",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Department of Mathematics, Bharati Vidyapeeth Deemed University, Navi Mumbai, Mumbai",
+            "role": "Assistant Professor",
+            "start_date": "2023-01",
+            "end_date": "Present",
+            "duration_years": 3.92,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Department of Mathematics, Kalasalingam Academy of Research and Education, Srivilliputhur, Tamil Nadu",
+            "role": "Assistant Professor",
+            "start_date": "2021-07",
+            "end_date": "2021-12",
+            "duration_years": 0.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Department of Mathematics, Bharati Vidyapeeth Deemed University, Navi Mumbai, Mumbai",
+            "role": "Assistant Professor",
+            "start_date": "2023-01",
+            "end_date": "Present",
+            "duration_years": 3.92,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Department of Mathematics, Kalasalingam Academy of Research and Education, Srivilliputhur, Tamil Nadu",
+            "role": "Assistant Professor",
+            "start_date": "2021-07",
+            "end_date": "2021-12",
+            "duration_years": 0.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ]
+      },
+      "extracted_publications": []
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "source_file": "cv_aakash_daiict.pdf",
+      "candidate_name": "Aakash Choudhary",
+      "email": "achoudhary1396@gmail.com",
+      "phone": "+91 7838270379",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Science",
+          "stream": "Mathematics and Computing",
+          "university": "Indian Institute of Technology (IIT) Guwahati",
+          "year": "2018",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Science",
+          "stream": "Mathematics",
+          "university": "Deshbandhu College, University of Delhi",
+          "year": "2016",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Senior Secondary",
+          "stream": null,
+          "university": "CBSE Board",
+          "year": "2013",
+          "cgpa": null,
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Secondary School Examination",
+          "stream": null,
+          "university": "CBSE Board",
+          "year": "2011",
+          "cgpa": null,
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Senior Research Scholar",
+            "start_date": "2021-01",
+            "end_date": "2024-03",
+            "duration_years": 3.25,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Junior Research Scholar",
+            "start_date": "2019-01",
+            "end_date": "2020-12",
+            "duration_years": 1.92,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": "2020-09",
+            "end_date": "2020-12",
+            "duration_years": 0.33,
+            "description": "Representations of Finite Groups",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": "2019-09",
+            "end_date": "2019-12",
+            "duration_years": 0.33,
+            "description": "Calculus",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": "2023-09",
+            "end_date": "2023-12",
+            "duration_years": 0.33,
+            "description": "Calculus",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": "2020-03",
+            "end_date": "2020-05",
+            "duration_years": 0.17,
+            "description": "Cryptography",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": "2021-03",
+            "end_date": "2022-05",
+            "duration_years": 1.17,
+            "description": "Linear Algebra and Differential Equations",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": "2021-09",
+            "end_date": "2021-12",
+            "duration_years": 0.33,
+            "description": "Linear Algebra",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Krishna Institute of Engineering and Technology",
+            "role": "Assistant Professor",
+            "start_date": "2018-08",
+            "end_date": "2018-11",
+            "duration_years": 0.33,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Krishna Institute of Engineering and Technology",
+            "role": "Assistant Professor",
+            "start_date": "2018-08",
+            "end_date": "2018-11",
+            "duration_years": 0.33,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Existence of primitive pairs with two prescribed traces over finite fields",
+          "venue_name": "Journal of Algebra and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "other",
+          "publication_name": "On pairs of r-primitive and k-normal elements with prescribed traces over finite fields",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "other",
+          "publication_name": "Fields having arithmetic progression of r-primitive and k-normal elements with prescribed traces",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "other",
+          "publication_name": "Fields having primitive pairs with prescribed norms",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0009",
+      "source_file": "CV_RakeshBhatnagar_July 2024.pdf",
+      "candidate_name": "Dr. Rakesh Bhatnagar",
+      "email": "rakesh.bhatnagar@ksv.ac.in",
+      "phone": "+91 8320965296",
+      "current_designation": "Associate Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Computer Science",
+          "university": "Hemchandracharya North Gujarat University",
+          "year": "2017",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Tech.",
+          "stream": "Computer Science",
+          "university": "Rajasthan Vidyapeeth University",
+          "year": "2006",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.C.A.",
+          "stream": "Computer Application",
+          "university": "Gujarat University",
+          "year": "2002",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc",
+          "stream": "Electronics",
+          "university": "Gujarat University",
+          "year": "1999",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Computer Studies, Gandhinagar",
+            "role": "Associate Professor",
+            "start_date": "2021-01",
+            "end_date": "Present",
+            "duration_years": 3.5,
+            "description": "Coordination of exams (internal and external); teaching Artificial Intelligence, Cloud Infrastructure & Services, and Wireless Sensor Networks.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Computer Studies, Gandhinagar",
+            "role": "Assistant Professor & Coordinator",
+            "start_date": "2008-07",
+            "end_date": "2020-12",
+            "duration_years": 12.5,
+            "description": "Coordination of the MCA Department; facilitator to students; teaching Cloud Infrastructure & Services, Wireless Sensor Networks; organized and managed Youth Festival of KSV University (twice) and state level annual events (five times).",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "B. P. College of Computer Studies, Gandhinagar",
+            "role": "Coordinator (PGDCA) - Additional Charge",
+            "start_date": "2007-08",
+            "end_date": "2008-07",
+            "duration_years": 0.9,
+            "description": "Coordination of the PGDCA Department; taught various subjects to PGDCA students.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Management and Computer Studies, Gandhinagar",
+            "role": "Lecturer",
+            "start_date": "2006-01",
+            "end_date": "2008-07",
+            "duration_years": 2.5,
+            "description": "Taught various subjects to MCA students; project co‑coordinator for 5th and 6th semester MCA students; cultural activity in‑charge.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Shree Swaminarayan Institute of Technology, Gnagar",
+            "role": "Lecturer",
+            "start_date": "2003-09",
+            "end_date": "2005-12",
+            "duration_years": 2.3,
+            "description": "Taught various subjects to MCA students; project co‑coordinator; placement coordinator.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jawahar Navodaya Vidyalaya, Gandhinagar",
+            "role": "System Administrator cum Computer Faculty",
+            "start_date": "2003-04",
+            "end_date": "2003-09",
+            "duration_years": 0.45,
+            "description": "Teaching computer subjects; computerization of academic activities; developed software for staff recruitment.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "CMC Limited, Ahmedabad",
+            "role": "Database Administrator",
+            "start_date": "2002-10",
+            "end_date": "2003-03",
+            "duration_years": 0.42,
+            "description": "Administered and managed database with over 40 lakh records; extracted data from Oracle to MS-Access and integrated back.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Management and Computer Studies",
+            "role": "Associate Professor",
+            "start_date": "2021",
+            "end_date": "Present",
+            "duration_years": 5.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "IGNOU Ahmedabad Center",
+            "role": "Counselor",
+            "start_date": null,
+            "end_date": "Present",
+            "duration_years": 0.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jawahar Navodaya Vidyalaya",
+            "role": "Member of Interview Panel",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 0.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "National Forensic Sciences University",
+            "role": "Guest Faculty",
+            "start_date": "2014",
+            "end_date": "Present",
+            "duration_years": 12.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "National Institute of Fashion Technology",
+            "role": "Guest Faculty",
+            "start_date": "2006",
+            "end_date": "Present",
+            "duration_years": 20.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Xcellon Institute",
+            "role": "Guest Faculty",
+            "start_date": "2009",
+            "end_date": "2012",
+            "duration_years": 3.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "BISAG (Bhaskaracharya Institute of Space Application and Geo Informatics)",
+            "role": "Guest Faculty",
+            "start_date": "2007",
+            "end_date": "2008",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Computer Studies, Gandhinagar",
+            "role": "Associate Professor",
+            "start_date": "2021-01",
+            "end_date": "Present",
+            "duration_years": 3.5,
+            "description": "Coordination of exams (internal and external); teaching Artificial Intelligence, Cloud Infrastructure & Services, and Wireless Sensor Networks.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Computer Studies, Gandhinagar",
+            "role": "Assistant Professor & Coordinator",
+            "start_date": "2008-07",
+            "end_date": "2020-12",
+            "duration_years": 12.5,
+            "description": "Coordination of the MCA Department; facilitator to students; teaching Cloud Infrastructure & Services, Wireless Sensor Networks; organized and managed Youth Festival of KSV University (twice) and state level annual events (five times).",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "B. P. College of Computer Studies, Gandhinagar",
+            "role": "Coordinator (PGDCA) - Additional Charge",
+            "start_date": "2007-08",
+            "end_date": "2008-07",
+            "duration_years": 0.9,
+            "description": "Coordination of the PGDCA Department; taught various subjects to PGDCA students.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Management and Computer Studies, Gandhinagar",
+            "role": "Lecturer",
+            "start_date": "2006-01",
+            "end_date": "2008-07",
+            "duration_years": 2.5,
+            "description": "Taught various subjects to MCA students; project co‑coordinator for 5th and 6th semester MCA students; cultural activity in‑charge.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Shree Swaminarayan Institute of Technology, Gnagar",
+            "role": "Lecturer",
+            "start_date": "2003-09",
+            "end_date": "2005-12",
+            "duration_years": 2.3,
+            "description": "Taught various subjects to MCA students; project co‑coordinator; placement coordinator.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jawahar Navodaya Vidyalaya, Gandhinagar",
+            "role": "System Administrator cum Computer Faculty",
+            "start_date": "2003-04",
+            "end_date": "2003-09",
+            "duration_years": 0.45,
+            "description": "Teaching computer subjects; computerization of academic activities; developed software for staff recruitment.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "CMC Limited, Ahmedabad",
+            "role": "Database Administrator",
+            "start_date": "2002-10",
+            "end_date": "2003-03",
+            "duration_years": 0.42,
+            "description": "Administered and managed database with over 40 lakh records; extracted data from Oracle to MS-Access and integrated back.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "S. K. Patel Institute of Management and Computer Studies",
+            "role": "Associate Professor",
+            "start_date": "2021",
+            "end_date": "Present",
+            "duration_years": 5.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "IGNOU Ahmedabad Center",
+            "role": "Counselor",
+            "start_date": null,
+            "end_date": "Present",
+            "duration_years": 0.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jawahar Navodaya Vidyalaya",
+            "role": "Member of Interview Panel",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 0.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "National Forensic Sciences University",
+            "role": "Guest Faculty",
+            "start_date": "2014",
+            "end_date": "Present",
+            "duration_years": 12.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "National Institute of Fashion Technology",
+            "role": "Guest Faculty",
+            "start_date": "2006",
+            "end_date": "Present",
+            "duration_years": 20.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Xcellon Institute",
+            "role": "Guest Faculty",
+            "start_date": "2009",
+            "end_date": "2012",
+            "duration_years": 3.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "BISAG (Bhaskaracharya Institute of Space Application and Geo Informatics)",
+            "role": "Guest Faculty",
+            "start_date": "2007",
+            "end_date": "2008",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "conference",
+          "publication_name": "Design of an Efficient Model for Optimizing Resource Allocation in Decentralized Autonomous Organizations using Deep Reinforcement Learning",
+          "venue_name": "International Conference on Changing Business Paradigms: Trends in Innovation, Development and Sustainability (PICOM-2024)",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0012",
+      "source_file": "Dr. Akash Thakkar_CV.pdf",
+      "candidate_name": "Dr. Akash Thakkar",
+      "email": "akashthakkar.61098@gmail.com",
+      "phone": "+91 8511389202",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D. (Applied Mathematical Science)",
+          "stream": "Applied Mathematical Science",
+          "university": "Gujarat University",
+          "year": "2024",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Sc. (Mathematics)",
+          "stream": "Mathematics",
+          "university": "Gujarat University",
+          "year": "2020",
+          "cgpa": "8.23",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc. (Mathematics)",
+          "stream": "Mathematics",
+          "university": "Bhavan's Sheth R. A. College of Science, Gujarat University",
+          "year": "2018",
+          "cgpa": "8.27",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "HSC",
+          "stream": null,
+          "university": "Gujrat Secondary and Higher Secondary Education Board",
+          "year": "2015",
+          "cgpa": "61%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "SSC",
+          "stream": null,
+          "university": "Gujrat Secondary Education Board",
+          "year": "2013",
+          "cgpa": "68%",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Silver Oak College of Computer Application, Silver Oak University, Ahmedabad",
+            "role": "Assistant Professor",
+            "start_date": "2024-04",
+            "end_date": "Present",
+            "duration_years": 2.67,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "School of Emerging Science and Technology, Gujarat University, Ahmedabad",
+            "role": "Visiting Faculty",
+            "start_date": "2020-01",
+            "end_date": "2024-03",
+            "duration_years": 4.25,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Silver Oak College of Computer Application, Silver Oak University, Ahmedabad",
+            "role": "Assistant Professor",
+            "start_date": "2024-04",
+            "end_date": "Present",
+            "duration_years": 2.67,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "School of Emerging Science and Technology, Gujarat University, Ahmedabad",
+            "role": "Visiting Faculty",
+            "start_date": "2020-01",
+            "end_date": "2024-03",
+            "duration_years": 4.25,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Cryptographic method to enhance the Data Security using RSA algorithm and Kamal Transform",
+          "venue_name": "IOSR Journal of Computer Engineering (IOSR-JCE)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cryptographic method to enhance the Data Security using ElGamal algorithm and Kamal Transform",
+          "venue_name": "IOSR Journal of Computer Engineering (IOSR-JCE)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cryptographic method to enhance Data Security using ElGamal algorithm and Mellin Transform",
+          "venue_name": "IOSR Journal of Mathematics (IOSR-JM)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cryptographic method to enhance Data Security Using RSA algorithm and Mellin Transform",
+          "venue_name": "International Journal of Engineering Science Technologies (IJOEST)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cryptographic method to enhance the Data Security using RSA algorithm and Sumudu Transform",
+          "venue_name": "Quest Journal of Research in Applied Mathematics",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cryptographic Method to Enhance the Data Security using ElGamal Algorithm and Sumudu Transform",
+          "venue_name": "International Journal for Research in Applied Science and Engineering Technology (IJRASET)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0016",
+      "source_file": "Resume SPK final.pdf",
+      "candidate_name": "SANAM PREET KOUR",
+      "email": "sanamkour903@gmail.com",
+      "phone": "+91 9797021657",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Statistics",
+          "university": "University of Jammu",
+          "year": "2021",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Phil.",
+          "stream": "Statistics",
+          "university": "University of Jammu",
+          "year": "2019-2021",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Sc.",
+          "stream": "Statistics",
+          "university": "University of Jammu",
+          "year": "2017-2019",
+          "cgpa": "8.58 CGPA",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc.",
+          "stream": "Statistics",
+          "university": "GCW Gandhi Nagar",
+          "year": "2014-2017",
+          "cgpa": "67.56%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Senior Secondary",
+          "stream": null,
+          "university": "JK Board",
+          "year": "2014",
+          "cgpa": "71.4%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Secondary",
+          "stream": null,
+          "university": "JK Board",
+          "year": "2012",
+          "cgpa": "80%",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "University of Jammu",
+            "role": "Research Scholar",
+            "start_date": "2019",
+            "end_date": "Present",
+            "duration_years": 4.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33
+          }
+        ],
+        "professional": [],
+        "industry": []
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Modified Exponential Estimators Using Auxiliary Information Under Response and Non-Response",
+          "venue_name": "Revista Investigación Operacional",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "The joint influence of estimation of sensitive variable under measurement error and non-response using ORRT models",
+          "venue_name": "Journal of Statistical Computation and Simulation",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "An enhanced ratio cum-product estimator with non-response and observational error by utilizing ORRT models: a sensitive estimation approach",
+          "venue_name": "Journal of Statistical Computation and Simulation",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Determination of Population Mean Using Neutrosophic Exponential Type Estimator",
+          "venue_name": "Lobachevskii Journal of Mathematics",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Using ORRT Models for Mean Estimation under Nonresponse and Measurement Errors in Stratified Successive Sampling",
+          "venue_name": "Journal of Probability and Statistics",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Class of Logarithmic Type Estimator Under Non-Response and Measurement Error Using ORRT Models",
+          "venue_name": "Journal of the Indian Society for Probability and Statistics",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Quantify the Impact of Non-Response and Measurement Error of Sensitive Variable(s) under Two-Phase Sampling employing ORRT Models",
+          "venue_name": "Communication in Advanced Mathematical Sciences",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Applying ORRT for the estimation of population variance of sensitive variable",
+          "venue_name": "Communication in Statistics-Simulation and Computation",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "An Improved Class of Ratio and Product Estimators Based on ORRT Models",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "An Efficient Class of Ratio cum Product Estimators with NonResponse and Measurement Error Using ORRT Models: A Sensitive Estimation Procedure",
+          "venue_name": "Revista Investigación Operacional",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Family of Estimators for Variance Estimation",
+          "venue_name": "Research in Statistics",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Exponential Estimator in the Absence and Presence of Non-Response Using Double Sampling",
+          "venue_name": "Thailand Statistician",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0018",
+      "source_file": "Sourabh Pal (1).pdf",
+      "candidate_name": "Sourabh Pal",
+      "email": "sourabhpal1998@gmail.com",
+      "phone": "+91 9717701454",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PG",
+          "degree": "M.Tech",
+          "stream": "CSE",
+          "university": "Galgotias University",
+          "year": "2024",
+          "cgpa": "76 %",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Tech",
+          "stream": "CSE",
+          "university": "Bhagwati Institute of Technology & Science",
+          "year": "2022",
+          "cgpa": "67 %",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Diploma",
+          "stream": "CSE",
+          "university": "Guru Tegh Bahadur Polytechnic of Institute B.T.E",
+          "year": "2018",
+          "cgpa": "68 %",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "12th",
+          "stream": null,
+          "university": "RamJas Sr Sec School",
+          "year": "2015",
+          "cgpa": "62 %",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "10th",
+          "stream": null,
+          "university": "Babu Ram Sr Sec School",
+          "year": "2013",
+          "cgpa": "64 %",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [],
+        "industry": []
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "conference",
+          "publication_name": "Evolving Towards Optimal Cloud Resource Allocation and Cost",
+          "venue_name": "1st IEEE ICAC2N-2024",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Human Emotion Deciphering: Sentiment Analysis using CNN's Facial Expression Recognition",
+          "venue_name": "International Journal of Advanced Technology and Engineering Exploration",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0019",
+      "source_file": "Sujit Sangram Sahoo_E Ph. D..pdf",
+      "candidate_name": "Sujit Sangram Sahoo",
+      "email": "sssahoo@ieee.org",
+      "phone": "+91 9040132605",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D. in Information Technology",
+          "stream": "Information Technology",
+          "university": "Indian Institute of Information Technology Allahabad",
+          "year": "2018",
+          "cgpa": "9.2",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M. Tech. in Computer Science",
+          "stream": "Information security",
+          "university": "National Institute of Technology Rourkela",
+          "year": "2014",
+          "cgpa": "8.05",
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B. Tech. in Information Technology",
+          "stream": "Information Technology",
+          "university": "Biju Patnaik University of Technology",
+          "year": "2008",
+          "cgpa": "7.05",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "12th in science",
+          "stream": null,
+          "university": "Council of Higher Secondary Education Odisha",
+          "year": "2006",
+          "cgpa": null,
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "10th in Mathematics, Science and English",
+          "stream": null,
+          "university": "Board of Secondary Education Odisha",
+          "year": "2006",
+          "cgpa": null,
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Siksha O Anusandhan University",
+            "role": "Assistant Professor",
+            "start_date": "2023-03",
+            "end_date": "Present",
+            "duration_years": 1.3,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Motilal Nehru National Institute of Technology Allahabad",
+            "role": "Adjunct Faculty",
+            "start_date": "2016-08",
+            "end_date": "2018-01",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "DharaniDhara Autonomous College",
+            "role": "Junior Lecturer",
+            "start_date": "2013-07",
+            "end_date": "2014-08",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Siksha O Anusandhan University",
+            "role": "Assistant Professor",
+            "start_date": "2023-03",
+            "end_date": "Present",
+            "duration_years": 1.3,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Motilal Nehru National Institute of Technology Allahabad",
+            "role": "Adjunct Faculty",
+            "start_date": "2016-08",
+            "end_date": "2018-01",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "DharaniDhara Autonomous College",
+            "role": "Junior Lecturer",
+            "start_date": "2013-07",
+            "end_date": "2014-08",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Secure Virtual Non-Atomic Payment Splitting Network on Blockchain",
+          "venue_name": "IEEE Transaction",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Prevention of Flood and Loot attack with secure computing",
+          "venue_name": "ACM Transactions on Internet Technology",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A secure payment channel rebalancing model for layer-2 blockchain",
+          "venue_name": "Internet of Things",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "EASB: ECC based aggregate signature without bilinear pairing for blockchain",
+          "venue_name": "Multimedia Tools and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Blockchain Based n-party Virtual Payment Model with Concurrent Execution",
+          "venue_name": "Arabian Journal for Science and Engineering",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "VIBE: blockchain-based virtual payment in IoT ecosystem: a secure decentralized marketplace",
+          "venue_name": "Multimedia Tools and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Proof of location-based delivery system using multiparty virtual state channel: a blockchain model",
+          "venue_name": "The Journal of Supercomputing",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Deterministic Nonce Generation to Prevent Key Exfiltration Attack",
+          "venue_name": "Wireless Personal Communication",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Secure Certificateless Maximum Achievable Throughput in Successive IoT Relay Networks",
+          "venue_name": "Information Technology Security: Modern Trends and Challenges",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Secure and Authenticate Decentralize Model for Vehicle on Blockchain Off-Chain Payment System",
+          "venue_name": "Blockchain in Smart Networks",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Secure Blockchain Model for Vehicles Toll Collection by GPS tracking: A case study of India",
+          "venue_name": "2022 IEEE India Council International Subsections Conference (INDISCON)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Ethereum Compatible Faster Atomic Payment Splitting Network",
+          "venue_name": "2022 IEEE India Council International Subsections Conference (INDICON)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Blockchain based Marketplace for Farmers using PERUN Payment System",
+          "venue_name": "2022 International Conference on Emerging Global Trends in Engineering and Technology",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0020",
+      "source_file": "Vijay_CV4DAIICT.pdf",
+      "candidate_name": "VIJAY KUMAR",
+      "email": "dvijay.iitb@gmail.com",
+      "phone": "+91 7905257340",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Statistics",
+          "university": "Indian Institute of Technology, Bombay",
+          "year": "2023",
+          "cgpa": "7.56/10",
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Sc.",
+          "stream": "Applied Statistics and Informatics",
+          "university": "Indian Institute of Technology, Bombay",
+          "year": "2013",
+          "cgpa": "6.36/10",
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc.",
+          "stream": "Statistics and Mathematics",
+          "university": "CSJM University",
+          "year": "2009",
+          "cgpa": "66.74%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Intermediate",
+          "stream": "Science",
+          "university": "UP Board",
+          "year": "2005",
+          "cgpa": "75.80%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "High school",
+          "stream": "Science",
+          "university": "UP Board",
+          "year": "2003",
+          "cgpa": "75.33%",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology, Bombay",
+            "role": "Teaching Assistant",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 0.25,
+            "description": "Teaching Assistant for SI 534 Nonparametric statistics.",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "University of Petroleum and Energy Studies, Dehradun",
+            "role": "Teaching Assistant",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 0.25,
+            "description": "Teaching Assistant for Fundamentals of Biostatistics using IBM SPSS.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Indian Institute of Technology, Bombay",
+            "role": "Research Associate",
+            "start_date": "2023-07",
+            "end_date": "2023-11",
+            "duration_years": 0.42,
+            "description": "Research Associate in Department of Mathematics.",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "University of Petroleum and Energy Studies, Dehradun",
+            "role": "Assistant Professor",
+            "start_date": "2024-01",
+            "end_date": "Present",
+            "duration_years": 2.92,
+            "description": "Assistant Professor in School of Computer Science (Data Science Cluster).",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Indian Institute of Technology, Bombay",
+            "role": "Research Associate",
+            "start_date": "2023-07",
+            "end_date": "2023-11",
+            "duration_years": 0.42,
+            "description": "Research Associate in Department of Mathematics.",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "University of Petroleum and Energy Studies, Dehradun",
+            "role": "Assistant Professor",
+            "start_date": "2024-01",
+            "end_date": "Present",
+            "duration_years": 2.92,
+            "description": "Assistant Professor in School of Computer Science (Data Science Cluster).",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "A probabilistic interpretation of the Bell polynomials",
+          "venue_name": "Stochastic Analysis and Applications",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Probabilistic interpretations of nonclassic Adomian polynomials",
+          "venue_name": "Stochastic Analysis and Applications",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Record-based transmuted generalized linear exponential distribution with increasing, decreasing and bathtub shaped failure rates",
+          "venue_name": "Communications in Statistics-Simulation and Computation",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "On a Modified Weighted Exponential Distribution with Applications",
+          "venue_name": "Mathematical and Computational Applications",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Random Variables and Their Properties",
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Discrete Distributions",
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Family of Weibull Distributions",
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Descriptive Statistics: Principles and Applications",
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Life Distributions",
+          "venue_name": "Distribution Theory: Principles and Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    }
+  ]
+}

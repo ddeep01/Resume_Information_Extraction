@@ -1,0 +1,510 @@
+{
+  "session_id": "SES-2026-0007",
+  "total_candidates": 9,
+  "experience_classifications_by_candidate": [
+    {
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "total_academic_experience_years": 4.8,
+      "total_industry_experience_years": 2.5,
+      "total_experience_years": 7.5,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.792,
+      "industry_experience_score": 0.725,
+      "academic_experiences": [
+        {
+          "designation": "Junior Research Fellow",
+          "institution": "Centre for Automotive Research and Tribology, Indian Institute of Technology Delhi",
+          "start_date": "2020-02",
+          "end_date": "2020-08",
+          "duration_years": 0.5,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "designation": "Post-doctoral Fellow",
+          "institution": "University of Hong Kong",
+          "start_date": "2022-09",
+          "end_date": "Present",
+          "duration_years": 4.3,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Delhi",
+          "start_date": null,
+          "end_date": null,
+          "duration_years": 0.0,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        }
+      ],
+      "industry_experiences": [
+        {
+          "designation": "Lecturer",
+          "company": "College of Engineering Roorkee (COER), Roorkee, India",
+          "start_date": "2015-06",
+          "end_date": "2016-07",
+          "duration_years": 1.0,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Project Assistant III",
+          "company": "CSIR-Central Scientific Instruments Organisation, Chandigarh, India",
+          "start_date": "2018-09",
+          "end_date": "2020-02",
+          "duration_years": 1.5,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0010",
+      "candidate_name": "VIJAY KUMAR",
+      "total_academic_experience_years": 1.5,
+      "total_industry_experience_years": 3.42,
+      "total_experience_years": 8.5,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.626,
+      "industry_experience_score": 0.669,
+      "academic_experiences": [
+        {
+          "designation": "Teaching Assistant",
+          "institution": "UPES Dehradun",
+          "start_date": "2024-03",
+          "end_date": "2024-05",
+          "duration_years": 0.25,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "start_date": "2021-03",
+          "end_date": "2021-05",
+          "duration_years": 0.25,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "start_date": "2021-09",
+          "end_date": "2021-12",
+          "duration_years": 0.25,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "start_date": "2020-03",
+          "end_date": "2020-05",
+          "duration_years": 0.25,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "start_date": "2020-09",
+          "end_date": "2020-12",
+          "duration_years": 0.25,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Bombay",
+          "start_date": "2019-03",
+          "end_date": "2019-05",
+          "duration_years": 0.25,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        }
+      ],
+      "industry_experiences": [
+        {
+          "designation": "Research Associate",
+          "company": "Indian Institute of Technology, Bombay",
+          "start_date": "2023-07",
+          "end_date": "2023-11",
+          "duration_years": 0.42,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "University of Petroleum and Energy Studies Dehradun",
+          "start_date": "2024-01",
+          "end_date": "Present",
+          "duration_years": 3.0,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Sujit Sangram Sahoo",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 3.8,
+      "total_experience_years": 6.5,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.522,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Assistant Professor",
+          "company": "Siksha O Anusandhan University",
+          "start_date": "2023-03",
+          "end_date": "Present",
+          "duration_years": 1.3,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Adjunct Faculty",
+          "company": "Motilal Nehru National Institute of Technology Allahabad",
+          "start_date": "2016-08",
+          "end_date": "2018-01",
+          "duration_years": 1.5,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Junior Lecturer",
+          "company": "DharaniDhara Autonomous College",
+          "start_date": "2013-07",
+          "end_date": "2014-08",
+          "duration_years": 1.0,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0008",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 13.84,
+      "total_experience_years": 15.5,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.598,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Associate Professor",
+          "company": "Chameli Devi Group of Institutions, Indore, M.P.",
+          "start_date": "2012-07",
+          "end_date": "Present",
+          "duration_years": 12.92,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Lecturer",
+          "company": "Sanghvi Institute of Management and Science, Indore, M.P.",
+          "start_date": "2009-08",
+          "end_date": "2010-07",
+          "duration_years": 0.92,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "candidate_name": "BHUMIKA SHAH",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 17.25,
+      "total_experience_years": 20.67,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.796,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Assistant Professor",
+          "company": "Gujarat University",
+          "start_date": "2011-08",
+          "end_date": "Present",
+          "duration_years": 12.0,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Lecturer",
+          "company": "IBMR College",
+          "start_date": "2006-01",
+          "end_date": "2011-03",
+          "duration_years": 5.25,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 15.49,
+      "total_experience_years": 9.5,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.764,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Graduate Student Researcher",
+          "company": "ISRO",
+          "start_date": "2018-06",
+          "end_date": "2021-01",
+          "duration_years": 2.58,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Visiting Faculty",
+          "company": "Gujarat University",
+          "start_date": "2017-07",
+          "end_date": "2018-06",
+          "duration_years": 1.0,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Researcher",
+          "company": "St. Xavier's College",
+          "start_date": "2017-10",
+          "end_date": "2018-06",
+          "duration_years": 0.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Lecturer",
+          "company": "Nirma University",
+          "start_date": "2018-08",
+          "end_date": "2022-09",
+          "duration_years": 4.08,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "CEPT University",
+          "start_date": "2022-08",
+          "end_date": "Present",
+          "duration_years": 4.33,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Corporate Consultant",
+          "company": "Orbrick Consulting Pvt. Ltd.",
+          "start_date": "2024-03",
+          "end_date": "Present",
+          "duration_years": 2.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "candidate_name": "Dr. Akash Thakkar",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 6.92,
+      "total_experience_years": 7.0,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.544,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Visiting Faculty",
+          "company": "School of Emerging Science and Technology, Gujarat University",
+          "start_date": "2020-01",
+          "end_date": "2024-03",
+          "duration_years": 4.25,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Silver Oak College of Computer Application, Silver Oak University, Ahmedabad",
+          "start_date": "2024-04",
+          "end_date": "Present",
+          "duration_years": 2.67,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Ashish Kumar Soni",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 13.2,
+      "total_experience_years": 13.2,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.697,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Assistant Professor",
+          "company": "MIST (MALWA), Indore",
+          "start_date": null,
+          "end_date": null,
+          "duration_years": 10.8,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "GHRCE, Nagpur",
+          "start_date": null,
+          "end_date": "Present",
+          "duration_years": 2.4,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. AFZAL BEG",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 13.42,
+      "total_experience_years": 13.5,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.6475,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Assistant Professor",
+          "company": "Rai University, Ahmadabad Gujarat",
+          "start_date": "2024-07",
+          "end_date": "Present",
+          "duration_years": 2.5,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Vindhya Institute of Technology and Science, Satna (M.P.)",
+          "start_date": "2023-03",
+          "end_date": "2023-12",
+          "duration_years": 0.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Shri Rama Krishna College of Commerce & Science, Satna (M.P.)",
+          "start_date": "2016-07",
+          "end_date": "2023-03",
+          "duration_years": 6.67,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "SSICAIT College Maihar, Distt-Satna (M.P.)",
+          "start_date": "2012-07",
+          "end_date": "2015-12",
+          "duration_years": 3.5,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    }
+  ]
+}

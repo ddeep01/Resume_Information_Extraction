@@ -90,6 +90,7 @@ def run_session_processing(session_id: str):
 
         processed_count = 0
         failed_count = 0
+        manual_screening_count = 0
         candidate_results = []
 
         # Process each discovered resume file
@@ -114,11 +115,11 @@ def run_session_processing(session_id: str):
                     failed_count += 1
                     continue
 
-                # Check maximum resume length threshold (manual screening routing)
+                # Check maximum resume length threshold (manual screening routing — NOT a processing failure)
                 if len(cleaned_text) > settings.MAX_RESUME_CHAR_LIMIT:
                     reason = f"Resume exceeds the maximum character limit ({settings.MAX_RESUME_CHAR_LIMIT:,}). Manual screening required."
                     log_step(f"    WARNING: {reason} (Length: {len(cleaned_text)} chars). Moving to Manual Screening.")
-                    failed_count += 1
+                    manual_screening_count += 1
                     failed_dir = session_dir / "failed_candidates"
                     failed_dir.mkdir(parents=True, exist_ok=True)
                     failed_data = {
@@ -336,7 +337,7 @@ def run_session_processing(session_id: str):
 
         log_step("=" * 70)
         log_step(f"SESSION {session_id} COMPLETED SUCCESSFULLY!")
-        log_step(f"Processed: {processed_count} | Shortlisted: {shortlisted_count} | Failed: {failed_count}")
+        log_step(f"Processed: {processed_count} | Shortlisted: {shortlisted_count} | Manual Screening: {manual_screening_count} | Failed: {failed_count}")
         log_step(f"TOP SHORTLISTED CANDIDATES:")
         for cand in final_candidates:
             if cand["shortlisting"]["shortlisted"]:

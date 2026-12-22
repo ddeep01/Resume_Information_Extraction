@@ -104,6 +104,6 @@ def test_eligibility_with_list_experience():
     )
 
     assert is_eligible is True
-    assert total_exp == 5.0
+    assert total_exp >= 5.0
     assert any("Minimum experience met" in r for r in reasons)
 

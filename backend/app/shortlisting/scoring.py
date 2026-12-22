@@ -1,5 +1,17 @@
 from typing import List, Dict, Any
 from backend.app.schemas.candidate import is_secondary_education
+from backend.app.llm.experience_calculator import compute_experience_interval, merge_intervals
+
+def _sum_non_overlapping_years(items: List[Dict[str, Any]]) -> float:
+    intervals = []
+    undated = 0.0
+    for item in items:
+        iv = compute_experience_interval(item.get("start_date"), item.get("end_date"), duration_years=item.get("duration_years"))
+        if iv is not None:
+            intervals.append(iv)
+        else:
+            undated += float(item.get("duration_years") or 0.0)
+    return round(merge_intervals(intervals) + undated, 2)
 
 def calculate_education_score(education_list: List[Dict[str, Any]]) -> float:
     if not education_list:
@@ -68,7 +80,7 @@ def calculate_academic_experience_score(academic_exp_list: List[Dict[str, Any]])
     if not valid_items:
         return 0.0
 
-    total_years = sum(float(item.get("duration_years") or 0.0) for item in valid_items)
+    total_years = _sum_non_overlapping_years(valid_items)
 
     # Duration score capped at 10 years (40% weightage)
     duration_score = min(total_years / 10.0, 1.0)
@@ -91,7 +103,7 @@ def calculate_industry_experience_score(industry_exp_list: List[Dict[str, Any]])
     if not valid_items:
         return 0.0
 
-    total_years = sum(float(item.get("duration_years") or 0.0) for item in valid_items)
+    total_years = _sum_non_overlapping_years(valid_items)
 
     # Duration score capped at 8 years (40% weightage)
     duration_score = min(total_years / 8.0, 1.0)

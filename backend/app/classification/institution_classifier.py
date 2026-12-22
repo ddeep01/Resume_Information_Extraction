@@ -14,6 +14,16 @@ from backend.app.llm.prompts import INSTITUTION_CLASSIFIER_PROMPT, BATCH_INSTITU
 
 logger = logging.getLogger("InstitutionClassifier")
 
+def normalize_institution_name(name: str) -> str:
+    """Canonicalize institution names for consistent cache lookup (ignore punctuation/country suffix)."""
+    s = (name or "").lower().strip()
+    # Strip trailing ", india" or city/state parenthetical/trailing suffix when redundant
+    s = re.sub(r",\s*india\s*$", "", s)
+    s = re.sub(r"\([^)]*\)", " ", s)
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
 class InstitutionClassifier:
     def __init__(self, cache_file: Optional[Path] = None):
         self.cache_file = cache_file or (settings.CACHE_DIR / "institutions.json")
@@ -21,6 +31,20 @@ class InstitutionClassifier:
         self.provider = get_llm_provider()
         self.json_validator = JSONValidator()
         self.retry_handler = RetryHandler()
+
+    def _lookup_memory_cache(self, name_clean: str) -> Optional[Dict[str, Any]]:
+        raw_key = name_clean.lower()
+        if raw_key in self.cache:
+            return self.cache[raw_key]
+        norm_key = normalize_institution_name(name_clean)
+        if not norm_key:
+            return None
+        if norm_key in self.cache:
+            return self.cache[norm_key]
+        matches = [v for k, v in self.cache.items() if normalize_institution_name(k) == norm_key]
+        if matches:
+            return max(matches, key=lambda x: len(str(x.get("institution") or "")))
+        return None
 
     def _load_file_cache(self) -> Dict[str, Any]:
         if self.cache_file.exists():
@@ -53,6 +77,18 @@ class InstitutionClassifier:
                     "score": row["score"],
                     "reason": row["reason"]
                 }
+            norm_key = normalize_institution_name(name)
+            if norm_key:
+                cursor.execute("SELECT institution_name, tier, score, reason FROM institution_cache")
+                matches = [r for r in cursor.fetchall() if normalize_institution_name(r["institution_name"]) == norm_key]
+                if matches:
+                    best = max(matches, key=lambda r: len(str(r["institution_name"] or "")))
+                    return {
+                        "institution": best["institution_name"],
+                        "tier": best["tier"],
+                        "score": best["score"],
+                        "reason": best["reason"]
+                    }
         except Exception as e:
             logger.warning(f"DB cache read error: {e}")
         finally:
@@ -86,13 +122,14 @@ class InstitutionClassifier:
             }
 
         name_clean = institution_name.strip()
-        key = name_clean.lower()
+        key = normalize_institution_name(name_clean) or name_clean.lower()
 
-        # 1. Check in-memory file cache
-        if key in self.cache:
-            return self.cache[key]
+        # 1. Check in-memory file cache (exact + normalized)
+        mem_res = self._lookup_memory_cache(name_clean)
+        if mem_res:
+            return mem_res
 
-        # 2. Check DB cache
+        # 2. Check DB cache (exact + normalized)
         db_res = self._get_db_cache(name_clean)
         if db_res:
             self.cache[key] = db_res
@@ -171,7 +208,7 @@ class InstitutionClassifier:
         Classify multiple educational institutions in a single request where possible.
         """
         results = {}
-        uncached = []
+        uncached_by_norm: Dict[str, List[str]] = {}
 
         for inst in institution_names:
             if not inst or not isinstance(inst, str) or not inst.strip():
@@ -184,20 +221,22 @@ class InstitutionClassifier:
                 continue
 
             i_clean = inst.strip()
-            key = i_clean.lower()
-            if key in self.cache:
-                results[i_clean] = self.cache[key]
+            norm_key = normalize_institution_name(i_clean) or i_clean.lower()
+            mem_res = self._lookup_memory_cache(i_clean)
+            if mem_res:
+                results[i_clean] = mem_res
             else:
                 db_res = self._get_db_cache(i_clean)
                 if db_res:
-                    self.cache[key] = db_res
+                    self.cache[norm_key] = db_res
                     results[i_clean] = db_res
                 else:
-                    uncached.append(i_clean)
+                    uncached_by_norm.setdefault(norm_key, []).append(i_clean)
 
-        if not uncached:
+        if not uncached_by_norm:
             return results
 
+        uncached = [variants[0] for variants in uncached_by_norm.values()]
         logger.info(f"Classifying {len(uncached)} institutions in batch...")
         prompt = BATCH_INSTITUTION_CLASSIFIER_PROMPT.format(institutions_json=json.dumps(uncached))
 
@@ -214,27 +253,34 @@ class InstitutionClassifier:
             batch_res = self.retry_handler.execute_with_retry(_call_batch)
             for item in batch_res:
                 inst_name = item.get("institution")
+                if not inst_name:
+                    continue
                 tier = item.get("tier", "Tier 3")
                 score = settings.TIER_1_SCORE if tier == "Tier 1" else (settings.TIER_2_SCORE if tier == "Tier 2" else settings.TIER_3_SCORE)
                 reason = item.get("reason", "Batch LLM classification")
-                
+
                 res_obj = {
                     "institution": inst_name,
                     "tier": tier,
                     "score": score,
                     "reason": reason
                 }
-                if inst_name:
-                    key = inst_name.lower()
-                    self.cache[key] = res_obj
-                    self._save_db_cache(inst_name, tier, score, reason)
-                    results[inst_name] = res_obj
+                norm_key = normalize_institution_name(inst_name) or inst_name.lower()
+                self.cache[norm_key] = res_obj
+                self._save_db_cache(inst_name, tier, score, reason)
+                results[inst_name] = res_obj
+                for variant in uncached_by_norm.get(norm_key, []):
+                    results[variant] = res_obj
             self._save_file_cache()
         except Exception as e:
             logger.warning(f"Batch institution classification failed ({e}). Falling back to individual processing.")
 
-        for i_clean in uncached:
-            if i_clean not in results:
-                results[i_clean] = self.classify(i_clean)
+        for norm_key, variants in uncached_by_norm.items():
+            canonical = variants[0]
+            if canonical not in results:
+                res_obj = self.classify(canonical)
+                results[canonical] = res_obj
+            for variant in variants:
+                results[variant] = results[canonical]
 
         return results

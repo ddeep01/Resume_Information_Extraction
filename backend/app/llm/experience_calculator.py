@@ -111,6 +111,41 @@ def parse_date_to_decimal(date_val: Any, is_end_date: bool = False, current_year
     return None
 
 
+def _is_year_only(date_val: Any) -> bool:
+    if date_val is None:
+        return False
+    return bool(re.fullmatch(r"\s*(?:19|20)\d{2}\s*", str(date_val)))
+
+
+def compute_experience_interval(
+    start_str: Any,
+    end_str: Any,
+    duration_years: Optional[float] = None,
+    current_year: Optional[int] = None,
+    current_month: Optional[int] = None
+) -> Optional[Tuple[float, float]]:
+    """
+    Compute (start_decimal, end_decimal) for an experience record without inflating
+    year-only ranges like '2018 -> 2019' into 2.0 years.
+    """
+    if _is_year_only(start_str) and _is_year_only(end_str):
+        sy = int(str(start_str).strip())
+        ey = int(str(end_str).strip())
+        if ey > sy:
+            return (float(sy), float(ey))
+        if ey == sy:
+            if duration_years is not None and duration_years > 0:
+                return (float(sy), float(sy) + min(float(duration_years), 1.0))
+            return (float(sy), float(sy) + 1.0)
+        return None
+
+    s_dec = parse_date_to_decimal(start_str, is_end_date=False, current_year=current_year, current_month=current_month)
+    e_dec = parse_date_to_decimal(end_str, is_end_date=True, current_year=current_year, current_month=current_month)
+    if s_dec is not None and e_dec is not None and e_dec >= s_dec:
+        return (s_dec, e_dec)
+    return None
+
+
 def calculate_interval_duration(start_str: Any, end_str: Any, current_year: Optional[int] = None, current_month: Optional[int] = None) -> float:
     """
     Calculate the duration between start and end date strings in years.
@@ -254,7 +289,18 @@ def is_unrelated_experience_item(item: Dict[str, Any]) -> bool:
     if inst_lower in ("null", "none", "n/a", "na", "-", "undefined") and (not role_lower or role_lower in ("null", "none", "n/a", "na", "-")):
         return True
 
-    # 7. Academic Degrees (must be in education, not experience)
+    # 7. Scholarships, stipends, prizes, and financial awards (not employment/experience)
+    scholarship_keywords = ("scholarship", "stipend", "prize", "award", "bursary", "medal")
+    appointment_keywords = (
+        "professor", "lecturer", "faculty", "fellow", "postdoc", "post-doc", "post doctoral",
+        "jrf", "srf", "research associate", "project associate", "teaching assistant",
+        "graduate assistant", "scientist", "engineer", "manager", "officer", "instructor",
+        "researcher", "developer", "analyst", "consultant"
+    )
+    if any(k in role_lower for k in scholarship_keywords) and not any(k in role_lower for k in appointment_keywords):
+        return True
+
+    # 8. Academic Degrees (must be in education, not experience)
     degree_patterns = (
         r"\b(doctor of philosophy|\(?ph\.?d\.?\)|\(?d\.?phil\)?)\b",
         r"\b(master of technology|\(?m\.?tech\.?\)|\(?m\.?e\.?\)|\(?m\.?sc\.?\)|\(?m\.?s\.?\)|mca|mba)\b",
@@ -369,7 +415,8 @@ def clean_and_calculate_experience_list(
                 dur_float = 0.0
 
         # Calculate duration from dates if not given or 0
-        calc_dur = calculate_interval_duration(start_date, end_date, current_year=c_year, current_month=c_month)
+        iv_for_dur = compute_experience_interval(start_date, end_date, duration_years=dur_float, current_year=c_year, current_month=c_month)
+        calc_dur = round(max(0.0, iv_for_dur[1] - iv_for_dur[0]), 2) if iv_for_dur is not None else 0.0
         if calc_dur > 0.0 and dur_float <= 0.0:
             dur_float = calc_dur
 
@@ -387,16 +434,18 @@ def clean_and_calculate_experience_list(
             "description": str(desc).strip() if desc else None
         }
 
-        # Deduplication check for identical institution & role
-        inst_lower = (record["institution"] or "").strip().lower()
-        role_lower = (record["role"] or "").strip().lower()
-        key = f"{inst_lower}:{role_lower}"
+        # Deduplication check for identical or overlapping normalized institution & role
+        inst_norm = re.sub(r"[^a-z0-9\s]", " ", (record["institution"] or "").lower())
+        inst_norm = re.sub(r"\s+", " ", inst_norm).strip()
+        role_norm = re.sub(r"[^a-z0-9\s]", " ", (record["role"] or "").lower())
+        role_norm = re.sub(r"\s+", " ", role_norm).strip()
+        key = f"{inst_norm}:{role_norm}"
 
         merged_with_existing = False
         if key != ":":
             for existing in cleaned_records:
-                ex_inst = (existing.get("institution") or "").strip().lower()
-                ex_role = (existing.get("role") or "").strip().lower()
+                ex_inst = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9\s]", " ", (existing.get("institution") or "").lower())).strip()
+                ex_role = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9\s]", " ", (existing.get("role") or "").lower())).strip()
                 if f"{ex_inst}:{ex_role}" == key:
                     ex_start = existing.get("start_date")
                     ex_end = existing.get("end_date")
@@ -416,27 +465,30 @@ def clean_and_calculate_experience_list(
             cleaned_records.append(record)
 
             # Collect intervals for total_experience calculation
-            s_dec = parse_date_to_decimal(record["start_date"], is_end_date=False, current_year=c_year, current_month=c_month)
-            e_dec = parse_date_to_decimal(record["end_date"], is_end_date=True, current_year=c_year, current_month=c_month)
-
-            if s_dec is not None and e_dec is not None and e_dec >= s_dec:
-                intervals.append((s_dec, e_dec))
+            iv = compute_experience_interval(
+                record["start_date"],
+                record["end_date"],
+                duration_years=record["duration_years"],
+                current_year=c_year,
+                current_month=c_month
+            )
+            if iv is not None:
+                intervals.append(iv)
             elif record["duration_years"] > 0.0:
                 dur_without_dates += record["duration_years"]
 
-    # Calculate candidate-level total_experience
+    # Calculate candidate-level total_experience from deduplicated interval union.
+    # Never let an unverified/inflated LLM raw_total_exp overwrite computed records.
     merged_total = merge_intervals(intervals) + dur_without_dates
 
-    # Use raw_total_exp if provided by LLM (do not return 0 if intervals or explicit states otherwise)
     final_total_exp = 0.0
-    if raw_total_exp is not None:
-        try:
-            parsed_total = float(raw_total_exp)
-            final_total_exp = max(parsed_total, merged_total)
-        except (ValueError, TypeError):
-            final_total_exp = merged_total
-    else:
+    if merged_total > 0.0:
         final_total_exp = merged_total
+    elif raw_total_exp is not None:
+        try:
+            final_total_exp = float(raw_total_exp)
+        except (ValueError, TypeError):
+            final_total_exp = 0.0
 
     # Fallback to explicit regex scan only if full_resume_text given and total is still 0
     if final_total_exp == 0.0 and full_resume_text:

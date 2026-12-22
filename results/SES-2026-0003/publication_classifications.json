@@ -1,156 +1,12 @@
 {
   "session_id": "SES-2026-0003",
-  "total_candidates": 5,
+  "total_candidates": 7,
   "publication_classifications_by_candidate": [
     {
-      "candidate_id": "CAND-0001",
-      "candidate_name": "BHUMIKA SHAH",
-      "total_publications_evaluated": 4,
-      "publication_score": 0.5465,
-      "publications": [
-        {
-          "title": null,
-          "venue_name": "Evolution in Computational Intelligence",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "International Journal of Advanced Computer Research",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "T4E 2023, IIT Bombay",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Intelligent Data Engineering and Analytics: Proceedings of the 9th International Conference on Frontiers in Intelligent Computing: Theory and Applications",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0002",
-      "candidate_name": "Dr. Rakesh Bhatnagar",
-      "total_publications_evaluated": 1,
-      "publication_score": 0.248,
-      "publications": [
-        {
-          "title": null,
-          "venue_name": "International Conference on Changing Business Paradigms: Trends in Innovation, Development and Sustainability (PICOM-2024)",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0003",
-      "candidate_name": "Dr. Dharmendra Pathak",
-      "total_publications_evaluated": 7,
-      "publication_score": 0.6611,
-      "publications": [
-        {
-          "title": null,
-          "venue_name": "Traitement du Signal",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "International Journal of Intelligent Information and Database Systems (IJIIDS)",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Artificial Intelligence and Machine Learning for Edge Computing",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "5th International Springer Conference on Computer and Communication Technologies (IC3T)",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "5th International IEEE Conference on Information Systems and Computer Networks (ISCON)",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Patent Office",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "Patent Office",
-          "classified_tier": "Tier 3",
-          "venue_score": 0.33,
-          "year": null,
-          "in_publication_window": true
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0004",
-      "candidate_name": "Sourabh Pal",
-      "total_publications_evaluated": 2,
-      "publication_score": 0.496,
-      "publications": [
-        {
-          "title": null,
-          "venue_name": "1st IEEE ICAC2N-2024",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        },
-        {
-          "title": null,
-          "venue_name": "International Journal of Advanced Technology and Engineering Exploration",
-          "classified_tier": "Tier 2",
-          "venue_score": 0.66,
-          "year": null,
-          "in_publication_window": true
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0005",
-      "candidate_name": "Sujit Sangram Sahoo",
-      "total_publications_evaluated": 13,
-      "publication_score": 0.8126,
+      "candidate_id": "CAND-0008",
+      "candidate_name": "SUJIT SANGRAM SAHOO",
+      "total_publications_evaluated": 14,
+      "publication_score": 0.8114,
       "publications": [
         {
           "title": null,
@@ -253,6 +109,278 @@
           "venue_name": "2022 International Conference on Emerging Global Trends in Engineering and Technology",
           "classified_tier": "Tier 3",
           "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Proceedings of the 20th International Conference on Distributed Computing and Networking",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "candidate_name": "BHUMIKA SHAH",
+      "total_publications_evaluated": 5,
+      "publication_score": 0.646,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Evolution in Computational Intelligence",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Advanced Computer Research",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Recent Technology and Engineering",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "T4E",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Intelligent Data Engineering and Analytics: Proceedings of the 9th International Conference on Frontiers in Intelligent Computing: Theory and Applications",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "total_publications_evaluated": 9,
+      "publication_score": 0.686,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Traitement du Signal",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Intelligent Information and Database Systems (IJIIDS)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Artificial Intelligence and Machine Learning for Edge Computing",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Unknown",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "5th International Springer Conference on Computer and Communication Technologies (IC3T)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "5th International IEEE Conference on Information Systems and Computer Networks (ISCON)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Ashish Kumar Soni",
+      "total_publications_evaluated": 5,
+      "publication_score": 0.4876,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "IEEE-SCEECS-2024",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE-SCEECS-2023",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "IEEE-SCEECS-2023",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "WEB OF SCIENCE-2022 (Neuro Quantology)",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Research Journal Of Modernization In Engineering Technology And Science (IRJMETS)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. AFZAL BEG",
+      "total_publications_evaluated": 5,
+      "publication_score": 0.448,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "Design Engineering",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Design Engineering",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Advanced Technology in Engineering and Science",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Advanced Technology in Engineering and Science",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "Parishodh Journal",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Dr. Rakesh Bhatnagar",
+      "total_publications_evaluated": 1,
+      "publication_score": 0.248,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "International Conference on Changing Business Paradigms: Trends in Innovation, Development and Sustainability (PICOM-2024)",
+          "classified_tier": "Tier 3",
+          "venue_score": 0.33,
+          "year": null,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "candidate_name": "Sourabh Pal",
+      "total_publications_evaluated": 2,
+      "publication_score": 0.496,
+      "publications": [
+        {
+          "title": null,
+          "venue_name": "1st IEEE ICAC2N-2024",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
+          "year": null,
+          "in_publication_window": true
+        },
+        {
+          "title": null,
+          "venue_name": "International Journal of Advanced Technology and Engineering Exploration",
+          "classified_tier": "Tier 2",
+          "venue_score": 0.66,
           "year": null,
           "in_publication_window": true
         }

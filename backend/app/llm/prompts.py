@@ -91,7 +91,7 @@ INSTRUCTIONS:
    - "stream": Specialization, major, or stream (e.g. "Computer Science and Engineering", "Commerce", "Science", or null if not stated).
    - "university": Name of the College, University, Institution, School, or Examination Board (e.g. "Tufts University", "University of Delhi", "CBSE", "State Board", or null).
    - "year": Year of graduation or completion (e.g. "2022", "2018 - 2022", or null if unavailable).
-   - "cgpa": CGPA, GPA, percentage, or division string if mentioned (e.g. "8.9 CGPA", "85%", or null if unavailable).
+   - "cgpa": CGPA, GPA, percentage, or division string ONLY from the exact same table row / entry as that degree (e.g. "8.9 CGPA", "85%", or null if unavailable). NEVER copy a CGPA/percentage from a different degree row.
    - Use null when information is genuinely unavailable. Do NOT invent or hallucinate data.
 
 4. AVOID INCORRECT EDUCATION EXTRACTION (STRICT ANTI-POLLUTION):
@@ -100,7 +100,7 @@ INSTRUCTIONS:
    - Workshops, training sessions, faculty development programs (FDPs)
    - Seminars, webinars, conference attendances
    - Professional employment or corporate jobs
-   - Independent research positions or research fellowships that are not post-doctoral/academic degrees
+   - Scholarships, stipends, or fellowships (e.g., "Institute Fellowship", "Inspire Scholarship", "JRF", "SRF") that are not formal post-doctoral or academic degrees
    - Academic capstone projects or student coursework
    - Research publications, patents, or paper titles
    unless the resume explicitly lists them as a formal academic degree or diploma.
@@ -141,6 +141,7 @@ INSTRUCTIONS:
    - Workshops, seminars, webinars, or FDPs organized or attended without evidence of an actual published paper.
    - Journal reviewing or editorial board entries (e.g., "Reviewer for Journal of Econometrics", "Top Reviewer NeurIPS").
    - Publisher names or a journal/conference name listed alone without evidence of an actual publication.
+   - Preprints, arXiv/bioRxiv/SSRN-only entries, submitted papers, papers under review, papers "in communication" / "in preparation", or unpublished manuscripts.
 5. PARTIAL / MISSING INFORMATION HANDLING FOR PUBLICATIONS:
    - If a genuine publication has missing information (such as missing venue, missing month, or missing pages), keep the available data and use null for missing fields.
    - Do NOT invent or hallucinate missing information.
@@ -173,7 +174,7 @@ INSTRUCTIONS:
    - Recognize different date formats and current employment markers naturally: "Present", "Current", "Till Date", "Ongoing", "Now", "Presently Working". When currently employed, calculate duration from the start date up to the present date (current year).
    - Do NOT invent missing dates. If dates are unavailable, keep them as null and do NOT discard the experience record.
 9. CANDIDATE TOTAL EXPERIENCE ("total_experience"):
-   - Add the candidate-level float field "total_experience": 8.5.
+   - Add the candidate-level float field "total_experience" computed strictly from the extracted experience records (use 0.0 if none).
    - This represents the candidate's total relevant professional/academic experience based on the extracted experience records.
    - Do NOT double-count overlapping periods across multiple concurrent roles.
    - Do NOT count career gaps between separate jobs as experience.
@@ -191,6 +192,8 @@ INSTRUCTIONS:
      * Thesis / Dissertation
      * Educational degrees / Degree study periods (e.g. "B.Tech Student 2014-2018")
      * Certifications (e.g. NPTEL, AWS, Coursera, PMP)
+     * Scholarships, stipends, prizes, or financial awards (e.g. "Inspire Scholarship")
+     * Teaching course lists (e.g. "PHY-101: Mechanics, 2020-2021") MUST NOT be fabricated into "Lecturer" or faculty appointments unless that exact title/designation is explicitly written in the resume.
 11. EMPTY / FRESH GRADUATE RESUMES:
    - If the resume contains no professional or academic employment history, return {"academic": [], "professional": []} for experience and 0.0 for total_experience.
    - If no education records exist, return [] for education.
@@ -220,8 +223,8 @@ INSTRUCTIONS:
      * Bachelor's / B.Sc / B.Tech / B.E. -> "UG"
      * 12th / HSC / Higher Secondary -> "Other"
      * 10th / SSC / Secondary -> "Other"
-   - Extract qualification_type, degree, stream, university, year, cgpa. Use null for unavailable fields.
-   - Do NOT extract certifications, workshops, seminars, employment, projects, or publications as education.
+   - Extract qualification_type, degree, stream, university, year, cgpa (strictly from the same degree row, else null). Use null for unavailable fields.
+   - Do NOT extract certifications, workshops, seminars, fellowships/scholarships (except Post Doctoral), employment, projects, or publications as education.
    - Do NOT merge distinct degrees into one record.
 4. PUBLICATIONS IN THIS CHUNK:
    - Extract ALL genuine publications (journals, conferences, books, book chapters, patents, preprints) present in this chunk.
@@ -229,14 +232,15 @@ INSTRUCTIONS:
    - Extract the actual paper/patent title as "publication_name" (never author names, never venue, never year).
    - Extract the actual journal/conference/book/patent office as "venue_name" (NEVER put the year e.g. "2023" as venue_name; use null if missing).
    - Extract "publication_year" (integer e.g. 2023 or null).
-   - Do NOT extract research topics, thesis/dissertation, projects, presentations, workshops, seminars, or conference attendance without a paper.
+   - Do NOT extract research topics, thesis/dissertation, projects, presentations, workshops, seminars, preprints/arXiv, submitted/under-review/unpublished manuscripts, or conference attendance without a paper.
    - If genuine publication has missing fields, preserve available data and use null for missing fields. Do NOT invent or discard valid publications.
 5. WORK EXPERIENCE IN THIS CHUNK:
    - Carefully inspect this chunk for any professional employment details or explicit experience mentions.
    - Return "experience" as a dictionary with two lists: {"academic": [...], "professional": [...]}.
      * "academic": Research fellowship/scholar positions (JRF, SRF, Postdoc, Research Fellow/Scholar, Project Fellow).
      * "professional": Actual teaching experience (Assistant Professor, Professor, Lecturer, Faculty) and industry/corporate employment.
-     * Do NOT extract research topics, thesis, projects, degrees, or certifications as experience.
+     * Do NOT extract research topics, thesis, projects, degrees, scholarships, stipends, or certifications as experience.
+     * Do NOT invent "Lecturer" or faculty titles from course lists unless explicitly stated in the resume text.
    - For every genuine position, extract "institution", "role", "start_date", "end_date", "duration_years", and "description".
    - Recognize "Present", "Current", "Till Date", "Ongoing", "Now".
    - Compute or preserve "total_experience" across the extracted records. Do NOT return 0 experience simply because explicit words like "X years of experience" were not used.
@@ -286,7 +290,7 @@ Rules:
    - Put research fellowships/scholars into "academic" and actual teaching faculty/industry roles into "professional".
    - Recalculate/infer "total_experience" as the continuous non-overlapping total years across all merged records. Do not assume missing explicit experience means 0.
    - Ensure current positions ("Present", "Current", "Till Date") retain active duration up to present.
-   - Do NOT allow NAAC, accreditation, projects, thesis, degrees, or certifications into the experience lists.
+   - Do NOT allow NAAC, accreditation, projects, thesis, degrees, scholarships, stipends, or certifications into the experience lists.
 9. Preserve exact names, dates, organizations, titles, numbers, degrees, skills, publications, etc.
 10. Never invent information.
 11. If two values conflict and the source information cannot be resolved confidently, preserve the information according to the existing schema rather than inventing a resolution.

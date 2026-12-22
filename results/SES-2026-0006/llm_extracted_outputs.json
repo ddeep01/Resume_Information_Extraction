@@ -1,0 +1,2453 @@
+{
+  "session_id": "SES-2026-0006",
+  "job_title": "Assistant Professor – Interdisciplinary Applied Research-2",
+  "total_candidates": 7,
+  "candidates_llm_extracted_data": [
+    {
+      "candidate_id": "CAND-0003",
+      "source_file": "CV-Anurag Choudhary.pdf",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "email": "anurag.choudhary087@gmail.com",
+      "phone": "+91 8534066345",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Doctor of Philosophy",
+          "stream": "Electrical and Electronics Engineering",
+          "university": "Indian Institute of Technology Delhi",
+          "year": "2024",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Engineering",
+          "stream": "Instrumentation and Control",
+          "university": "National Institute of Technical Teachers Training and Research (NITTTR)",
+          "year": "2018",
+          "cgpa": "7.4",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Technology",
+          "stream": "Electrical and Electronics Engineering",
+          "university": "Uttarakhand Technical University (UTU)",
+          "year": "2015",
+          "cgpa": "66.67%",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "Centre for Automotive Research and Tribology, Indian Institute of Technology Delhi",
+            "role": "Junior Research Fellow",
+            "start_date": "2020-02",
+            "end_date": "2020-08",
+            "duration_years": 0.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "University of Hong Kong",
+            "role": "Post-doctoral Fellow",
+            "start_date": "2022-09",
+            "end_date": "Present",
+            "duration_years": 4.3,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "IIT Delhi",
+            "role": "Teaching Assistant",
+            "start_date": null,
+            "end_date": null,
+            "duration_years": 0.0,
+            "description": "Teaching Assistant at Center for Automotive Research and Tribology, IIT Delhi",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "College of Engineering Roorkee (COER), Roorkee, India",
+            "role": "Lecturer",
+            "start_date": "2015-06",
+            "end_date": "2016-07",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "CSIR-Central Scientific Instruments Organisation, Chandigarh, India",
+            "role": "Project Assistant III",
+            "start_date": "2018-09",
+            "end_date": "2020-02",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "College of Engineering Roorkee (COER), Roorkee, India",
+            "role": "Lecturer",
+            "start_date": "2015-06",
+            "end_date": "2016-07",
+            "duration_years": 1.0,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "CSIR-Central Scientific Instruments Organisation, Chandigarh, India",
+            "role": "Project Assistant III",
+            "start_date": "2018-09",
+            "end_date": "2020-02",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "patent",
+          "publication_name": "Two-Wheeler Electric Vehicle Fault Simulator",
+          "venue_name": "Indian Patent Application No: 202311064917",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "patent",
+          "publication_name": "On-Board Fault Diagnosis of Electric vehicle Motor",
+          "venue_name": null,
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Multi-modal Fusion Based Fault Diagnosis of Electric Vehicle Motor for Sustainable Transportation",
+          "venue_name": "IEEE Transactions on Transportation Electrification",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "State of the Art Technologies in Fault Diagnosis of Electric Vehicles: A Component-Based Review",
+          "venue_name": "IEEE Transactions on Transportation Electrification",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Multi-Sensor Fault Diagnosis for Misalignment and Unbalance Detection using Machine Learning",
+          "venue_name": "IEEE Transactions on Industry Applications",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Fault Diagnosis of Electric Two-Wheeler under Pragmatic Operating Conditions using Wavelet Synchrosqueezing Transform and CNN",
+          "venue_name": "IEEE Sensor Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Passive Thermography Based Bearing Fault Diagnosis using Transfer Learning with Varying Working Conditions",
+          "venue_name": "IEEE Sensor Journal",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Infrared Thermography Based Fault Diagnosis of Bearings using Machine Learning",
+          "venue_name": "IEEE Sensors Journal",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Review of recent trends of advancements in multilevel inverter topologies with reduced power switches and control techniques",
+          "venue_name": "IET Power Electronics",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Nature-inspired artificial bee colony-based hyperparameter optimization of CNN for anomaly detection in induction motor",
+          "venue_name": "Expert system, Wiley",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Artificial Intelligence of Things based Approach for Anomaly Detection in Rotating Machines",
+          "venue_name": "Computers & Electrical Engineering",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Multifault Diagnosis of Rotating Machine Under Uncertain Speed Conditions",
+          "venue_name": "Journal of Vibration Engineering & Technologies",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Generalized Method for Diagnosing Multi-Faults in Rotating Machines Using Imbalance Datasets of Different Sensor Modalities",
+          "venue_name": "Engineering Applications of Artificial Intelligence",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Fault Diagnosis Approach Based On 2D Vibration Imaging for Bearing Faults",
+          "venue_name": "Journal of Vibration Engineering & Technologies",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "An efficient diagnosis approach for bearing faults using sound quality metrics",
+          "venue_name": "Applied Acoustics",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Vibration and infrared thermography based multiple fault diagnosis of bearing using deep learning",
+          "venue_name": "Non-destructive Testing and Evaluation",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Self-adaptive Multiple Fault Diagnosis System for Rolling Element Bearing",
+          "venue_name": "Measurement Science and Technology",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "An intelligent bearing fault diagnosis based on hybrid signal processing and Henry gas solubility optimization",
+          "venue_name": "Proceedings of the Institution of Mechanical Engineers, Part C: Journal of Mechanical Engineering Science",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Sensor Fusion Based Approach for Bearing Fault Diagnosis of Rotating Machine",
+          "venue_name": "Proceedings of the Institution of Mechanical Engineers",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Convolutional Neural Network Based Bearing Fault Diagnosis of Rotating Machine Using Thermal Images",
+          "venue_name": "Measurement",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Machine Learning-Based Fault Diagnosis of Self-Aligning Bearings for Rotating Machinery Using Infrared Thermography",
+          "venue_name": "Mathematical Problems in Engineering",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "PV-Grid based Electric Vehicle Charging Station with Modified Interleaved Boost Converter",
+          "venue_name": "Australian Journal of Electrical and Electronics Engineering",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Support Vector Machines Based Non-Contact Fault Diagnosis System for Bearings",
+          "venue_name": "Journal of Intelligent Manufacturing",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Condition Monitoring and Fault Diagnosis of Induction Motors: A Review",
+          "venue_name": "Archives of Computational Methods in Engineering",
+          "published_at": null,
+          "publication_year": 2018,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Fault Diagnosis of Ball Bearing Using Low-Cost Edge Device and Deep",
+          "venue_name": "Recent Advances in Machines, Mechanisms, Materials and Design: Select Proceedings of iNaCoMM 2023",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Thermography-based Fault Identification in Induction Motor across Dynamic Speed Conditions",
+          "venue_name": "2023 IEEE 49th Annual Conference of the IEEE Industrial Electronics Society (IES)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Realistic Condition-based Anomaly Detection of Multi-faults in Rotating Machines",
+          "venue_name": "2023 IEEE 3rd International Conference on Sustainable Energy and Future Electric Transportation (SeFeT)",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Multi Sensor based Bearing Fault Diagnosis of Switched Reluctance Motor for Electric Vehicle",
+          "venue_name": "6th International Conference on Electronics, Communications and Control Engineering (ICECC 2023)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Mel-spectrogram Based Approach for Fault Detection in Ball Bearing using Convolutional Neural Network",
+          "venue_name": "The 6th International Conference on Electronics, Communications and Control Engineering (ICECC 2023)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Deep Transfer Learning Based Fault Diagnosis of Electric Vehicle Motor",
+          "venue_name": "2022 IEEE International Conference on Power Electronics, Drives and Energy Systems (PEDES)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Passive Thermal Imaging-based Fault Detection in Induction Motor Under Varying Speed Conditions",
+          "venue_name": "2022 IEEE 2nd International Conference on Sustainable Energy and Future Electric Transportation (SeFeT)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Sound Signal Based Gear Fault Diagnosis Under Varying Working Conditions",
+          "venue_name": "28th International Congress on Sound and Vibration (ICSV28)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "A Comparative Study of Time-Frequency Analysis for The Application of Fault Diagnosis System",
+          "venue_name": "28th International Congress on Sound and Vibration (ICSV28)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Fault Diagnosis of Induction Motor Under Varying Operating Condition for Electric Vehicle",
+          "venue_name": "2022 IEEE IAS Global Conference on Emerging Technologies (GlobConET)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Performance Evaluation of Support Vector Machine for System Level Multi-fault Diagnosis",
+          "venue_name": "2022 Prognostics and Health Management Conference (PHM-2022)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Multi-domain Bearing Fault Diagnosis using Support Vector Machine",
+          "venue_name": "IEEE 4th International Conference on Computing, Power and Communication Technologies (GUCON)",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book",
+          "publication_name": "Application of Wavelet Analysis in Condition Monitoring of Induction Motors",
+          "venue_name": "Lecture Notes in Mechanical Engineering",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Condition Monitoring of Induction Motor using Internet of Things",
+          "venue_name": "Recent Advances in Mechanical Engineering. Lecture Notes in Mechanical Engineering",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0007",
+      "source_file": "Priya Ranjan Sahoo CV.pdf",
+      "candidate_name": "Priya Ranjan Sahoo",
+      "email": "prsahoo.chem@gmail.com",
+      "phone": null,
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Chemistry",
+          "university": "University of Delhi",
+          "year": "2018",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Sc.",
+          "stream": "Organic Chemistry",
+          "university": "University of Delhi",
+          "year": "2013",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc.",
+          "stream": "Chemistry",
+          "university": "Utkal University",
+          "year": "2011",
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "University at Buffalo",
+            "role": "Postdoctoral Associate",
+            "start_date": "2021-12",
+            "end_date": "Present",
+            "duration_years": 5.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Sorbonne Université",
+            "role": "Postdoctoral Fellow",
+            "start_date": "2021-02",
+            "end_date": "2021-11",
+            "duration_years": 0.75,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Tohoku University",
+            "role": "Postdoctoral Fellow",
+            "start_date": "2018-07",
+            "end_date": "2020-11",
+            "duration_years": 2.33,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "CSIR-IMMT",
+            "role": "Research Internship",
+            "start_date": "2012-05",
+            "end_date": "2012-07",
+            "duration_years": 0.25,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jubilant Generics Limited",
+            "role": "Research Scientist",
+            "start_date": "2017-04",
+            "end_date": "2018-07",
+            "duration_years": 1.25,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "CSIR-IMMT",
+            "role": "Research Internship",
+            "start_date": "2012-05",
+            "end_date": "2012-07",
+            "duration_years": 0.25,
+            "description": null,
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jubilant Generics Limited",
+            "role": "Research Scientist",
+            "start_date": "2017-04",
+            "end_date": "2018-07",
+            "duration_years": 1.25,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Self-assembled Iron (III) Coordination Cage as an MRIActive Carrier for a Gold(I) Drug",
+          "venue_name": "Bioconjug. Chem.",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Tetrahedral Cages for Formation of Gold(I) Drugs and Protection Against Serum Protein Binding",
+          "venue_name": "Inorg. Chem.",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Long-term Imaging of Intranuclear Mg2+ Dynamics during Mitosis Using a Localized Fluorescent Probe",
+          "venue_name": "Chem. Commun.",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Redox-Responsive MRI Probes Based on First-Row Transition-Metal Complexes",
+          "venue_name": "Inorg. Chem.",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A New Manganese Superoxide Dismutase Mimetic Improves Oxaliplatin-Induced Neuropathy and Global Tolerance in Mice",
+          "venue_name": "Int. J. Mol. Sci.",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Synthesis and experimental investigations of a photoactive naphthopyran for sensing nanomolar concentration of ammonia",
+          "venue_name": "J. Photochem. Photobiol. A: Chem.",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Tuning fork shaped bisbenzothiazole derivative as a pH responsive digital fluorescent probe and its ex-vivo haemolysis analysis",
+          "venue_name": "Anal. Methods.",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Systematic Overview of Eudragit® Based Copolymer for Smart Healthcare",
+          "venue_name": "Pharmaceutics.",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Oxazine as an efficient precursor for the development of photochromic spiropyrans",
+          "venue_name": "J. Photochem. Photobiol. A: Chem.",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Structural arrangement of ligand-metal complex with centered zinc and nickel atoms and their optical features",
+          "venue_name": "J. Mol. Struct.",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Light controlled dimerization of spiropyran as a tool to achieve dual responsive capture and release system in aqueous media",
+          "venue_name": "J. Electroanal. Chem.",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A MC-spiropyran for smartphone assisted reversible, selective and nanomolar level detection of formic acid in water and gas phase",
+          "venue_name": "J. Mol. Struct.",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Structure analysis and evaluation of two probes for the colorimetric detection of Hg2+ and turn-on fluorescence-based detection of Cd2+ ions in an aqueous solution",
+          "venue_name": "J. Mol. Struct.",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Experimental and computational investigation of polymorphism in methyl 3-hydroxy-4-(piperidin-1-ylmethyl)-2-naphthoate",
+          "venue_name": "J. Mol. Struct.",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A light controlled, reversible, sensitive and highly selective colorimetric sensor for mercuric ions in water",
+          "venue_name": "J. Mol. Struct.",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Tweezers shaped hydrazone derivatives for the selective detection of cyanide ion",
+          "venue_name": "J. Incl. Phenom. Macrocycl. Chem.",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Synthesis and optical properties of Copper (II) and Nickel (II) complexes of a highly fluorescent morpholine-derivative",
+          "venue_name": "Polyhedron",
+          "published_at": null,
+          "publication_year": 2019,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A light controlled, sensitive, selective and portable spiropyran based receptor for mercury ions in aqueous solution",
+          "venue_name": "J. Photochem. Photobiol. A: Chem.",
+          "published_at": null,
+          "publication_year": 2019,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Colorimetric and fluorescence-based detection of mercuric ion using a benzothiazolinic spiropyran",
+          "venue_name": "Chemosensor",
+          "published_at": null,
+          "publication_year": 2019,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "The direct synthesis of a substituted napthopentathiepin as selective Co2+ ion recognition in aqueous solution",
+          "venue_name": "J. Incl. Phenom. Macrocycl. Chem.",
+          "published_at": null,
+          "publication_year": 2019,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Light controlled receptors for heavy metal ions",
+          "venue_name": "Coord. Chem. Rev.",
+          "published_at": null,
+          "publication_year": 2018,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "The experimental and theoretical studies of a merocyanine form based turn off fluorescent sensor for Fe3+ ions with nanomolar level sensitivity in aqueous solution",
+          "venue_name": "J. Luminiscence",
+          "published_at": null,
+          "publication_year": 2018,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Efficient reversible optical sensing of water achieved through the conversion of H-aggregates of a merocyanine salt to J-aggregates",
+          "venue_name": "Chemistry Select",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Experimental and theoretical investigations of cyanide detection using a photochromic naphthopyran",
+          "venue_name": "Supramol. Chem.",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A fast, highly selective and sensitive anion probe stemmed from anthracene-oxazine conjugation with CN- induced FRET",
+          "venue_name": "Dyes Pigm.",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Visible light controlled aggregation of a spiropyran-HSO4- complex as a strategy for reversible detection in water",
+          "venue_name": "Chemistry Select",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Synthesis of an Oxadiazole through an indole mediated single step procedure for selective optical recognition of Cu2+ ions",
+          "venue_name": "Sens. Actuator B-Chem.",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Synthesis of an optically switchable salicylaldimine substituted naphthopyran for selective and reversible Cu2+ recognition in aqueous solution",
+          "venue_name": "RSC Adv.",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Photochromic spirooxazine as highly sensitive and selective probe for optical detection of Fe3+ in aqueous solution",
+          "venue_name": "Sens. Actuator B-Chem.",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Synthesis of tweezer type receptors for colorimetric detection of cyanide ions",
+          "venue_name": "J. Incl. Phenom. Macrocycl. Chem.",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A substituted spiropyran for highly sensitive and selective colorimetric detection of cyanide ions",
+          "venue_name": "Sens. Actuator B-Chem.",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Synthesis, X-ray, 1H-NMR and DFT analysis of the phthalimide-hydrazone probes as selective anion sensor",
+          "venue_name": "Supramol. Chem.",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book",
+          "publication_name": "Oxadiazole in Material and Medicinal Chemistry",
+          "venue_name": "CRC Press, Taylor and Francis Group",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Light Responsive Materials: Properties, Design, and Drug Delivery",
+          "venue_name": "ACS Symposium Series",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book",
+          "publication_name": "Macrocyclic Receptors for Environmental and Biosensing Applications",
+          "venue_name": "CRC Press, Taylor and Francis Group",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Long-term Mg2+ imaging in live cells with a targetable fluorescent probe",
+          "venue_name": "Methods in Molecular Biology (Springer Protocols)",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Ionic liquid based membranes for water softening in Ionic liquid as green solvents",
+          "venue_name": "Elsevier",
+          "published_at": null,
+          "publication_year": 2019,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0008",
+      "source_file": "Swapnil Shukla_CV & Docs.pdf",
+      "candidate_name": "Dr Swapnil Shukla",
+      "email": "csstipcpr@gmail.com",
+      "phone": "+91 9999044865",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D.",
+          "stream": "Chemistry",
+          "university": "Shiv Nadar University",
+          "year": "2016",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Sc.",
+          "stream": "Chemistry",
+          "university": "Hindu college, University of Delhi",
+          "year": "2011",
+          "cgpa": "68.9%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Sc.",
+          "stream": "Chemistry",
+          "university": "Sri Venkateswara College, University of Delhi",
+          "year": "2009",
+          "cgpa": "81.2%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "12th",
+          "stream": null,
+          "university": "Central Board of Senior Secondary Education",
+          "year": "2006",
+          "cgpa": "82%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "10th",
+          "stream": null,
+          "university": "Central Board of Senior Secondary Education",
+          "year": "2004",
+          "cgpa": "88.6%",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "Shiv Nadar University",
+            "role": "Teaching Assistant",
+            "start_date": "2012-08",
+            "end_date": "2014-06",
+            "duration_years": 1.8,
+            "description": "Teaching Assistant, Dept. of Chemistry.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Central University of Gujarat",
+            "role": "Project Scientist II",
+            "start_date": "2023-09",
+            "end_date": "Present",
+            "duration_years": 3.5,
+            "description": "Research Scientist under the sponsored Project Centre for Policy Research - Dept. of Science and Technology (CPR-DST) New Delhi funded project. Project Scientist II on a monthly emoluments of Rs. 67,000 + HRA, contract basis, initial engagement for six months, extendable up to one year.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Shiv Nadar University",
+            "role": "Research Associate",
+            "start_date": "2016-10",
+            "end_date": "2017-03",
+            "duration_years": 0.5,
+            "description": "Biobased Polybenzoxazine synthesis, characterization and applications.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jawahar Lal Nehru University",
+            "role": "Summer Training",
+            "start_date": "2008-05",
+            "end_date": "2008-07",
+            "duration_years": 0.2,
+            "description": "Summer Training at School of Life Sciences.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Sri Venkateswara College",
+            "role": "Add-on course",
+            "start_date": "2007-08",
+            "end_date": "2008-02",
+            "duration_years": 0.5,
+            "description": "Nanotechnology course in collaboration with Appin Knowledge Solutions.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Sri Venkateswara College",
+            "role": "Certificate Program",
+            "start_date": "2008-09",
+            "end_date": "2008-12",
+            "duration_years": 0.3,
+            "description": "Certificate Program in Bioinformatics and Computational Biology.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Reliance Industries Ltd.",
+            "role": "Research Scientist",
+            "start_date": "2017-05",
+            "end_date": "2018-10",
+            "duration_years": 1.5,
+            "description": "Polymer R&D, Elastomer division involving synthesis and modification of PBR and HIIR with requisite characterization and analysis techniques.",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Central University of Gujarat",
+            "role": "Project Scientist II",
+            "start_date": "2023-09",
+            "end_date": "Present",
+            "duration_years": 3.5,
+            "description": "Research Scientist under the sponsored Project Centre for Policy Research - Dept. of Science and Technology (CPR-DST) New Delhi funded project. Project Scientist II on a monthly emoluments of Rs. 67,000 + HRA, contract basis, initial engagement for six months, extendable up to one year.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Shiv Nadar University",
+            "role": "Research Associate",
+            "start_date": "2016-10",
+            "end_date": "2017-03",
+            "duration_years": 0.5,
+            "description": "Biobased Polybenzoxazine synthesis, characterization and applications.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Jawahar Lal Nehru University",
+            "role": "Summer Training",
+            "start_date": "2008-05",
+            "end_date": "2008-07",
+            "duration_years": 0.2,
+            "description": "Summer Training at School of Life Sciences.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Sri Venkateswara College",
+            "role": "Add-on course",
+            "start_date": "2007-08",
+            "end_date": "2008-02",
+            "duration_years": 0.5,
+            "description": "Nanotechnology course in collaboration with Appin Knowledge Solutions.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Sri Venkateswara College",
+            "role": "Certificate Program",
+            "start_date": "2008-09",
+            "end_date": "2008-12",
+            "duration_years": 0.3,
+            "description": "Certificate Program in Bioinformatics and Computational Biology.",
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Reliance Industries Ltd.",
+            "role": "Research Scientist",
+            "start_date": "2017-05",
+            "end_date": "2018-10",
+            "duration_years": 1.5,
+            "description": "Polymer R&D, Elastomer division involving synthesis and modification of PBR and HIIR with requisite characterization and analysis techniques.",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0,
+            "company_score": 1.0
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Integrative natural medicine inspired graphene nanovehicle-benzoxazine derivatives as potent therapy for cancer",
+          "venue_name": "Mol. Cell. Biochem.",
+          "published_at": null,
+          "publication_year": 2018,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Harvesting the benefits of inherent reactive functionalities in fully bio-sourced isomeric benzoxazines",
+          "venue_name": "ACS Sus. Chem. Eng.",
+          "published_at": null,
+          "publication_year": 2018,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Benzoxazine derivatives of phytophenols show anti-plasmodial activity via sodium homeostasis disruption",
+          "venue_name": "Bioorg. Med. Chem. Lett.",
+          "published_at": null,
+          "publication_year": 2018,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Sulfur Copolymer: A New Cathode Structure for Room-Temperature Sodium-Sulfur Batteries",
+          "venue_name": "ACS Ener. Lett.",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Nanoparticles as curing and adhesive aid for biobased and petrobased benzoxazines",
+          "venue_name": "Green mater.",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Graphene Oxide-Coated Surface: Inhibition of Bacterial Biofilm Formation due to Specific Surface-Interface Interactions",
+          "venue_name": "ACS Omega",
+          "published_at": null,
+          "publication_year": 2017,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Role of higher aromatic content in modulating properties of cardanol based benzoxazines",
+          "venue_name": "Polymer",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cardanol benzoxazines-A sustainable linker for elemental sulphur based copolymers via inverse vulcanisation",
+          "venue_name": "Polymer",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Sustainable Sulfur-rich Copolymer/Graphene Composite as Lithium-Sulfur Battery Cathode with Excellent Electrochemical Performance",
+          "venue_name": "Sci. Rep.",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Kinetics behind a New Strategy for Modulation of Sustainable Benzoxazines: Experimental Study and its Theoretical Verification",
+          "venue_name": "Macromol. Chem. Phys.",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cardanol benzoxazine-Sulfur Copolymers for Li-S batteries: Symbiosis of Sustainability and Performance",
+          "venue_name": "ChemistrySelect",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Cardanol based benzoxazines and their applications",
+          "venue_name": "Advanced and Emerging Polybenzoxazine Science and Technology, Ishida, H. Ed., Elsevier, Amsterdam",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Lignin based phenols: Potential feedstock for renewable benzoxazines",
+          "venue_name": "Advanced and Emerging Polybenzoxazine Science and Technology, Ishida, H. Ed., Elsevier, Amsterdam",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0006",
+      "source_file": "Lokendra_CV_Revised1_DAIICT.pdf",
+      "candidate_name": "Lokendra Chouhan",
+      "email": "lokendrachouhan22@gmail.com",
+      "phone": "+91 8889 345 941",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Doctor of Philosophy",
+          "stream": "Electronics and Communication Engineering",
+          "university": "Visvesvaraya National Institute of Technology, Nagpur",
+          "year": "2020",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Engineering",
+          "stream": "Electronics and Communication Engineering",
+          "university": "Institute of Engineering, DAVV, Indore",
+          "year": "2015",
+          "cgpa": "76%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Engineering",
+          "stream": "Electronics and Communication Engineering",
+          "university": "Medicaps Institute of Technology and Management (RGTU, Bhopal), Indore",
+          "year": "2008",
+          "cgpa": "68.09%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Higher Secondary",
+          "stream": "Physics, Chemistry and Maths",
+          "university": "Govt Higher Secondary School, MP Board, Satwas, Dewas",
+          "year": "2003",
+          "cgpa": null,
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "High Secondary",
+          "stream": null,
+          "university": "New Diamond Higher Secondary School, MP Board, Satwas, Dewas",
+          "year": "2001",
+          "cgpa": null,
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "King Abdullah University of Science and Technology (KAUST)",
+            "role": "Postdoctoral Research Fellow",
+            "start_date": "2021-07",
+            "end_date": "2022-11",
+            "duration_years": 1.33,
+            "description": "Project Title: Diffusive Molecular Communication and Tera-Hertz Wireless Communications.",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology, Indore",
+            "role": "Senior Research Fellow",
+            "start_date": "2020-09",
+            "end_date": "2021-06",
+            "duration_years": 0.75,
+            "description": "Project Title: Performance Analysis of Diffusive Molecular Communication with Active Receiver.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Visvesvaraya National Institute of Technology, Nagpur",
+            "role": "Teaching Assistant",
+            "start_date": "2017-07",
+            "end_date": "2020-09",
+            "duration_years": 3.17,
+            "description": "Key Subjects: Signals and systems, Analog Communication, Digital Electronics, Wireless communication systems lab.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33
+          }
+        ],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Medi-Caps University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2010-09",
+            "end_date": "2017-07",
+            "duration_years": 6.83,
+            "description": "Key Subjects: Electromagnetic, Communication System, Signals and systems, Analog Communication, Digital Electronics, Wireless communication systems lab. Mentored B.Tech and M.Tech students in final year projects and supervised extracurricular activities.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Oriental University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2009-01",
+            "end_date": "2010-12",
+            "duration_years": 1.0,
+            "description": "Key Subjects: Electromagnetic, Control System, VHDL lab.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Indian Institute of Information Technology, Sri City",
+            "role": "Assistant Professor",
+            "start_date": "2022-11",
+            "end_date": "Present",
+            "duration_years": 1.83,
+            "description": "Key Subjects: Signals and systems, Information Theory and Coding, EMTL, Digital Electronics, Wireless communication systems lab.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Medi-Caps University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2010-09",
+            "end_date": "2017-07",
+            "duration_years": 6.83,
+            "description": "Key Subjects: Electromagnetic, Communication System, Signals and systems, Analog Communication, Digital Electronics, Wireless communication systems lab. Mentored B.Tech and M.Tech students in final year projects and supervised extracurricular activities.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Oriental University, Indore",
+            "role": "Assistant Professor",
+            "start_date": "2009-01",
+            "end_date": "2010-12",
+            "duration_years": 1.0,
+            "description": "Key Subjects: Electromagnetic, Control System, VHDL lab.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Indian Institute of Information Technology, Sri City",
+            "role": "Assistant Professor",
+            "start_date": "2022-11",
+            "end_date": "Present",
+            "duration_years": 1.83,
+            "description": "Key Subjects: Signals and systems, Information Theory and Coding, EMTL, Digital Electronics, Wireless communication systems lab.",
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Interfacing of Molecular Communication System with Various Communication Systems over Internet of Every Nano Things",
+          "venue_name": "IEEE Internet of Things Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Rescaled Brownian Motion of Molecules and Devices in Three-Dimensional Multiuser Mobile Molecular Communication Systems",
+          "venue_name": "IEEE Transactions on Wireless Communications",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Optimal Transmitted Molecules and Decision Threshold for Drift-Induced Diffusive Molecular Channel With Mobile Nanomachines",
+          "venue_name": "IEEE Transactions on NanoBioscience",
+          "published_at": null,
+          "publication_year": 2019,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "On Gradient Descent Optimization in Diffusion-Advection based 3-D Molecular Cooperative Communication",
+          "venue_name": "IEEE Transactions on NanoBioscienc",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Impacts of Unintended Nanomachine in Diffusion-based Molecular Communication System",
+          "venue_name": "IEEE Transactions on Molecular Biology and Multiscale Communications Systems",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Molecular Communication in Fractional Diffusive Channel",
+          "venue_name": "IEEE Communications Letters",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Cooperative Molecular Communication in Drift-Induced Diffusive Cylindrical Channel",
+          "venue_name": "IEEE Transactions on Molecular Biology and Multi-scale Communications Systems",
+          "published_at": null,
+          "publication_year": 2021,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Molecular Communication in Three-Dimensional Diffusive Channel with Mobile Nanomachines",
+          "venue_name": "Elsevier Nano Communication Networks",
+          "published_at": null,
+          "publication_year": 2020,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Effect of Time-Dependent Drift and Diffusion in Molecular Communication Systems",
+          "venue_name": "IEEE Communications Letters",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Time-Scaled Brownian Motion of Transmitter and Receiver in Anomalous-Diffusive Molecular Communication Channel",
+          "venue_name": "IEEE Transactions on Molecular Biology and Multi-scale Communications Systems",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Impact of Evanescence Process on Three-Dimensional Sub-Diffusion based Molecular Communication Channel",
+          "venue_name": "IEEE Transactions on NanoBioscience",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Impact of Anomalous Diffusion Phenomenon on Molecular Information Delivery in Bounded Environment",
+          "venue_name": "IEEE Transactions on NanoBioscience",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Molecular Communication in Bounded Spherical Region with Anomalous Diffusion Phenomenon",
+          "venue_name": "IEEE Transactions on Molecular Biology and Multi-scale Communications",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Localization of Nanomachines in Anomalous Diffusion Based Molecular Communication",
+          "venue_name": "IEEE Communications Letters",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Mobile Sub-diffusion Molecular Communication Channel",
+          "venue_name": "Proceedings of the 10th ACM International Conference on Nanoscale Computing and Communication (NANOCOM '23)",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Evanescence reaction in subdiffusion molecular communication channel",
+          "venue_name": "Proceedings of the 9th ACM International Conference on Nanoscale Computing and Communication (NANOCOM '22)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "On the transport of molecular information in sub-diffusion media with reflecting boundary",
+          "venue_name": "Proceedings of the 9th ACM International Conference on Nanoscale Computing and Communication (NANOCOM '22)",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Performance Analysis of Diffusive Molecular Communication in Three Dimensional Channel",
+          "venue_name": "Asia Pacific Radio Science Conference, URSI, New Delhi, India",
+          "published_at": null,
+          "publication_year": 2019,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "book_chapter",
+          "publication_name": "Range Expansion in Neuro-spike Synaptic Communication: Error Performance Analysis",
+          "venue_name": "Bio-inspired Information and Communications Technologies. BICT 2023, Okinawa, Japan, Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering, vol 512. Springer",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "source_file": "Curriculum_Vitae_Rakesh.pdf",
+      "candidate_name": "Rakesh Ranjan",
+      "email": "rakeshranjan2911@gmail.com",
+      "phone": "+91 8287526006",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Doctor of Philosophy (Ph.D)",
+          "stream": "Communication and Signal Processing",
+          "university": "Indian Institute of Technology (IIT), Dhanbad",
+          "year": "2024",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "Master of Technology (M.Tech.)",
+          "stream": "Communication and Signal Processing",
+          "university": "Indian Institute of Technology (IIT), Dhanbad",
+          "year": "2019",
+          "cgpa": null,
+          "institution_tier": "Tier 1",
+          "institution_score": 1.0
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "Bachelor of Technology",
+          "stream": "Electronics and Communication Engineering",
+          "university": "The University of Burdwan",
+          "year": "2013",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        }
+      ],
+      "extracted_experience": {
+        "academic": [
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology (IIT), Dhanbad",
+            "role": "Junior Research Fellowship (JRF)",
+            "start_date": "2019",
+            "end_date": "2021",
+            "duration_years": 2.0,
+            "description": "Junior Research Fellowship at IIT Dhanbad",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          },
+          {
+            "experience_type": "academic",
+            "institution": "Indian Institute of Technology (IIT), Dhanbad",
+            "role": "Senior Research Fellowship (SRF)",
+            "start_date": "2021",
+            "end_date": "2023",
+            "duration_years": 2.0,
+            "description": "Senior Research Fellowship at IIT Dhanbad",
+            "institution_tier": "Tier 1",
+            "institution_score": 1.0
+          }
+        ],
+        "professional": [],
+        "industry": []
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "A Gradient Ascent Based Low Complexity Rate Maximization Algorithm for Intelligent Reflecting Surface-Aided OFDM Systems",
+          "venue_name": "IEEE Communications Letters",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "A Low-Complexity Phase Shift Optimization to Achieve Security in IRS-Assisted MISO Systems",
+          "venue_name": "IEEE National Conference on Communications (NCC)",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Achievable Rate Maximization for Reconfigurable Intelligent Surface-Assisted MIMO Systems: A Novel Low-Complexity Solution",
+          "venue_name": "Elsevier Signal Processing",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A Robust STAR-RIS-aided MU-MIMO System for Integrated Sensing and Communication",
+          "venue_name": "IEEE Transactions on Wireless Communications",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "source_file": "Anibrata Pal_Resume.pdf",
+      "candidate_name": "Anibrata Pal",
+      "email": "palanibrata@gmail.com/2081041@kiit.ac.in",
+      "phone": "+91 8617042611",
+      "current_designation": "Assistant Professor",
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "PhD",
+          "stream": "Civil Engineering",
+          "university": "Kalinga Institute of Industrial Technology",
+          "year": "2021",
+          "cgpa": null,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Tech",
+          "stream": "Structural Engineering",
+          "university": "Kalinga Institute of Industrial Technology",
+          "year": "2016",
+          "cgpa": "84.30%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Tech",
+          "stream": "Civil Engineering",
+          "university": "West Bengal University of Technology",
+          "year": "2014",
+          "cgpa": "70.00%",
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "10+2 th",
+          "stream": null,
+          "university": "WBCHSE Board",
+          "year": "2010",
+          "cgpa": "70.00%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "10th",
+          "stream": null,
+          "university": "WBBSE Board",
+          "year": "2008",
+          "cgpa": "78.00%",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "Siliguri Institute of Technology, Techno India Group",
+            "role": "Assistant Professor",
+            "start_date": "2023-08-17",
+            "end_date": "Present",
+            "duration_years": 1.33,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Regent Education of Research Foundation, MAKAUT University",
+            "role": "Assistant Professor",
+            "start_date": "2022-02-09",
+            "end_date": "2023-08-16",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "College of Engineering Bhubaneswar, BPUT University",
+            "role": "Assistant Professor",
+            "start_date": "2021-03",
+            "end_date": "2022-01",
+            "duration_years": 0.83,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Bengal College of Engineering & Technology Durgapur, MAKAUT University",
+            "role": "Assistant Professor",
+            "start_date": "2017-04",
+            "end_date": "2021-03",
+            "duration_years": 4.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Bharti College of Engineering & Technology Durg, CSVT University",
+            "role": "Assistant Professor",
+            "start_date": "2017-01",
+            "end_date": "2017-04",
+            "duration_years": 0.25,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "GD Rungta College of Engineering & Technology, Durg, CSVT University",
+            "role": "Assistant Professor",
+            "start_date": "2016-06",
+            "end_date": "2017-01",
+            "duration_years": 0.58,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "Siliguri Institute of Technology, Techno India Group",
+            "role": "Assistant Professor",
+            "start_date": "2023-08-17",
+            "end_date": "Present",
+            "duration_years": 1.33,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Regent Education of Research Foundation, MAKAUT University",
+            "role": "Assistant Professor",
+            "start_date": "2022-02-09",
+            "end_date": "2023-08-16",
+            "duration_years": 1.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "College of Engineering Bhubaneswar, BPUT University",
+            "role": "Assistant Professor",
+            "start_date": "2021-03",
+            "end_date": "2022-01",
+            "duration_years": 0.83,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Bengal College of Engineering & Technology Durgapur, MAKAUT University",
+            "role": "Assistant Professor",
+            "start_date": "2017-04",
+            "end_date": "2021-03",
+            "duration_years": 4.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "Bharti College of Engineering & Technology Durg, CSVT University",
+            "role": "Assistant Professor",
+            "start_date": "2017-01",
+            "end_date": "2017-04",
+            "duration_years": 0.25,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "GD Rungta College of Engineering & Technology, Durg, CSVT University",
+            "role": "Assistant Professor",
+            "start_date": "2016-06",
+            "end_date": "2017-01",
+            "duration_years": 0.58,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "Synergistic effects of spatial variation and high-volume fly ash supplementation on engineering, economic and environmental performance of graded concrete",
+          "venue_name": "Construction Building Materials Journal (Springer)",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Performance enhancement and evaluation of concrete member made through the combined application of layered technology and supplementation of alternative binder",
+          "venue_name": "Structure Journal (Springer)",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Strength, Elasticity and Water Absorption of Functionally Graded Concrete",
+          "venue_name": "Journal of Mechanics of Continua and Mathematical Sciences (Scopus)",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Interfacial bond strength, abrasion and sorption resistance, carbon footprint, energy efficiency and economic performance of tiered concrete incorporating various grades of normal concrete with blended cement",
+          "venue_name": "Materials and Structure (Springer)",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A critical review on the advancement of Layered concrete",
+          "venue_name": "Indian Concrete Journal (Springer)",
+          "published_at": null,
+          "publication_year": null,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Effect of ground slag and lime as replacement material of fly ash-based cement on mechanical properties of functionally graded concrete",
+          "venue_name": "International Conference",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Strength parameters of graded concrete made in combination with traditional and blended concrete of different grades in different layers",
+          "venue_name": "Sixth International Conference",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "conference",
+          "publication_name": "Assessment of Functionally Graded Concrete with Graded Beam",
+          "venue_name": "Springer Publication",
+          "published_at": null,
+          "publication_year": 2022,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Innovative vibration control devices used in buildings",
+          "venue_name": "International Journal of Civil Engineering (IJCE)",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Dynamic Analysis of a G+3 Building Using Indian Standard Code Method and Time History Method",
+          "venue_name": "IJRET Journal",
+          "published_at": null,
+          "publication_year": 2016,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0005",
+      "source_file": "Dr. CVR Latest CV with scholars status 261224.pdf",
+      "candidate_name": "Ravi Kumar",
+      "email": "cvrkvit@gmail.com",
+      "phone": "+91 8309450722",
+      "current_designation": null,
+      "extracted_education": [
+        {
+          "qualification_type": "PhD",
+          "degree": "Ph.D",
+          "stream": "Wireless Communication",
+          "university": "VIT",
+          "year": null,
+          "cgpa": null,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "qualification_type": "PG",
+          "degree": "M.Tech",
+          "stream": "Digital Electronics & Communication Systems",
+          "university": "JNTU, Ananthapur",
+          "year": null,
+          "cgpa": "71%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "UG",
+          "degree": "B.Tech",
+          "stream": "Electronics and Communications Engineering",
+          "university": "Anna University",
+          "year": null,
+          "cgpa": "67%",
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "Intermediate",
+          "stream": "Science + Maths Stream",
+          "university": "B.I.E",
+          "year": null,
+          "cgpa": "83%",
+          "institution_tier": null,
+          "institution_score": null
+        },
+        {
+          "qualification_type": "Other",
+          "degree": "SSC",
+          "stream": null,
+          "university": null,
+          "year": null,
+          "cgpa": "59",
+          "institution_tier": null,
+          "institution_score": null
+        }
+      ],
+      "extracted_experience": {
+        "academic": [],
+        "professional": [
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Associate Professor",
+            "start_date": "2023-01",
+            "end_date": "Present",
+            "duration_years": 2.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Assistant Professor Senior Grade",
+            "start_date": "2012-06",
+            "end_date": "2023-12",
+            "duration_years": 11.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VBIT (Institute of Technology, Ghatkesar, Hyderabad)",
+            "role": "Assistant Professor",
+            "start_date": "2009-07",
+            "end_date": "2012-06",
+            "duration_years": 2.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ],
+        "industry": [
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Associate Professor",
+            "start_date": "2023-01",
+            "end_date": "Present",
+            "duration_years": 2.0,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VIT University Vellore",
+            "role": "Assistant Professor Senior Grade",
+            "start_date": "2012-06",
+            "end_date": "2023-12",
+            "duration_years": 11.5,
+            "description": null,
+            "institution_tier": "Tier 2",
+            "institution_score": 0.66,
+            "company_score": 0.66
+          },
+          {
+            "experience_type": "professional",
+            "institution": "VBIT (Institute of Technology, Ghatkesar, Hyderabad)",
+            "role": "Assistant Professor",
+            "start_date": "2009-07",
+            "end_date": "2012-06",
+            "duration_years": 2.92,
+            "description": null,
+            "institution_tier": "Tier 3",
+            "institution_score": 0.33,
+            "company_score": 0.33
+          }
+        ]
+      },
+      "extracted_publications": [
+        {
+          "publication_type": "journal",
+          "publication_name": "CNN-Based Approach for Enhancing 5G LDPC Code Decoding Performance",
+          "venue_name": "IEEE Access",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Offloading computational tasks for MIMO-NOMA in mobile edge computing utilizing a hybrid Pufferfish and Osprey optimization algorithm",
+          "venue_name": "Ain Shams Engineering Journal",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Improved migration algorithms for uplink transmission secrecy sum rate maximization in MIMO-NOMA",
+          "venue_name": "Results in Engineering",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Enhancing handwritten text recognition accuracy with gated mechanisms",
+          "venue_name": "Scientific Reports",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Electrochemical Sensors for Heavy Metal Ion Detection in Aqueous Medium: A Systematic Review",
+          "venue_name": "ACS omega",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Sensitivity analysis of bi-metal stacked-gate-oxide hetero-juncture tunnel fet with Si0. 6Ge0. 4 source biosensor considering non-ideal factors",
+          "venue_name": "Plos one",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Enhancing visual clarity in rainy conditions based on single-frame filtering algorithm",
+          "venue_name": "Ain Shams Engineering Journal",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Enhancing underwater target localization through proximity-driven recurrent neural networks",
+          "venue_name": "Heliyon",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Metaatom loaded circularly polarized triple band patch antenna for Wi-Fi, ISM and X-band communications",
+          "venue_name": "Heliyon",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A novel optimized neural network model for cyber attack detection using enhanced whale optimization algorithm",
+          "venue_name": "Scientific Reports",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 1",
+          "venue_score": 1.0,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "A novel exploratory hybrid deep neural network to predict breast cancer for mammography based on wavelet features",
+          "venue_name": "Multimedia Tools and Applications",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 2",
+          "venue_score": 0.66,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Clustering-based dragonfly optimization algorithm for underwater wireless sensor networks",
+          "venue_name": "Alexandria Engineering Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Dingo optimization influenced arithmetic optimization-Clustering and localization algorithm for underwater acoustic sensor networks",
+          "venue_name": "Alexandria Engineering Journal",
+          "published_at": null,
+          "publication_year": 2023,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Study of Complementary Loop Integrated Metasurface for 6G THz Communication",
+          "venue_name": "IEEE Access",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        },
+        {
+          "publication_type": "journal",
+          "publication_name": "Submarine Acoustic Target Strength Modeling at High-Frequency Asymptotic Scattering",
+          "venue_name": "IEEE Access",
+          "published_at": null,
+          "publication_year": 2024,
+          "venue_tier": "Tier 3",
+          "venue_score": 0.33,
+          "in_publication_window": true
+        }
+      ]
+    }
+  ]
+}

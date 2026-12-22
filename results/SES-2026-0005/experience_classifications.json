@@ -1,252 +1,26 @@
 {
   "session_id": "SES-2026-0005",
-  "total_candidates": 5,
+  "total_candidates": 7,
   "experience_classifications_by_candidate": [
     {
-      "candidate_id": "CAND-0004",
-      "candidate_name": "Dr. Chandan Patra",
-      "total_academic_experience_years": 11.0,
-      "total_industry_experience_years": 3.0,
-      "total_experience_years": 12.0,
+      "candidate_id": "CAND-0007",
+      "candidate_name": "KRITISHNU SANYAL",
+      "total_academic_experience_years": 13.0,
+      "total_industry_experience_years": 5.0,
+      "total_experience_years": 14.0,
       "explicitly_mentioned_years": null,
       "calculated_total_years": null,
       "calculation_basis": "calculated_from_history",
       "experience_status": "available",
       "discrepancy_note": null,
-      "academic_experience_score": 1.0,
-      "industry_experience_score": 0.75,
+      "academic_experience_score": 0.7168,
+      "industry_experience_score": 0.448,
       "academic_experiences": [
         {
-          "designation": "Junior Research Fellow",
-          "institution": "IISER Bhopal",
-          "start_date": "2019",
-          "end_date": "2021",
-          "duration_years": 2.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Senior Research Fellow",
-          "institution": "IISER Bhopal",
-          "start_date": "2021",
-          "end_date": "2023",
-          "duration_years": 2.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Post Doctoral Research Associate",
-          "institution": "S. N. Bose National Centre for Basic Sciences",
-          "start_date": "2024-02",
-          "end_date": null,
-          "duration_years": 2.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Research Scholar",
-          "institution": "S. N. Bose National Centre for Basic Sciences",
-          "start_date": "2024-02",
-          "end_date": null,
-          "duration_years": 2.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Teaching Assistant",
-          "institution": "IISER Bhopal",
-          "start_date": "2019",
-          "end_date": "2020",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Teaching Assistant",
-          "institution": "IISER Bhopal",
-          "start_date": "2020",
-          "end_date": "2021",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Teaching Assistant",
-          "institution": "IISER Bhopal",
-          "start_date": "2021",
-          "end_date": "2022",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        }
-      ],
-      "industry_experiences": [
-        {
-          "designation": "Institute Fellow",
-          "company": "IISER Bhopal",
-          "start_date": "2016",
-          "end_date": "2019",
-          "duration_years": 3.0,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0001",
-      "candidate_name": "Dr. Mitesh Kumar Solanki",
-      "total_academic_experience_years": 0.8,
-      "total_industry_experience_years": 9.4,
-      "total_experience_years": 8.5,
-      "explicitly_mentioned_years": null,
-      "calculated_total_years": null,
-      "calculation_basis": "calculated_from_history",
-      "experience_status": "available",
-      "discrepancy_note": null,
-      "academic_experience_score": 0.428,
-      "industry_experience_score": 0.7677,
-      "academic_experiences": [
-        {
-          "designation": "Post-doctoral Fellow",
-          "institution": "School of Engineering and Applied Sciences, Ahmedabad University",
-          "start_date": "2021-01",
-          "end_date": "2021-10",
-          "duration_years": 0.8,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 2",
-          "institution_score": 0.66
-        }
-      ],
-      "industry_experiences": [
-        {
-          "designation": "Visiting Assistant Professor",
-          "company": "Department of Physics, Pandit Deendayal Energy University",
-          "start_date": "2022-07",
-          "end_date": "2023-01",
-          "duration_years": 0.6,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "Visiting Assistant Professor",
-          "company": "Department of Physics, Indian Institute of Information Technology, Vadodara",
-          "start_date": "2022-09",
-          "end_date": "2023-03",
-          "duration_years": 0.6,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "Visiting Assistant Professor",
-          "company": "Department of Physics, Pandit Deendayal Energy University",
-          "start_date": "2019-02",
-          "end_date": "2019-08",
-          "duration_years": 0.6,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "Assistant Professor",
-          "company": "Department of Physics, Parul Institute of Applied Sciences Parul University",
-          "start_date": "2023-07",
+          "designation": "PhD Research Scholar",
+          "institution": "Indian Institute of Technology Mandi",
+          "start_date": "2019-01",
           "end_date": "Present",
-          "duration_years": 3.5,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "Assistant Professor",
-          "company": "Department of Physics, Khyati Institute of Science",
-          "start_date": "2020-02",
-          "end_date": "2022-01",
-          "duration_years": 1.9,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "Assistant Professor",
-          "company": "Department of Physics, Kadi Sarva Vishwavidyalaya University",
-          "start_date": "2017-06",
-          "end_date": "2019-04",
-          "duration_years": 1.8,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "CVD-Diamond Growth",
-          "company": "Step-Up Jewels (CVD-Diamond Growth)",
-          "start_date": "2021-08",
-          "end_date": "2021-12",
-          "duration_years": 0.4,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0003",
-      "candidate_name": "Arghya Maity",
-      "total_academic_experience_years": 6.08,
-      "total_industry_experience_years": 2.75,
-      "total_experience_years": 9.33,
-      "explicitly_mentioned_years": null,
-      "calculated_total_years": null,
-      "calculation_basis": "calculated_from_history",
-      "experience_status": "available",
-      "discrepancy_note": null,
-      "academic_experience_score": 0.5912,
-      "industry_experience_score": 0.6015,
-      "academic_experiences": [
-        {
-          "designation": "Project Fellow",
-          "institution": "UGC-DAE CONSORTIUM FOR SCIENTIFIC RESEARCH",
-          "start_date": "2012-04",
-          "end_date": "2012-04",
-          "duration_years": 0.08,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 2",
-          "institution_score": 0.66
-        },
-        {
-          "designation": "Teaching Assistant",
-          "institution": "IIT-Bombay",
-          "start_date": "2021",
-          "end_date": "2021",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Teaching Assistant",
-          "institution": "BITS-Pilani",
-          "start_date": "2014",
-          "end_date": "2019",
           "duration_years": 5.0,
           "is_current": false,
           "is_internship": false,
@@ -254,11 +28,44 @@
           "institution_score": 0.33
         },
         {
-          "designation": "Project Fellow (JRF/SRF)",
-          "institution": "BITS-Pilani",
-          "start_date": null,
-          "end_date": null,
-          "duration_years": 0.0,
+          "designation": "Senior Research Fellowship",
+          "institution": "Ministry of Human Resource Development (MHRD), Government of India",
+          "start_date": "2021-03",
+          "end_date": "2024-02",
+          "duration_years": 3.0,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "designation": "Junior Research Fellowship",
+          "institution": "Ministry of Human Resource Development (MHRD), Government of India",
+          "start_date": "2019-02",
+          "end_date": "2021-02",
+          "duration_years": 2.0,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "designation": "Project Fellow",
+          "institution": "Department of Economics, Jadavpur University",
+          "start_date": "2010-01",
+          "end_date": "2011-12",
+          "duration_years": 1.0,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 2",
+          "institution_score": 0.66
+        },
+        {
+          "designation": "Project Associate",
+          "institution": "Indian Institute of Technology Mandi",
+          "start_date": "2018-01",
+          "end_date": "2019-12",
+          "duration_years": 2.0,
           "is_current": false,
           "is_internship": false,
           "institution_tier": "Tier 3",
@@ -267,102 +74,21 @@
       ],
       "industry_experiences": [
         {
-          "designation": "Research Associate",
-          "company": "QuEST - Quantum-Enabled Science & Technology",
-          "start_date": "2021-05",
-          "end_date": "2023-10",
-          "duration_years": 2.42,
+          "designation": "Assistant Professor",
+          "company": "Susil Kar College, Calcutta University",
+          "start_date": "2012-01",
+          "end_date": "2014-12",
+          "duration_years": 3.0,
           "is_current": false,
           "is_internship": false,
           "location": null
         },
         {
           "designation": "Guest Lecturer",
-          "company": "VSSUT (Veer Surendra Sai University of Technology)",
-          "start_date": "2013-07",
-          "end_date": "2013-11",
-          "duration_years": 0.33,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "Guest Researcher",
-          "company": "Free University of Berlin",
-          "start_date": null,
-          "end_date": null,
-          "duration_years": 0.0,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        }
-      ]
-    },
-    {
-      "candidate_id": "CAND-0002",
-      "candidate_name": "Anil Babubhai Hirpara",
-      "total_academic_experience_years": 3.0,
-      "total_industry_experience_years": 2.0,
-      "total_experience_years": 6.0,
-      "explicitly_mentioned_years": null,
-      "calculated_total_years": null,
-      "calculation_basis": "calculated_from_history",
-      "experience_status": "available",
-      "discrepancy_note": null,
-      "academic_experience_score": 0.586,
-      "industry_experience_score": 0.499,
-      "academic_experiences": [
-        {
-          "designation": "Junior Research Fellow",
-          "institution": "Council of Scientific & Industrial Research (CSIR)",
-          "start_date": "2018",
-          "end_date": "2018",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Senior Research Fellow",
-          "institution": "Council of Scientific & Industrial Research (CSIR)",
-          "start_date": "2021",
-          "end_date": "2021",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 1",
-          "institution_score": 1.0
-        },
-        {
-          "designation": "Teaching Assistant",
-          "institution": "Sardar Patel University",
-          "start_date": "2019",
-          "end_date": "2020",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "institution_tier": "Tier 3",
-          "institution_score": 0.33
-        }
-      ],
-      "industry_experiences": [
-        {
-          "designation": "INSPIRE Fellow",
-          "company": "Department of Science and Technology, India",
-          "start_date": "2019",
-          "end_date": "2019",
-          "duration_years": 1.0,
-          "is_current": false,
-          "is_internship": false,
-          "location": null
-        },
-        {
-          "designation": "Assistant Professor",
-          "company": "Indian Institute of Teacher Education, Gandhinagar",
-          "start_date": "2023",
-          "end_date": "2024",
-          "duration_years": 1.0,
+          "company": "Vijaygarh Jyotish Ray College, Calcutta University",
+          "start_date": "2011-01",
+          "end_date": "2012-12",
+          "duration_years": 2.0,
           "is_current": false,
           "is_internship": false,
           "location": null
@@ -371,25 +97,402 @@
     },
     {
       "candidate_id": "CAND-0005",
-      "candidate_name": "Kaushal Purohit",
+      "candidate_name": "Dr. Amit Kumar",
       "total_academic_experience_years": 0.0,
-      "total_industry_experience_years": 2.0,
-      "total_experience_years": 6.5,
+      "total_industry_experience_years": 18.8,
+      "total_experience_years": 12.92,
       "explicitly_mentioned_years": null,
       "calculated_total_years": null,
       "calculation_basis": "calculated_from_history",
       "experience_status": "available",
       "discrepancy_note": null,
       "academic_experience_score": 0.0,
-      "industry_experience_score": 0.298,
+      "industry_experience_score": 0.7087,
       "academic_experiences": [],
       "industry_experiences": [
         {
-          "designation": "Assistant Lecturer",
-          "company": "Sir P.T Science College",
-          "start_date": "2018-01",
+          "designation": "Research Assistant",
+          "company": "Rekhi Centre of Excellence for the Science of Happiness",
+          "start_date": "2017-12",
+          "end_date": "2018-07",
+          "duration_years": 0.58,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Senior Survey Scientist",
+          "company": "Misra Centre for Financial Market and Economy, IIM Ahmedabad",
+          "start_date": "2024-01",
+          "end_date": "Present",
+          "duration_years": 2.92,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Department of Social Sciences, Jaipur National University",
+          "start_date": "2022-07",
+          "end_date": "Present",
+          "duration_years": 4.42,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Program Officer",
+          "company": "Program Officer, NSS",
+          "start_date": "2023-07",
+          "end_date": "Present",
+          "duration_years": 3.42,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Department of Social Work, Bhopal School of Social Sciences",
+          "start_date": "2021-01",
+          "end_date": "2022-05",
+          "duration_years": 1.42,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Guest faculty",
+          "company": "Department of sociology and social work, Hemwati Nandan Bahuguna Garhwal Central University",
+          "start_date": "2013-09",
+          "end_date": "2014-12",
+          "duration_years": 1.25,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Department of Social Work, Model Public Education College",
+          "start_date": "2010-11",
+          "end_date": "2013-07",
+          "duration_years": 2.67,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Department of Social Work, Jain Vishwa Bharti University",
+          "start_date": "2009-08",
+          "end_date": "2010-09",
+          "duration_years": 1.08,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Labour Welfare Trainee",
+          "company": "Vardman Textiles Ltd.",
+          "start_date": "2008-07",
+          "end_date": "2009-07",
+          "duration_years": 1.04,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Dr. Abhisek Ghosal",
+      "total_academic_experience_years": 3.0,
+      "total_industry_experience_years": 1.08,
+      "total_experience_years": 4.08,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.318,
+      "industry_experience_score": 0.386,
+      "academic_experiences": [
+        {
+          "designation": "Teaching Assistant",
+          "institution": "IIT Kharagpur",
+          "start_date": null,
+          "end_date": "Present",
+          "duration_years": 3.0,
+          "is_current": false,
+          "is_internship": false,
+          "institution_tier": "Tier 3",
+          "institution_score": 0.33
+        }
+      ],
+      "industry_experiences": [
+        {
+          "designation": "Assistant Professor",
+          "company": "Christ (Deem to be University), BGR Campus, Bengaluru, Karnataka, India",
+          "start_date": null,
+          "end_date": null,
+          "duration_years": 0.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "OP Jindal Global University",
+          "start_date": null,
+          "end_date": null,
+          "duration_years": 0.33,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Faculty",
+          "company": "IIT (ISM), Dhanbad, Jharkhand",
+          "start_date": null,
+          "end_date": "Present",
+          "duration_years": 0.0,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Dr. Aju Aravind",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 13.92,
+      "total_experience_years": 14.75,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.838,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Associate Professor",
+          "company": "Amrita Vishwa Vidyapeetham",
+          "start_date": "2022-12",
+          "end_date": "2023-06",
+          "duration_years": 0.58,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Associate Professor",
+          "company": "Indian Institute of Technology (Indian School Of Mines)",
+          "start_date": "2021-04",
+          "end_date": "2022-11",
+          "duration_years": 1.67,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "Indian Institute of Technology (Indian School Of Mines)",
+          "start_date": "2010-08",
+          "end_date": "2021-04",
+          "duration_years": 10.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Guest Lecturer",
+          "company": "S.H. College",
+          "start_date": "2009-06",
+          "end_date": "2009-08",
+          "duration_years": 0.25,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Guest Lecturer",
+          "company": "CMS College",
+          "start_date": "2008-06",
+          "end_date": "2009-01",
+          "duration_years": 0.67,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Doyel Mukherjee",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 6.76,
+      "total_experience_years": 6.83,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.5855,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Research Associate",
+          "company": "Globsyn Business School",
+          "start_date": "2022-10",
+          "end_date": "2024-03",
+          "duration_years": 1.42,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Adjunct Faculty in Management",
+          "company": "iLead",
+          "start_date": "2024-03",
+          "end_date": "Present",
+          "duration_years": 2.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Manager, Student Affairs",
+          "company": "The Neotia University",
+          "start_date": "2022-02",
+          "end_date": "2022-10",
+          "duration_years": 0.67,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Academic Counsellor",
+          "company": "Aakash educational Services Ltd.",
+          "start_date": "2020-03",
+          "end_date": "2022-02",
+          "duration_years": 1.92,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0001",
+      "candidate_name": "NITIRAJ SHETE",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 15.33,
+      "total_experience_years": 15.42,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.598,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Assistant Professor (Adhoc)",
+          "company": "Sardar Patel University",
+          "start_date": "2011-08",
           "end_date": "2019-12",
-          "duration_years": 2.0,
+          "duration_years": 8.33,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Bio-statistician",
+          "company": "Muljibhai Patel Urological Hospital (MPUH)",
+          "start_date": "2019-12",
+          "end_date": "Present",
+          "duration_years": 7.0,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        }
+      ]
+    },
+    {
+      "candidate_id": "CAND-0002",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "total_academic_experience_years": 0.0,
+      "total_industry_experience_years": 15.5,
+      "total_experience_years": 9.5,
+      "explicitly_mentioned_years": null,
+      "calculated_total_years": null,
+      "calculation_basis": "calculated_from_history",
+      "experience_status": "available",
+      "discrepancy_note": null,
+      "academic_experience_score": 0.0,
+      "industry_experience_score": 0.598,
+      "academic_experiences": [],
+      "industry_experiences": [
+        {
+          "designation": "Researcher",
+          "company": "St. Xavier's College, Ahmedabad, India",
+          "start_date": "2017-10",
+          "end_date": "2018-06",
+          "duration_years": 0.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Graduate Student Researcher",
+          "company": "ISRO, Ahmedabad, India",
+          "start_date": "2018-06",
+          "end_date": "2021-01",
+          "duration_years": 2.58,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Corporate Consultant",
+          "company": "Orbrick Consulting Pvt. Ltd., Ahmedabad, India",
+          "start_date": "2024-03",
+          "end_date": "Present",
+          "duration_years": 2.75,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Assistant Professor",
+          "company": "CEPT University, Ahmedabad, India",
+          "start_date": "2022-08",
+          "end_date": "Present",
+          "duration_years": 4.42,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Lecturer",
+          "company": "Nirma University, Ahmedabad, India",
+          "start_date": "2018-08",
+          "end_date": "2022-09",
+          "duration_years": 4.08,
+          "is_current": false,
+          "is_internship": false,
+          "location": null
+        },
+        {
+          "designation": "Visiting Faculty",
+          "company": "Gujarat University, Ahmedabad, India",
+          "start_date": "2017-07",
+          "end_date": "2018-06",
+          "duration_years": 0.92,
           "is_current": false,
           "is_internship": false,
           "location": null

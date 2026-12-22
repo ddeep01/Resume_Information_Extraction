@@ -1,0 +1,207 @@
+{
+  "session_id": "SES-2026-0008",
+  "job_meta": {
+    "job_title": "Assistant Professor – Physics and Materials Science",
+    "required_degree": "PhD",
+    "required_specialization": "Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry",
+    "minimum_experience_years": 0.0,
+    "minimum_publications": 2,
+    "publication_window_years": 6,
+    "top_n_requested": 5,
+    "scoring_weights": {
+      "education": 0.4,
+      "publication": 0.35,
+      "academic_experience": 0.2,
+      "industry_experience": 0.05
+    }
+  },
+  "top_shortlisted_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Dr. Chandan Patra",
+      "final_score": 91.72,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.9256,
+        "publication_score": 0.9495,
+        "academic_experience_score": 0.8732,
+        "industry_experience_score": 0.7995
+      }
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND-0005",
+      "candidate_name": "Isha Sharma",
+      "final_score": 79.17,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.932,
+        "publication_score": 0.7975,
+        "academic_experience_score": 0.6,
+        "industry_experience_score": 0.396
+      }
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Arghya Maity",
+      "final_score": 76.47,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.7145,
+        "publication_score": 0.778,
+        "academic_experience_score": 0.8995,
+        "industry_experience_score": 0.5335
+      }
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Priya Ranjan Sahoo",
+      "final_score": 66.54,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.396,
+        "publication_score": 0.8779,
+        "academic_experience_score": 0.8552,
+        "industry_experience_score": 0.573
+      }
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. Mitesh Kumar Solanki",
+      "final_score": 62.82,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.66,
+        "publication_score": 0.6899,
+        "academic_experience_score": 0.4292,
+        "industry_experience_score": 0.7384
+      }
+    }
+  ],
+  "all_evaluated_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Dr. Chandan Patra",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 91.72,
+      "reasons": [
+        "SHORTLISTED: Ranked #1 among eligible candidates (Score: 91.72/100)",
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Physics' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 11.92 yrs relevant experience (Academic: 6.83 yrs, Professional: 6.0 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 12 publications within the last 6 years vs required 2"
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND-0005",
+      "candidate_name": "Isha Sharma",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 79.17,
+      "reasons": [
+        "SHORTLISTED: Ranked #2 among eligible candidates (Score: 79.17/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Physics' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 0.0 yrs relevant experience (Academic: 0.0 yrs, Professional: 0.0 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 8 publications within the last 6 years vs required 2"
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Arghya Maity",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 76.47,
+      "reasons": [
+        "SHORTLISTED: Ranked #3 among eligible candidates (Score: 76.47/100)",
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Theoretical Physics' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 12.42 yrs relevant experience (Academic: 11.67 yrs, Professional: 2.75 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 10 publications within the last 6 years vs required 2"
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Priya Ranjan Sahoo",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 66.54,
+      "reasons": [
+        "SHORTLISTED: Ranked #4 among eligible candidates (Score: 66.54/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Chemistry' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 9.83 yrs relevant experience (Academic: 8.08 yrs, Professional: 1.5 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 20 publications within the last 6 years vs required 2"
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. Mitesh Kumar Solanki",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 62.82,
+      "reasons": [
+        "SHORTLISTED: Ranked #5 among eligible candidates (Score: 62.82/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Physics' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 8.5 yrs relevant experience (Academic: 0.83 yrs, Professional: 6.83 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 28 publications within the last 6 years vs required 2"
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "CAND-0002",
+      "candidate_name": "Anil Babubhai Hirpara",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 53.6,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #6 (Top 5 cutoff, Score: 53.6/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Physics' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 5.0 yrs relevant experience (Academic: 2.0 yrs, Professional: 1.0 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 14 publications within the last 6 years vs required 2"
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "CAND-0010",
+      "candidate_name": "Priyanka Sharma",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 50.71,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #7 (Top 5 cutoff, Score: 50.71/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Physics' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 4.92 yrs relevant experience (Academic: 4.83 yrs, Professional: 0 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 4 publications within the last 6 years vs required 2"
+      ]
+    },
+    {
+      "rank": 8,
+      "candidate_id": "CAND-0007",
+      "candidate_name": "Dr. Kaushal Purohit",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 40.61,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #8 (Top 5 cutoff, Score: 40.61/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization matched: 'Physics' matches required 'Physics, Applied Physics, Condensed Matter Physics, Theoretical Physics, Quantum Physics, Materials Science, Photonics, Materials Chemistry'",
+        "Minimum experience met: candidate has 2.0 yrs relevant experience (Academic: 0 yrs, Professional: 1.0 yrs) [calculated_from_history] vs required 0.0 yrs",
+        "Publication criteria met: 16 publications within the last 6 years vs required 2"
+      ]
+    }
+  ]
+}

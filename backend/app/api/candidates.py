@@ -67,9 +67,19 @@ def get_failed_candidates(session_id: str):
     if not session:
         raise HTTPException(status_code=404, detail="Session not found")
     failed_list = candidate_service.get_failed_candidates(session_id)
+    manual_screening_list = [
+        f for f in failed_list
+        if "manual screening required" in str(f.get("error") or "").lower()
+    ]
+    processing_failed_list = [
+        f for f in failed_list
+        if "manual screening required" not in str(f.get("error") or "").lower()
+    ]
     return {
         "session_id": session_id,
         "failed_count": len(failed_list),
+        "manual_screening_count": len(manual_screening_list),
+        "processing_failed_count": len(processing_failed_list),
         "failed_candidates": failed_list
     }
 

@@ -14,6 +14,64 @@ from backend.app.llm.prompts import PUBLICATION_CLASSIFIER_PROMPT, BATCH_PUBLICA
 
 logger = logging.getLogger("PublicationClassifier")
 
+_VENUE_ABBREVS = {
+    "j": "journal",
+    "int": "international",
+    "intl": "international",
+    "eur": "european",
+    "phys": "phys",
+    "physics": "phys",
+    "physical": "phys",
+    "appl": "applied",
+    "proc": "proceedings",
+    "proceeding": "proceedings",
+    "symp": "symposium",
+    "syymp": "symposium",
+    "symposiums": "symposium",
+    "conf": "conference",
+    "mater": "materials",
+    "sci": "science",
+    "rev": "review",
+    "adv": "advances",
+    "technol": "technology",
+    "electron": "electronics",
+    "condens": "condensed",
+    "ser": "series",
+    "eng": "engineering",
+    "mech": "mechanical",
+    "compd": "compounds",
+    "cryst": "crystal",
+    "thermophys": "thermophysics",
+    "surf": "surfaces",
+    "stat": "statistical",
+    "res": "research",
+    "soc": "society",
+    "trans": "transactions",
+    "lett": "letters",
+    "dept": "department",
+}
+
+_VENUE_STOPWORDS = {"the", "of", "in", "and", "for", "on", "a", "an"}
+
+def normalize_venue_name(venue_name: str) -> str:
+    """Canonicalize publication venue names for consistent cache lookup across candidates."""
+    s = (venue_name or "").lower().strip()
+    # Strip trailing bibliographic noise (vol/no/pp/doi/page/urls/years)
+    s = re.sub(r"https?://\S+", " ", s)
+    s = re.sub(r"\bdoi\s*:\s*\S+", " ", s)
+    s = re.sub(r"\b(vol|no|pp|page)\.?\s*\d[\w\-]*", " ", s)
+    s = re.sub(r"\b(19|20)\d{2}\b", " ", s)
+    # Strip leading ordinal edition numbers (e.g. '5th ', '66th ', 'xxiv ')
+    s = re.sub(r"^\s*(\d+(?:st|nd|rd|th)|[ivxlcdm]+)\s+", " ", s)
+    # Remove punctuation
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    tokens = []
+    for tok in s.split():
+        if tok in _VENUE_STOPWORDS:
+            continue
+        tokens.append(_VENUE_ABBREVS.get(tok, tok))
+    return " ".join(tokens).strip()
+
 class PublicationClassifier:
     def __init__(self, cache_file: Optional[Path] = None):
         self.cache_file = cache_file or (settings.CACHE_DIR / "publication_venues.json")
@@ -21,6 +79,23 @@ class PublicationClassifier:
         self.provider = get_llm_provider()
         self.json_validator = JSONValidator()
         self.retry_handler = RetryHandler()
+
+    def _lookup_memory_cache(self, name_clean: str) -> Optional[Dict[str, Any]]:
+        raw_key = name_clean.lower()
+        if raw_key in self.cache:
+            return self.cache[raw_key]
+        norm_key = normalize_venue_name(name_clean)
+        if not norm_key:
+            return None
+        if norm_key in self.cache:
+            return self.cache[norm_key]
+        # Scan existing cache entries (without modifying the cache file) for normalized match
+        matches = [v for k, v in self.cache.items() if normalize_venue_name(k) == norm_key]
+        if matches:
+            # Prefer canonical longest venue_name entry deterministically
+            best = max(matches, key=lambda x: len(str(x.get("venue_name") or "")))
+            return best
+        return None
 
     def _load_file_cache(self) -> Dict[str, Any]:
         if self.cache_file.exists():
@@ -53,6 +128,18 @@ class PublicationClassifier:
                     "score": row["score"],
                     "reason": row["reason"]
                 }
+            norm_key = normalize_venue_name(venue)
+            if norm_key:
+                cursor.execute("SELECT venue_name, tier, score, reason FROM publication_venue_cache")
+                matches = [r for r in cursor.fetchall() if normalize_venue_name(r["venue_name"]) == norm_key]
+                if matches:
+                    best = max(matches, key=lambda r: len(str(r["venue_name"] or "")))
+                    return {
+                        "venue_name": best["venue_name"],
+                        "tier": best["tier"],
+                        "score": best["score"],
+                        "reason": best["reason"]
+                    }
         except Exception as e:
             logger.warning(f"DB venue cache read error: {e}")
         finally:
@@ -86,13 +173,14 @@ class PublicationClassifier:
             }
 
         name_clean = venue_name.strip()
-        key = name_clean.lower()
+        key = normalize_venue_name(name_clean) or name_clean.lower()
 
-        # 1. Check in-memory file cache
-        if key in self.cache:
-            return self.cache[key]
+        # 1. Check in-memory file cache (exact + normalized)
+        mem_res = self._lookup_memory_cache(name_clean)
+        if mem_res:
+            return mem_res
 
-        # 2. Check DB cache
+        # 2. Check DB cache (exact + normalized)
         db_res = self._get_db_cache(name_clean)
         if db_res:
             self.cache[key] = db_res
@@ -127,7 +215,7 @@ class PublicationClassifier:
                 "reason": "Defaulted due to classification parsing error"
             }
 
-        # Save to caches
+        # Save to caches under normalized key so variants hit the same entry
         self.cache[key] = res
         self._save_file_cache()
         self._save_db_cache(name_clean, res["tier"], res["score"], res["reason"])
@@ -139,9 +227,9 @@ class PublicationClassifier:
         Classify multiple publication venues in a single request where possible.
         """
         results = {}
-        uncached = []
+        uncached_by_norm: Dict[str, List[str]] = {}
 
-        # Check caches first
+        # Check caches first (exact + normalized) and deduplicate uncached variants
         for venue in venue_names:
             if not venue or not isinstance(venue, str) or not venue.strip():
                 results[venue] = {
@@ -153,21 +241,23 @@ class PublicationClassifier:
                 continue
 
             v_clean = venue.strip()
-            key = v_clean.lower()
-            if key in self.cache:
-                results[v_clean] = self.cache[key]
+            norm_key = normalize_venue_name(v_clean) or v_clean.lower()
+            mem_res = self._lookup_memory_cache(v_clean)
+            if mem_res:
+                results[v_clean] = mem_res
             else:
                 db_res = self._get_db_cache(v_clean)
                 if db_res:
-                    self.cache[key] = db_res
+                    self.cache[norm_key] = db_res
                     results[v_clean] = db_res
                 else:
-                    uncached.append(v_clean)
+                    uncached_by_norm.setdefault(norm_key, []).append(v_clean)
 
-        if not uncached:
+        if not uncached_by_norm:
             return results
 
-        # Process uncached venues in batch
+        # Send one canonical representative per normalized venue key
+        uncached = [variants[0] for variants in uncached_by_norm.values()]
         logger.info(f"Classifying {len(uncached)} publication venues in batch...")
         prompt = BATCH_PUBLICATION_CLASSIFIER_PROMPT.format(venues_json=json.dumps(uncached))
 
@@ -184,28 +274,35 @@ class PublicationClassifier:
             batch_res = self.retry_handler.execute_with_retry(_call_batch)
             for item in batch_res:
                 v_name = item.get("venue_name")
+                if not v_name:
+                    continue
                 tier = item.get("tier", "Tier 3")
                 score = settings.TIER_1_SCORE if tier == "Tier 1" else (settings.TIER_2_SCORE if tier == "Tier 2" else settings.TIER_3_SCORE)
                 reason = item.get("reason", "Batch LLM classification")
-                
+
                 res_obj = {
                     "venue_name": v_name,
                     "tier": tier,
                     "score": score,
                     "reason": reason
                 }
-                if v_name:
-                    key = v_name.lower()
-                    self.cache[key] = res_obj
-                    self._save_db_cache(v_name, tier, score, reason)
-                    results[v_name] = res_obj
+                norm_key = normalize_venue_name(v_name) or v_name.lower()
+                self.cache[norm_key] = res_obj
+                self._save_db_cache(v_name, tier, score, reason)
+                results[v_name] = res_obj
+                for variant in uncached_by_norm.get(norm_key, []):
+                    results[variant] = res_obj
             self._save_file_cache()
         except Exception as e:
             logger.warning(f"Batch venue classification failed ({e}). Falling back to individual venue processing.")
 
         # Fallback for any uncached venues not resolved by batch
-        for v_clean in uncached:
-            if v_clean not in results:
-                results[v_clean] = self.classify(v_clean)
+        for norm_key, variants in uncached_by_norm.items():
+            canonical = variants[0]
+            if canonical not in results:
+                res_obj = self.classify(canonical)
+                results[canonical] = res_obj
+            for variant in variants:
+                results[variant] = results[canonical]
 
         return results

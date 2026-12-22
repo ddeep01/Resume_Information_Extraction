@@ -569,13 +569,14 @@ class LLMExtractor:
                 if not matched:
                     edu["stream"] = None
 
-            # Filter obvious non-academic items
+            # Filter obvious non-academic items (including fellowships/scholarships unless Post Doctoral)
             deg_lower = str(deg_clean or "").lower()
             is_postdoc = any(k in deg_lower for k in ("postdoc", "post-doc", "post doctoral", "post-doctoral", "pdf", "post doctorate"))
             if not is_postdoc and any(k in deg_lower for k in (
                 "workshop", "webinar", "seminar", "fdp", "faculty development",
                 "training program", "capstone project", "mini project", "final year project",
-                "research paper", "patent published", "nptel", "aws certified", "azure certified", "cisco certified"
+                "research paper", "patent published", "nptel", "aws certified", "azure certified", "cisco certified",
+                "fellowship", "scholarship", "stipend"
             )):
                 continue
 
@@ -597,14 +598,63 @@ class LLMExtractor:
         raw_dict["education"] = cleaned_edu
 
         # -------------------------------------------------------------
-        # 4. Publications Validation & Rescue
+        # 4. Publications Validation, Deduplication & Rescue
         # -------------------------------------------------------------
+        from difflib import SequenceMatcher
+
+        def _extract_doi(text: str) -> Optional[str]:
+            if not text:
+                return None
+            m = re.search(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+", text)
+            return m.group(0).rstrip(".,;:)").lower() if m else None
+
+        def _norm_pub_title(title: str) -> str:
+            t = re.sub(r"[^a-z0-9\s]", " ", (title or "").lower())
+            t = re.sub(r"\s+", " ", t).strip()
+            # Collapse single-letter OCR splits like "science s" -> "sciences"
+            t = re.sub(r"\b([a-z]{4,})\s+s\b", r"\1s", t)
+            return t
+
+        def _pub_completeness(p: Dict[str, Any]) -> int:
+            score = 0
+            if p.get("publication_year"):
+                score += 2
+            if p.get("venue_name"):
+                score += 2
+            if p.get("publication_name"):
+                score += 1
+            return score
+
+        def _is_duplicate_pub(
+            cand_norm: str, cand_doi: Optional[str], cand_year: Optional[int],
+            existing_norm: str, existing_doi: Optional[str], existing_year: Optional[int]
+        ) -> bool:
+            if cand_doi and existing_doi and cand_doi == existing_doi:
+                return True
+            if cand_norm == existing_norm:
+                return True
+            # Fuzzy title similarity (catches OCR artifacts, venue prefixes, minor wording drift)
+            ratio = SequenceMatcher(None, cand_norm, existing_norm).ratio()
+            if ratio >= 0.85:
+                return True
+            # Token-overlap Jaccard check ONLY when publication years do not conflict
+            if cand_year and existing_year and cand_year != existing_year:
+                return False
+            stop = {"of", "the", "and", "in", "on", "for", "a", "an", "with", "to", "by", "from", "via", "using", "study", "analysis", "approach", "properties"}
+            t1 = {w for w in cand_norm.split() if len(w) >= 3 and w not in stop}
+            t2 = {w for w in existing_norm.split() if len(w) >= 3 and w not in stop}
+            if t1 and t2:
+                overlap = len(t1 & t2) / len(t1 | t2)
+                if overlap >= 0.72 and len(t1 & t2) >= 4:
+                    return True
+            return False
+
         pub_list = raw_dict.get("publications", [])
         if not isinstance(pub_list, list):
             pub_list = []
 
         cleaned_pubs = []
-        seen_pub_titles = set()
+        pub_meta = []  # (norm_title, doi, year)
         for pub in pub_list:
             if not isinstance(pub, dict):
                 continue
@@ -618,36 +668,73 @@ class LLMExtractor:
 
             pub["publication_name"] = p_name
             pub["venue_name"] = sanitize_string_value(pub.get("venue_name"))
-            
-            norm_title = re.sub(r'[\s"\'“”.,:;]+', ' ', p_name_lower).strip()
-            if norm_title in seen_pub_titles:
-                continue
-            seen_pub_titles.add(norm_title)
 
             try:
                 pub_obj = PublicationItem(**pub)
-                cleaned_pubs.append(pub_obj.model_dump())
-            except Exception as ex:
-                cleaned_pubs.append(pub)
+                pub_dict = pub_obj.model_dump()
+            except Exception:
+                pub_dict = pub
+
+            norm_title = _norm_pub_title(pub_dict.get("publication_name") or p_name)
+            doi = _extract_doi(f"{pub.get('doi') or ''} {pub_dict.get('publication_name') or ''} {pub_dict.get('venue_name') or ''}")
+            year = pub_dict.get("publication_year")
+
+            dup_idx = None
+            for idx, (ex_norm, ex_doi, ex_year) in enumerate(pub_meta):
+                if _is_duplicate_pub(norm_title, doi, year, ex_norm, ex_doi, ex_year):
+                    dup_idx = idx
+                    break
+
+            if dup_idx is not None:
+                # Keep the more complete record and fill missing fields from the duplicate
+                existing = cleaned_pubs[dup_idx]
+                if _pub_completeness(pub_dict) > _pub_completeness(existing):
+                    for k, v in existing.items():
+                        if v and not pub_dict.get(k):
+                            pub_dict[k] = v
+                    cleaned_pubs[dup_idx] = pub_dict
+                    pub_meta[dup_idx] = (norm_title, doi or pub_meta[dup_idx][1], year or pub_meta[dup_idx][2])
+                else:
+                    for k, v in pub_dict.items():
+                        if v and not existing.get(k):
+                            existing[k] = v
+                    if doi and not pub_meta[dup_idx][1]:
+                        pub_meta[dup_idx] = (pub_meta[dup_idx][0], doi, pub_meta[dup_idx][2])
+                continue
+
+            cleaned_pubs.append(pub_dict)
+            pub_meta.append((norm_title, doi, year))
 
         # Rescue publications from raw text if list is empty
         if len(cleaned_pubs) == 0:
             rescued_pubs = extract_publications_from_text(raw_text)
             for r_pub in rescued_pubs:
-                norm_title = re.sub(r'[\s"\'“”.,:;]+', ' ', (r_pub.get("publication_name") or "").lower()).strip()
-                if norm_title and norm_title not in seen_pub_titles:
-                    seen_pub_titles.add(norm_title)
+                norm_title = _norm_pub_title(r_pub.get("publication_name") or "")
+                doi = _extract_doi(f"{r_pub.get('publication_name') or ''} {r_pub.get('venue_name') or ''}")
+                year = r_pub.get("publication_year")
+                if norm_title and not any(_is_duplicate_pub(norm_title, doi, year, ex_norm, ex_doi, ex_year) for ex_norm, ex_doi, ex_year in pub_meta):
                     try:
                         pub_obj = PublicationItem(**r_pub)
                         cleaned_pubs.append(pub_obj.model_dump())
                     except Exception:
                         cleaned_pubs.append(r_pub)
+                    pub_meta.append((norm_title, doi, year))
 
         raw_dict["publications"] = cleaned_pubs
 
         # -------------------------------------------------------------
         # 5. Experience Cleaning and Total Experience Calculation
         # -------------------------------------------------------------
+        # Guard against LLM fabricating 'Lecturer' role solely from a teaching course list
+        if raw_text_lower and "lecturer" not in raw_text_lower:
+            filtered_exp_items = []
+            for item in remaining_exp_items:
+                r_low = str(item.get("role") or "").strip().lower()
+                if r_low == "lecturer" or r_low == "assistant lecturer":
+                    continue
+                filtered_exp_items.append(item)
+            remaining_exp_items = filtered_exp_items
+
         from backend.app.llm.experience_calculator import clean_and_calculate_experience_dict
         cleaned_exp_dict, total_exp = clean_and_calculate_experience_dict(
             remaining_exp_items,

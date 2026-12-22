@@ -1,0 +1,42 @@
+# Session Shortlisting & Ranking Report: SES-2026-0007
+**Job Title:** Assistant Professor – Computer Science, AI and Data Science
+**Requirements:** PhD in Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing | Min Experience: 0.0 yrs | Min Pubs: 2
+**Scoring Weights:** {"education": 0.35, "publication": 0.4, "academic_experience": 0.15, "industry_experience": 0.1}
+
+## How Top 2 Candidates Were Selected & Listed
+The top candidates are shortlisted based on a 2-stage process:
+1. **Strict Eligibility Filtering**: Candidates must meet degree requirements, specialization matching, minimum total experience, and minimum recent publications within the window.
+2. **Weighted Scoring**: Eligible candidates are scored on Education Tier, Publication Tier, Academic Experience Tier, and Industry Experience Tier, combined via weighted sum into a Final Weighted Score (0 to 100).
+
+### Top 2 Shortlisted Candidates Breakdown:
+
+### Rank #1: Dr. Anurag Choudhary (ID: CAND-0003)
+- **Final Weighted Score:** `83.15 / 100`
+- **Eligibility Status:** ✅ Eligible
+- **Education Score:** `83.0%`
+- **Publication Score:** `87.4%`
+- **Academic Exp Score:** `79.2%`
+- **Industry Exp Score:** `72.5%`
+- **Why Selected:** Higher Tier 1/2 university degree, publication count in recognized venues, and total qualifying experience.
+
+### Rank #2: VIJAY KUMAR (ID: CAND-0010)
+- **Final Weighted Score:** `78.23 / 100`
+- **Eligibility Status:** ✅ Eligible
+- **Education Score:** `86.6%`
+- **Publication Score:** `79.6%`
+- **Academic Exp Score:** `62.6%`
+- **Industry Exp Score:** `66.9%`
+- **Why Selected:** Higher Tier 1/2 university degree, publication count in recognized venues, and total qualifying experience.
+
+## All Candidates Summary Table
+| Rank | Candidate ID | Name | Eligible | Shortlisted | Final Score | Flags / Reasons |
+|------|--------------|------|----------|-------------|-------------|-----------------|
+| 1 | CAND-0003 | Dr. Anurag Choudhary | Yes | Yes | 83.15 | SHORTLISTED: Ranked #1 among eligible candidates (Score: 83.15/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization alias match: 'Electrical and Electronics Engineering' matches required category 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 7.5 yrs relevant experience (Academic: 4.8 yrs, Professional: 2.5 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 37 publications within the last 6 years vs required 2 |
+| 2 | CAND-0010 | VIJAY KUMAR | Yes | Yes | 78.23 | SHORTLISTED: Ranked #2 among eligible candidates (Score: 78.23/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization matched: 'Statistics' matches required 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 8.5 yrs relevant experience (Academic: 1.5 yrs, Professional: 3.42 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 9 publications within the last 6 years vs required 2 |
+| 3 | CAND-0009 | Sujit Sangram Sahoo | Yes | Yes | 64.39 | SHORTLISTED: Ranked #3 among eligible candidates (Score: 64.39/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization matched: 'Information Technology' matches required 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 6.5 yrs relevant experience (Academic: 0 yrs, Professional: 3.8 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 13 publications within the last 6 years vs required 2 |
+| 4 | CAND-0008 | Dr. Dharmendra Pathak | Yes | Yes | 55.47 | SHORTLISTED: Ranked #4 among eligible candidates (Score: 55.47/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization token match: 'Computer Science Engineering' matches 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 15.5 yrs relevant experience (Academic: 0 yrs, Professional: 13.84 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 9 publications within the last 6 years vs required 2 |
+| 5 | CAND-0002 | BHUMIKA SHAH | Yes | Yes | 54.90 | SHORTLISTED: Ranked #5 among eligible candidates (Score: 54.9/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization matched: 'Computer Science' matches required 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 20.67 yrs relevant experience (Academic: 0 yrs, Professional: 17.25 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 4 publications within the last 6 years vs required 2 |
+| 6 | CAND-0005 | DHWANILNATH GAUTAM | Yes | No | 48.80 | NOT SHORTLISTED: Ranked #6 (Top 5 cutoff, Score: 48.8/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization alias match: 'Geomatics' matches required category 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 9.5 yrs relevant experience (Academic: 0 yrs, Professional: 15.49 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 4 publications within the last 6 years vs required 2 |
+| 7 | CAND-0007 | Dr. Akash Thakkar | Yes | No | 48.15 | NOT SHORTLISTED: Ranked #7 (Top 5 cutoff, Score: 48.15/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization alias match: 'Mathematics' matches required category 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 7.0 yrs relevant experience (Academic: 0 yrs, Professional: 6.92 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 7 publications within the last 6 years vs required 2 |
+| 8 | CAND-0004 | Ashish Kumar Soni | Yes | No | 47.26 | NOT SHORTLISTED: Ranked #8 (Top 5 cutoff, Score: 47.26/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization alias match: 'Computer Science and Engineering' matches required category 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 13.2 yrs relevant experience (Academic: 0 yrs, Professional: 13.200000000000001 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 5 publications within the last 6 years vs required 2 |
+| 9 | CAND-0001 | Dr. AFZAL BEG | Yes | No | 44.83 | NOT SHORTLISTED: Ranked #9 (Top 5 cutoff, Score: 44.83/100); Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80); Specialization matched: 'Computer Science' matches required 'Computer Science, Computer Engineering, Information Technology, Computer Applications, Artificial Intelligence, Machine Learning, Data Science, Statistics, Applied Cryptography, Geospatial Computing'; Minimum experience met: candidate has 13.5 yrs relevant experience (Academic: 0 yrs, Professional: 13.42 yrs) [calculated_from_history] vs required 0.0 yrs; Publication criteria met: 5 publications within the last 6 years vs required 2 |
