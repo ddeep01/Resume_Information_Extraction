@@ -1,0 +1,545 @@
+{
+  "session_id": "SES-2026-0011",
+  "job_meta": {
+    "job_title": "Assistant Professor II - Computer Science",
+    "required_degree": "PhD",
+    "required_specialization": "Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology",
+    "minimum_experience_years": 7.0,
+    "minimum_publications": 4,
+    "publication_window_years": 5,
+    "top_n_requested": 2,
+    "scoring_weights": {
+      "education": 0.35,
+      "publication": 0.2,
+      "academic_experience": 0.15,
+      "industry_experience": 0.3
+    }
+  },
+  "top_shortlisted_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "final_score": 80.65,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.83,
+        "publication_score": 0.8823,
+        "academic_experience_score": 0.7968,
+        "industry_experience_score": 0.7335
+      }
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND-0005",
+      "candidate_name": "Bhumika Shah",
+      "final_score": 57.91,
+      "eligible": true,
+      "component_scores": {
+        "education_score": 0.66,
+        "publication_score": 0.5465,
+        "academic_experience_score": 0.0,
+        "industry_experience_score": 0.796
+      }
+    }
+  ],
+  "all_evaluated_candidates": [
+    {
+      "rank": 1,
+      "candidate_id": "CAND-0009",
+      "candidate_name": "Dr. Anurag Choudhary",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 80.65,
+      "reasons": [
+        "SHORTLISTED: Ranked #1 among eligible candidates (Score: 80.65/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization relevant subfield (llm) (matched 'Machine Learning' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s research focus on machine learning methods for fault diagnosis directly aligns with the recruiter’s required specialization in Machine Learning, making it a relevant subfield match. [Evidence: Publications such as \"Multi‑Sensor Fault Diagnosis for Misalignment and Unbalance Detection using Machine Learning\" and \"Infrared Thermography Based Fault Diagnosis of Bearings using Machine Learning\" demonstrate active research in machine learning techniques.]",
+        "Minimum experience met: candidate has 7.5 yrs relevant experience (Academic: 4.92 yrs, Professional: 2.67 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 31 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAND-0005",
+      "candidate_name": "Bhumika Shah",
+      "eligible": true,
+      "shortlisted": true,
+      "final_score": 57.91,
+      "reasons": [
+        "SHORTLISTED: Ranked #2 among eligible candidates (Score: 57.91/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization exact match (matched 'Computer Science' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): 'Computer Science' matches 'Computer Science'",
+        "Minimum experience met: candidate has 15.42 yrs relevant experience (Academic: 0.0 yrs, Professional: 15.42 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 4 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0013",
+      "candidate_name": "Chandan Patra",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 87.16,
+      "reasons": [
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s field is condensed matter physics, which does not align with any of the recruiter’s required specializations in computer science, engineering, IT, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Degree specialization: Physics; Ph.D., M.S., B.Sc. in Physics; publications on superconductivity and topological materials.]",
+        "Minimum experience met: candidate has 9.92 yrs relevant experience (Academic: 6.92 yrs, Professional: 3.0 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 11 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0035",
+      "candidate_name": "Snehamoy Pramanik",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 79.8,
+      "reasons": [
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research topics do not align with any of the recruiter’s required specializations in computer science, engineering, AI, data science, or related IT fields. [Evidence: Degree in \"Mathematics and Computing\" and publications focused on wave propagation, material science, and mechanical analysis rather than computer science or related fields.]",
+        "Minimum experience met: candidate has 11.0 yrs relevant experience (Academic: 6.0 yrs, Professional: 5.0 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 9 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0040",
+      "candidate_name": "VIJAY KUMAR",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 75.69,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): null of the candidate’s stated specializations or research topics align with the recruiter’s required fields such as Computer Science, AI, ML, Data Science, Software Engineering, Cyber Security, or ICT. [Evidence: Candidate’s specialization is listed as \"Statistics\" with degrees in Ph.D. (Statistics), M.Sc. (Applied Statistics and Informatics), and B.Sc. (Statistics and Mathematics), and publications focus on probability, distributions, and descriptive statistics.]",
+        "Minimum experience NOT met: candidate has 4.67 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 9 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0001",
+      "candidate_name": "Dr. Mitesh Kumar Solanki",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 67.98,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research are in physics and materials science, which do not align with any of the recruiter’s required specializations in computer science, engineering, IT, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Degree specialization: Physics; publications focus on materials science and computational chemistry, not computer science or related fields.]",
+        "Minimum experience met: candidate has 8.5 yrs relevant experience (Academic: 0.83 yrs, Professional: 8.5 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 20 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0012",
+      "candidate_name": "Arghya Maity",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 67.66,
+      "reasons": [
+        "Candidate highest degree rank (90) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): null of the candidate’s listed specializations or research topics align with the recruiter’s required specializations in computer science, engineering, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Candidate’s specializations are \"Quantum Information Theory\" and \"Theoretical Physics\" with publications on quantum engines, entanglement, and DNA, indicating a physics-focused research profile.]",
+        "Minimum experience met: candidate has 14.0 yrs relevant experience (Academic: 11.75 yrs, Professional: 2.92 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 6 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0037",
+      "candidate_name": "Sujit Sangram Sahoo",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 62.31,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization exact match (matched 'Information Technology' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): 'Information Technology' matches 'Information Technology'",
+        "Minimum experience NOT met: candidate has 6.5 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 9 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0028",
+      "candidate_name": "Priya Ranjan Sahoo",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 62.23,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research focus are exclusively in Chemistry, with no evidence of work in Computer Science, Engineering, IT, AI, ML, Data Science, Cyber Security, or related fields. [Evidence: Candidate’s degree_specializations and all listed publications are in Chemistry (e.g., \"Self-assembled Iron (III) Coordination Cage as an MRI-Active Carrier for a Gold(I) Drug\", \"Long-term Imaging of Intranuclear Mg2+ Dynamics...\", etc.)]",
+        "Minimum experience met: candidate has 9.83 yrs relevant experience (Academic: 8.33 yrs, Professional: 1.58 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 17 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0011",
+      "candidate_name": "Aakash Choudhary",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 57.75,
+      "reasons": [
+        "Required degree 'PhD' not found. Candidate degrees: Master of Science, Bachelor of Science, Senior Secondary, Secondary School Examination",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s specialization is in Mathematics and Computing, which does not match or directly correspond to any of the recruiter’s required specializations such as Computer Science, AI, or Data Science. [Evidence: Master of Science (Mathematics and Computing)]",
+        "Minimum experience NOT met: candidate has 5.58 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAND-0026",
+      "candidate_name": "Lokendra Chouhan",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 56.59,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #3 (Top 2 cutoff, Score: 56.59/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization relevant subfield (llm) (matched 'Information and Communication Technology' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): Electronics and Communication Engineering is a direct subfield of the broader Information and Communication Technology domain, matching the recruiter’s requirement. [Evidence: Degree specialization in Electronics and Communication Engineering and publications on molecular communication systems]",
+        "Minimum experience met: candidate has 17.33 yrs relevant experience (Academic: 5.42 yrs, Professional: 12.08 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 13 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0007",
+      "candidate_name": "NITIRAJ SHETE",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 55.51,
+      "reasons": [
+        "Required degree 'PhD' not found. Candidate degrees: M.Sc. Statistics, B.Sc. Statistics, 12th STD, 10th STD, PGP-AIFL",
+        "Specialization exact match (matched 'Artificial Intelligence' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): 'Artificial Intelligence' matches 'Artificial Intelligence'",
+        "Minimum experience met: candidate has 15.42 yrs relevant experience (Academic: 0.0 yrs, Professional: 15.42 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 10 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0017",
+      "candidate_name": "DHWANILNATH GAUTAM",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 54.0,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): Geomatics is not a subfield, equivalent discipline, or direct match to any of the recruiter's required specializations (Computer Science, AI, ML, Data Science, etc.). [Evidence: Degree specialization: Geomatics; Ph.D. (Geomatics); M.Tech. (Geomatics); B.E. (Electronics and Communication)]",
+        "Minimum experience met: candidate has 9.5 yrs relevant experience (Academic: 0.0 yrs, Professional: 9.5 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 11 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAND-0022",
+      "candidate_name": "Ravi Kumar",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 53.84,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #4 (Top 2 cutoff, Score: 53.84/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization relevant subfield (llm) (matched 'Information and Communication Technology' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): Wireless Communication is a direct subfield of Information and Communication Technology, supported by the candidate’s Ph.D. specialization and multiple research papers on 5G, MIMO, and edge computing. [Evidence: Ph.D. (Wireless Communication) and publications such as \"CNN-Based Approach for Enhancing 5G LDPC Code Decoding Performance\" and \"Offloading computational tasks for MIMO-NOMA in mobile edge computing\"]",
+        "Minimum experience met: candidate has 17.5 yrs relevant experience (Academic: 0.0 yrs, Professional: 17.5 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 15 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0006",
+      "candidate_name": "Rakesh Ranjan",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 53.67,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization relevant subfield (llm) (matched 'Information and Communication Technology' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): Communication and Signal Processing is a direct subfield of Information and Communication Technology, as evidenced by the candidate’s research focus on advanced wireless communication systems. [Evidence: Degree specialization in Communication and Signal Processing; publications on IRS‑assisted MIMO, STAR‑RIS, and integrated sensing and communication]",
+        "Minimum experience NOT met: candidate has 4.0 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria NOT met: 2 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAND-0023",
+      "candidate_name": "Dr. Dharmendra Pathak",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 53.21,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #5 (Top 2 cutoff, Score: 53.21/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization exact match (matched 'Computer Science and Engineering' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s specialization matches the recruiter’s required specialization exactly. [Evidence: \"Computer Science Engineering\" listed as degree specialization and in Ph.D. title]",
+        "Minimum experience met: candidate has 15.5 yrs relevant experience (Academic: 0.0 yrs, Professional: 15.5 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 7 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": 6,
+      "candidate_id": "CAND-0014",
+      "candidate_name": "Ashish Kumar Soni",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 51.45,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #6 (Top 2 cutoff, Score: 51.45/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization exact match (matched 'Computer Science and Engineering' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): 'Computer Science and Engineering' matches 'Computer Science and Engineering'",
+        "Minimum experience met: candidate has 13.2 yrs relevant experience (Academic: 0.0 yrs, Professional: 13.2 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 5 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0010",
+      "candidate_name": "SAMPURNA SENGUPTA",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 50.65,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and publications are in pure and applied mathematics, with no evidence of work in computer science, AI, ML, data science, software engineering, or related fields required by the recruiter. [Evidence: Ph.D. in Mathematics (Mathematics) and Master of Science in Applied Mathematics (Applied Mathematics)]",
+        "Minimum experience NOT met: candidate has 4.5 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0032",
+      "candidate_name": "Dr. B. S. Ratanpal",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 49.18,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s research and degrees are in applied mathematics and astrophysics, with no indication of computer science, engineering, AI, data science, or related fields. [Evidence: Degree specialization: Applied Mathematics; publications on anisotropic stars and satellite trajectory control.]",
+        "Minimum experience met: candidate has 25.08 yrs relevant experience (Academic: 4.67 yrs, Professional: 20.42 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 6 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0015",
+      "candidate_name": "Isha Sharma",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 48.57,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): No evidence of computer science, engineering, or related IT disciplines; the candidate’s specialization is distinct from all recruiter requirements. [Evidence: Candidate’s degree and publications are in Physics (e.g., PhD (Physics), publications on fiber‑optic electric field sensing).]",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 8 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0034",
+      "candidate_name": "KRITISHNU SANYAL",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 47.89,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research focus are in humanities, social sciences, economics, and environmental studies, which do not align with any of the recruiter’s required specializations in computer science, engineering, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Degree specialization: \"Humanities and Social Sciences\"; Ph.D. in Humanities and Social Sciences; publications on agriculture, climate change, forest management, and community perception.]",
+        "Minimum experience met: candidate has 10.08 yrs relevant experience (Academic: 7.08 yrs, Professional: 3.0 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 7 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0004",
+      "candidate_name": "Anibrata Pal",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 47.34,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research are in civil/structural engineering, with no evidence of work in computer science, IT, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Degree specialization listed as \"Civil Engineering\" and publications focus on concrete, structural engineering, and building dynamics.]",
+        "Minimum experience met: candidate has 10.58 yrs relevant experience (Academic: 0.0 yrs, Professional: 10.58 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria NOT met: 3 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0025",
+      "candidate_name": "Dr. Aju Aravind",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 46.41,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research topics are in English literature and film studies, which do not align with any of the recruiter’s required specializations in computer science, engineering, IT, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Degree specialization listed as \"English\" and Ph.D. in English; publications focus on cinema, gender, and disability studies.]",
+        "Minimum experience met: candidate has 13.83 yrs relevant experience (Academic: 0.0 yrs, Professional: 13.83 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 4 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0030",
+      "candidate_name": "Dr. Amit Kumar",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 46.06,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s specialization and research topics are in Social Work, which does not align with any of the recruiter’s required specializations in computer science, engineering, IT, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Degree specialization: \"Social Work\"; publications focus on food security and social welfare.]",
+        "Minimum experience met: candidate has 12.92 yrs relevant experience (Academic: 0.0 yrs, Professional: 12.92 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria NOT met: 2 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": 7,
+      "candidate_id": "CAND-0002",
+      "candidate_name": "Dr. AFZAL BEG",
+      "eligible": true,
+      "shortlisted": false,
+      "final_score": 45.15,
+      "reasons": [
+        "NOT SHORTLISTED: Ranked #7 (Top 2 cutoff, Score: 45.15/100)",
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization exact match (matched 'Computer Science' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): 'Computer Science' matches 'Computer Science'",
+        "Minimum experience met: candidate has 13.5 yrs relevant experience (Academic: 0.0 yrs, Professional: 13.5 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria met: 4 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0021",
+      "candidate_name": "Dr. Akash Thakkar",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 43.19,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization relevant subfield (llm) (matched 'Cyber Security' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s research in cryptography is a direct subfield of Cyber Security, matching one of the recruiter’s required specializations. [Evidence: Publication titled \"Cryptographic method to enhance the Data Security using RSA algorithm and Kamal Transform\" demonstrates focus on cryptographic techniques for data security.]",
+        "Minimum experience met: candidate has 7.0 yrs relevant experience (Academic: 0.0 yrs, Professional: 7.0 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria NOT met: 2 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0033",
+      "candidate_name": "Dr. Abhisek Ghosal",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 42.75,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research topics are in English literature and postcolonial studies, with no evidence of engagement in computer science, engineering, data science, or related fields required by the recruiter. [Evidence: All listed degree specializations and degrees are in English (M.A., M.Phil., B.A. in English) and publication titles focus on literary and postcolonial studies.]",
+        "Minimum experience NOT met: candidate has 4.08 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 26 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0016",
+      "candidate_name": "Dr. Rakesh Bhatnagar",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 41.02,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization exact match (matched 'Computer Science' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): 'Computer Science' matches 'Computer Science'",
+        "Minimum experience met: candidate has 24.25 yrs relevant experience (Academic: 0.0 yrs, Professional: 24.25 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria NOT met: 1 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0019",
+      "candidate_name": "Doyel Mukherjee",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 40.27,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization exact match (matched 'Computer Science' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate holds a B.Tech degree in Computer Science, which directly matches the recruiter’s required specialization of Computer Science. [Evidence: B.Tech (Computer Science)]",
+        "Minimum experience NOT met: candidate has 6.83 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 4 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0003",
+      "candidate_name": "Anil Babubhai Hirpara",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 39.96,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s academic background and research are in physics and materials science, which do not align with any of the recruiter’s required specializations in computer science, AI, ML, data science, software engineering, cybersecurity, or IT. [Evidence: Degree specialization listed as \"Physics\" with Ph.D., M.Sc., and B.Sc. in Physics; publications focus on material synthesis and characterization, not computer science or related fields.]",
+        "Minimum experience NOT met: candidate has 2.0 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 13 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0024",
+      "candidate_name": "Kaushal Purohit",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 39.18,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s specialization is Physics, which does not overlap with any of the recruiter’s required specializations in Computer Science, AI, ML, Data Science, etc. [Evidence: Candidate’s degree and publications are all in Physics (theoretical quantum mechanics, spectroscopy, potential models).]",
+        "Minimum experience NOT met: candidate has 5.33 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 12 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0038",
+      "candidate_name": "Dr Swapnil Shukla",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 37.33,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): All evidence indicates a chemistry background with no mention of computer science, AI, ML, data science, software engineering, or related fields. [Evidence: Candidate’s degree_specializations: Chemistry; education degrees: Ph.D., M.Sc., B.Sc. in Chemistry; publications focus on chemistry and materials science.]",
+        "Minimum experience met: candidate has 8.42 yrs relevant experience (Academic: 1.92 yrs, Professional: 6.5 yrs) [calculated_from_history] vs required 7.0 yrs",
+        "Publication criteria NOT met: 0 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0029",
+      "candidate_name": "Dr. Priyanka Sharma",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 37.15,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization NOT matched (unrelated) (required: 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): The candidate’s specialization is in Physics and Materials Science, which does not align with any of the recruiter’s required specializations in computer science, engineering, IT, AI, ML, data science, software engineering, cyber security, or ICT. [Evidence: Ph.D. (Physics and Materials Science) and publications on ZnO nanostructures]",
+        "Minimum experience NOT met: candidate has 4.92 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 4 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0031",
+      "candidate_name": "SANAM PREET KOUR",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 31.52,
+      "reasons": [
+        "Candidate highest degree rank (80) meets or exceeds required 'PhD' rank (80)",
+        "Specialization relevant subfield (llm) (matched 'Data Science' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): Statistics is a recognized subfield of Data Science, making the candidate’s specialization directly relevant to the recruiter’s required specialization. [Evidence: Ph.D. (Statistics) and publications on estimation, sampling, and measurement error]",
+        "Minimum experience NOT met: candidate has 6.0 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria met: 11 publications within the last 5 years vs required 4"
+      ]
+    },
+    {
+      "rank": null,
+      "candidate_id": "CAND-0036",
+      "candidate_name": "Sourabh Pal",
+      "eligible": false,
+      "shortlisted": false,
+      "final_score": 31.09,
+      "reasons": [
+        "Required degree 'PhD' not found. Candidate degrees: M.Tech, B.Tech, Diploma, 12th, 10th",
+        "Specialization exact match (matched 'Computer Science and Engineering' from 'Computer Science, Computer Science and Engineering, Computer Engineering, Information Technology, Artificial Intelligence, Machine Learning, Data Science, Software Engineering, Cyber Security, Information and Communication Technology'): 'CSE' matches 'Computer Science and Engineering'",
+        "Minimum experience NOT met: candidate has 0.0 yrs relevant experience vs required 7.0 yrs",
+        "Publication criteria NOT met: 2 publications within the last 5 years vs required 4"
+      ]
+    }
+  ]
+}
