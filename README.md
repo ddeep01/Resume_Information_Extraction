@@ -140,63 +140,65 @@ Suppose a session requires `PhD` in `Computer Science`, `minimum_experience = 2.
 LLM_Based_Extraction/
 ├── backend/
 │   └── app/
-│       ├── main.py                         # FastAPI app, DB init, frontend mount
-│       ├── config.py                       # Central Settings (single place for default LLM_MODEL)
-│       ├── logging_utils.py                # Tees terminal output to logs/terminal_log_*.txt
+│       ├── main.py                         # Starts FastAPI, initializes SQLite DB, serves frontend at /
+│       ├── config.py                       # Loads .env; single place for default LLM_MODEL (gpt-oss:120b) and limits
+│       ├── logging_utils.py                # Saves all terminal stdout/stderr output to logs/terminal_log_*.txt
 │       ├── api/
-│       │   ├── router.py                   # /api route aggregator
-│       │   ├── sessions.py                 # Session CRUD, upload, start, status endpoints
-│       │   └── candidates.py               # Candidate list, shortlist, detail, report export
+│       │   ├── router.py                   # Combines session and candidate API routes under /api
+│       │   ├── sessions.py                 # Create/list/delete sessions, upload ZIP or files, start & poll status
+│       │   └── candidates.py               # List/search/filter candidates, Top-N shortlist, flagged & CSV/MD/JSON reports
 │       ├── models/
-│       │   └── database.py                 # SQLite connection & table schemas
+│       │   └── database.py                 # Creates SQLite tables (sessions, candidates, failed_candidates, caches)
 │       ├── schemas/
-│       │   ├── recruiter.py                # CreateSessionRequest, SessionResponse, ScoringWeights
-│       │   ├── candidate.py                # CandidateSchema, EducationItem, PublicationItem, etc.
-│       │   └── results.py                  # ProcessingStatusResponse, CandidateListResponse
+│       │   ├── recruiter.py                # Input/output models for sessions and scoring weights (must sum to 1.0)
+│       │   ├── candidate.py                # Structured candidate schema + 10th/12th detection & string cleanup
+│       │   └── results.py                  # API response schemas for processing progress and candidate lists
 │       ├── pipeline/
-│       │   ├── orchestrator.py             # Routes .pdf/.docx/.txt to extractors + cleaner
-│       │   ├── pdf_extractor.py            # PyMuPDF -> pdfminer -> optional OCR
-│       │   ├── docx_extractor.py           # python-docx extractor
-│       │   └── preprocessor.py             # Unicode, ligature, bullet, hyphen cleaner
+│       │   ├── orchestrator.py             # Picks the right extractor (.pdf, .docx, .txt) and cleans the text
+│       │   ├── pdf_extractor.py            # Extracts text from PDFs: PyMuPDF -> pdfminer -> optional OCR fallback
+│       │   ├── docx_extractor.py           # Extracts paragraphs and tables from Word (.docx) resumes
+│       │   └── preprocessor.py             # Cleans Unicode, ligatures, bullets, extra spaces, and hyphenated line wraps
 │       ├── llm/
-│       │   ├── base.py                     # Abstract LLMProvider
-│       │   ├── ollama_provider.py          # Ollama /api/generate client
-│       │   ├── extraction.py               # Adaptive extractor, schema normalizer, rescue logic
-│       │   ├── prompts.py                  # Extraction, merge, and tier classification prompts
-│       │   ├── splitter.py                 # Boundary-aware recursive token splitter
-│       │   ├── token_counter.py            # Token estimator / optional tiktoken
-│       │   ├── chunk_cache.py              # SHA-256 leaf chunk cache
-│       │   ├── json_validator.py           # JSON cleanup & LLM syntax repair
-│       │   ├── merger.py                   # Pairwise hierarchical LLM JSON merger
-│       │   ├── retry_handler.py            # Retry wrapper with backoff
-│       │   └── experience_calculator.py    # Date parsing & interval-union experience math
+│       │   ├── base.py                     # Base abstract class defining the LLMProvider.generate() interface
+│       │   ├── ollama_provider.py          # Sends JSON-mode prompts to local Ollama (/api/generate)
+│       │   ├── extraction.py               # Runs single-shot or chunked extraction, normalizes fields & rescues missing info
+│       │   ├── prompts.py                  # System/user prompts for extraction, chunk merging, and tier classification
+│       │   ├── splitter.py                 # Splits long resumes (>1,500 tokens) at section/paragraph/sentence boundaries
+│       │   ├── token_counter.py            # Counts tokens using tiktoken (or char/word estimate if tiktoken is absent)
+│       │   ├── chunk_cache.py              # Caches extracted leaf chunks by SHA-256 hash so re-runs are faster
+│       │   ├── json_validator.py           # Cleans markdown/commas from LLM output and repairs broken JSON syntax
+│       │   ├── merger.py                   # Merges partial JSON results from split chunks pairwise using the LLM
+│       │   ├── retry_handler.py            # Retries failed/timed-out LLM calls with backoff
+│       │   └── experience_calculator.py    # Parses dates, merges overlapping jobs (interval union) & sums total years
 │       ├── classification/
-│       │   ├── institution_classifier.py   # Tier 1/2/3 university & company classifier + cache
-│       │   └── publication_classifier.py   # Tier 1/2/3 journal & conference classifier + cache
+│       │   ├── institution_classifier.py   # Rates universities & employers as Tier 1/2/3 using LLM + DB/JSON cache
+│       │   └── publication_classifier.py   # Rates journals & conferences as Tier 1/2/3 using LLM + DB/JSON cache
 │       ├── shortlisting/
-│       │   ├── degree_matcher.py           # Degree hierarchy rank matcher
-│       │   ├── specialization_matcher.py   # LLM semantic specialization verifier
-│       │   ├── eligibility.py              # Mandatory criteria filter
-│       │   ├── scoring.py                  # Component & final weighted score formulas
-│       │   └── ranking.py                  # Sort eligible candidates & mark Top-N
+│       │   ├── degree_matcher.py           # Checks if candidate's highest degree meets required rank (PhD, PG, UG, etc.)
+│       │   ├── specialization_matcher.py   # Uses LLM to check if candidate's stream/research matches required field
+│       │   ├── eligibility.py              # Applies all mandatory filters (degree, specialization, min exp, recent pubs)
+│       │   ├── scoring.py                  # Computes Education, Publication, Academic Exp, Industry Exp & Final Score
+│       │   └── ranking.py                  # Sorts eligible candidates by Final Score and marks Top-N as SHORTLISTED
 │       ├── services/
-│       │   ├── session_service.py          # Session DB + folder management
-│       │   ├── zip_service.py              # Safe ZIP extraction & CAND-XXXX discovery
-│       │   ├── candidate_service.py        # Candidate DB/JSON persistence
-│       │   └── results_exporter.py         # Exports JSON/MD reports to results/
+│       │   ├── session_service.py          # Creates/updates sessions in SQLite and manages session folders
+│       │   ├── zip_service.py              # Safely unpacks ZIPs (ZipSlip check) and assigns CAND-0001..N IDs
+│       │   ├── candidate_service.py        # Saves/loads candidate & failed-candidate records from JSON and SQLite
+│       │   └── results_exporter.py         # Writes 6 JSON/Markdown summary reports to results/<session_id>/
 │       └── workers/
-│           └── processing_worker.py        # Background thread running the 8-stage pipeline
+│           └── processing_worker.py        # Background thread running the full 8-stage pipeline for a session
 ├── frontend/
-│   ├── index.html                          # Recruiter Web Dashboard (SPA)
-│   ├── css/app.css                         # Dashboard styling
-│   └── js/app.js                           # UI state & FastAPI integration
-├── data/                                   # SQLite DB (app.db) & runtime session data
-├── results/                                # Exported session reports (JSON & Markdown)
-├── logs/                                   # Per-run terminal logs
-├── .env.example                            # Template environment variables
-├── .gitignore
-├── requirements.txt                        # Pinned Python dependencies
-└── README.md
+│   ├── index.html                          # Single-page Recruiter Web Dashboard UI
+│   ├── css/app.css                         # Layout and styling for the dashboard
+│   └── js/app.js                           # Handles UI interactions, file uploads, status polling & API calls
+├── data/
+│   ├── app.db                              # SQLite database (auto-initialized on startup)
+│   └── sessions/                           # Runtime per-session uploads, extracted text, and candidate JSONs
+├── results/                                # Exported JSON and Markdown shortlisting reports per session
+├── logs/                                   # Per-run terminal logs (.gitkeep keeps folder in Git)
+├── .env.example                            # Template environment variables (copy to .env before running)
+├── .gitignore                              # Excludes .env, venv, runtime data, logs, and results from Git
+├── requirements.txt                        # All Python dependencies (core + tiktoken + optional OCR)
+└── README.md                               # Project documentation and handover guide
 ```
 
 ---
