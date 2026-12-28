@@ -1,5 +1,5 @@
 """
-Live Verification Script with Local Ollama (llama3.2).
+Live Verification Script with Local Ollama (gpt-oss:120b).
 Tests representative resume scenarios end-to-end through LLMExtractor.
 """
 

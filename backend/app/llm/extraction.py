@@ -9,7 +9,6 @@ from typing import Dict, Any, Optional, List
 from backend.app.config import settings
 from backend.app.llm.base import LLMProvider
 from backend.app.llm.ollama_provider import OllamaProvider
-from backend.app.llm.remote_provider import OpenAIProvider
 from backend.app.llm.token_counter import TokenCounter
 from backend.app.llm.splitter import RecursiveTextSplitter, Chunk
 from backend.app.llm.json_validator import JSONValidator
@@ -38,10 +37,8 @@ def get_llm_provider() -> LLMProvider:
                 f"LLM Connection Error: Ollama is unreachable at {settings.LLM_BASE_URL} ({e}). "
                 f"Please start Ollama service using 'ollama run {settings.LLM_MODEL}' to process resumes."
             )
-    elif provider_name == "openai":
-        return OpenAIProvider()
     else:
-        raise RuntimeError(f"Unsupported LLM provider: {settings.LLM_PROVIDER}")
+        raise RuntimeError(f"Unsupported LLM provider: {settings.LLM_PROVIDER}. Only 'ollama' is supported.")
 
 from backend.app.schemas.candidate import EducationItem, PersonalInformation, PublicationItem, sanitize_string_value, infer_qualification_type
 

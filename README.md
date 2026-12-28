@@ -18,7 +18,7 @@ Recruitment Session Manager & Storage (data/sessions/SES-2026-XXXX/)
        ├─► Safe ZIP Extraction & File Discovery (PDF/DOCX)
        ├─► Text Extraction (PyMuPDF -> PDFMiner -> OCR Fallback | python-docx)
        ├─► Text Preprocessing (Unicode NFKC, Control Chars, Hyphen Wrapping, Bullets)
-       ├─► LLM Structured Extraction (Abstracted LLM Provider: Ollama / OpenAI / Fallback)
+       ├─► LLM Structured Extraction (Ollama: gpt-oss:120b)
        ├─► Institution Tier Classifier (LLM + Persistent Cache: Tier 1/2/3)
        ├─► Publication Venue Tier Classifier (LLM + Persistent Cache: Tier 1/2/3)
        ├─► Eligibility Filter (Degree, Specialization, Experience, Publication Window)
@@ -41,10 +41,8 @@ e:/LLM_Based_Extraction/
 │       │   ├── router.py
 │       │   ├── sessions.py
 │       │   └── candidates.py
-│       ├── models/                     # SQLite database ORM & schemas
-│       │   ├── database.py
-│       │   ├── session.py
-│       │   └── candidate.py
+│       ├── models/                     # SQLite database initialization & connection
+│       │   └── database.py
 │       ├── schemas/                    # Pydantic data schemas
 │       │   ├── recruiter.py
 │       │   ├── candidate.py
@@ -54,10 +52,9 @@ e:/LLM_Based_Extraction/
 │       │   ├── docx_extractor.py
 │       │   ├── preprocessor.py
 │       │   └── orchestrator.py
-│       ├── llm/                        # Provider Abstraction & Extraction
+│       ├── llm/                        # Ollama Provider, Chunking & Extraction
 │       │   ├── base.py
 │       │   ├── ollama_provider.py
-│       │   ├── remote_provider.py
 │       │   ├── extraction.py
 │       │   └── prompts.py
 │       ├── classification/             # Tier 1/2/3 Classifiers & Caches
@@ -85,16 +82,9 @@ e:/LLM_Based_Extraction/
 │
 ├── data/                               # Session-isolated data storage
 │   ├── sessions/                       # Session data (SES-2026-XXXX)
-│   ├── cache/                          # Persistent caches (institutions.json, publication_venues.json)
-│   └── test_resumes/                   # Sample ZIP archives for testing
-│
-├── tests/                              # Pytest automated test suite
-│   ├── test_pipeline.py
-│   ├── test_shortlisting.py
-│   └── test_api.py
+│   └── cache/                          # Persistent caches (institutions.json, publication_venues.json, chunks/)
 │
 ├── .env.example
-├── pytest.ini
 ├── requirements.txt
 └── README.md
 ```
@@ -163,13 +153,13 @@ cp .env.example .env
 Default `.env` configuration:
 ```ini
 LLM_PROVIDER="ollama"
-LLM_MODEL="llama3.2"
+LLM_MODEL="gpt-oss:120b"
 LLM_BASE_URL="http://localhost:11434"
 ```
 
 ### Step 3: Start LLM Service (Ollama)
 ```bash
-ollama run llama3.2
+ollama run gpt-oss:120b
 ```
 
 ### Step 4: Launch FastAPI Backend Server
@@ -224,7 +214,7 @@ curl -fsSL https://ollama.com/install.sh | sh
 ollama serve &
 
 # Pull LLM model
-ollama pull llama3.2
+ollama pull gpt-oss:120b
 ```
 
 ### Step 5: Configure `.env` for Cloud Execution
@@ -284,9 +274,9 @@ tests/test_shortlisting.py::test_scoring_and_ranking PASSED              [100%]
 
 ## 9. Troubleshooting & FAQ
 
-- **LLM Connection Error (`Ollama API request error`)**:
-  - Verify Ollama is running using `ollama list` or `curl http://localhost:11434`.
-  - If Ollama is offline, the system automatically uses the internal fallback parser so processing is never interrupted.
+- **LLM Connection Error (`Ollama is unreachable`)**:
+  - Verify Ollama is running using `ollama list` or `curl http://localhost:11434/api/tags`.
+  - Ensure `gpt-oss:120b` is pulled (`ollama pull gpt-oss:120b`).
 - **Port 8000 already in use**:
   - Launch uvicorn on another port: `python -m uvicorn backend.app.main:app --port 8080`.
 - **Missing OCR dependencies on Linux**:

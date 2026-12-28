@@ -18,19 +18,16 @@ class Settings:
     TEST_RESUMES_DIR: Path = DATA_DIR / "test_resumes"
     DB_PATH: Path = DATA_DIR / "app.db"
     
-    # LLM Settings
-    LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "ollama") # ollama, openai, mock
+    # LLM Settings (single source of truth; override via .env)
+    LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "ollama")
     LLM_MODEL: str = os.getenv("LLM_MODEL", "gpt-oss:120b")
     LLM_BASE_URL: str = os.getenv("LLM_BASE_URL", "http://localhost:11434")
-    LLM_API_KEY: str = os.getenv("LLM_API_KEY", "")
     LLM_TEMPERATURE: float = float(os.getenv("LLM_TEMPERATURE", "0.0"))
     
     # Token & Chunking Controls
     # SAFE_INPUT_TOKENS: maximum resume-text tokens per LLM call.
-    # Keep this well below the model's context limit to leave room for the
-    # prompt template overhead (~3,900 tokens).  llama3.2-3B reliably
-    # generates structured JSON for resume chunks up to ~1,500 tokens;
-    # larger inputs cause the model to return {} (empty).
+    # Keep well below the model's context limit to leave room for the
+    # prompt template overhead (~3,900 tokens).
     SAFE_INPUT_TOKENS: int = int(os.getenv("SAFE_INPUT_TOKENS", "1500"))
     MAX_INPUT_TOKENS: int = int(os.getenv("MAX_INPUT_TOKENS", "2000"))
     OVERLAP_TOKENS: int = int(os.getenv("OVERLAP_TOKENS", "150"))
