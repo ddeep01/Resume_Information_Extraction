@@ -152,7 +152,7 @@ $$
 
 | Tool / Library | Version | Purpose |
 |---|---|---|
-| **Python** | `3.11+` | Core backend runtime |
+| **Python** | `3.9` | Core backend runtime |
 | **Ollama** | Local server | Runs `gpt-oss:20b` locally via HTTP (`/api/generate`) |
 | **FastAPI** | `0.141.1` | REST API server and static frontend hosting |
 | **Uvicorn** | `0.51.0` | ASGI web server running FastAPI |
@@ -245,13 +245,13 @@ LLM_Based_Extraction/
 ## 6. Step-by-Step Setup & Running Guide
 
 ### Prerequisites
-- **Python 3.11+** (3.9+ works) and `pip`
+- **Python 3.9** and `pip`
 - **Ollama** installed ([https://ollama.com](https://ollama.com)) with `gpt-oss:20b` pulled (requires sufficient GPU/RAM for a 20B model, or a remote Ollama host)
 - **Git**
 
 ### Step 1: Clone the Repository
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ddeep01/Resume_Information_Extraction.git
 cd LLM_Based_Extraction
 ```
 
