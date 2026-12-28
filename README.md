@@ -268,7 +268,7 @@ python -m uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload
 Open **`http://localhost:8000/`** in your browser.
 
 ### Sample Input & Output
-- **Sample Input**: A sample archive is included at `data/test_resumes/resumes.zip` (or upload any `.pdf`/`.docx`/`.txt` resume).
+- **Sample Input**: Upload any `.pdf`, `.docx`, or `.txt` resume (or a `.zip` archive of resumes) via the Web UI or API.
 - **Create Session Request (`POST /api/sessions`)**:
   ```json
   {
