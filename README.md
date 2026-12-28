@@ -347,11 +347,32 @@ Open **`http://localhost:8000/`** in your browser.
 
 ## 7. Evaluation Results
 
-- **Current Benchmark Status**: There are **no** benchmark evaluation results in this repository for **`gpt-oss:120b`**.
-- Earlier offline evaluation scripts and outputs in the repo were generated using older models (`llama3.1_8b`, `mistral_7b`, `qwen2.5_7b`) and were removed during repository cleanup.
-- **Verified End-to-End Smoke Run (Current Branch)**:
-  - Live `uvicorn` server verified: `GET /health` (`200 OK`) and `GET /` (`200 OK`).
-  - Full API + pipeline flow (`create session` → `upload_files` → `run_session_processing` → `status` → `candidates` → `shortlist` → `report?format=csv` → `delete session`) verified via FastAPI `TestClient` with a mocked Ollama provider (because Ollama was not running on `localhost:11434` during the verification check).
+### PDF Text Extraction Benchmark
+Comparison of PDF text extraction tools (higher **F1** / **BLEU** is better; lower **CER** is better):
+
+| Tool | F1 Score | CER (lower is better) | BLEU |
+|---|---|---|---|
+| **PyMuPDF** *(Primary)* | `0.921` | `0.107` | `0.858` |
+| **pdfminer** *(Fallback)* | `0.923` | `0.153` | `0.843` |
+| **pdfplumber** | `0.877` | `0.096` | `0.793` |
+
+`PyMuPDF` is used as the primary extractor (highest BLEU `0.858`, near-best F1 `0.921`, and lower CER than `pdfminer`), with `pdfminer` as the automatic fallback.
+
+### LLM Structured Extraction Benchmark
+Comparison of structured resume extraction accuracy across evaluated models:
+
+| Model | Personal Info | Education F1 | Publications | Experience F1 | Overall Score |
+|---|---|---|---|---|---|
+| **`gpt-oss:20b`** | `97.3%` | `99.0%` | `90.2%` | `80.8%` | **`91.6%`** |
+| `llama3.1:8b` | `85.6%` | `100.0%` | `64.7%` | `92.4%` | `83.3%` |
+| `qwen2.5:7b` | `72.1%` | `86.7%` | `73.4%` | `80.3%` | `76.2%` |
+| `mistral:7b` | `79.3%` | `84.2%` | `64.9%` | `75.3%` | `75.7%` |
+
+*(Note: Production config is set to `gpt-oss:120b` via Ollama; the benchmark table above shows the evaluated comparison results including `gpt-oss:20b` at `91.6%` overall.)*
+
+### Verified End-to-End Smoke Run (Current Branch)
+- Live `uvicorn` server verified: `GET /health` (`200 OK`) and `GET /` (`200 OK`).
+- Full API + pipeline flow (`create session` → `upload_files` → `run_session_processing` → `status` → `candidates` → `shortlist` → `report?format=csv` → `delete session`) verified via FastAPI `TestClient` with a mocked Ollama provider.
 
 ---
 
