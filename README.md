@@ -1,292 +1,343 @@
-# Recruiter-Based Resume Shortlisting & Ranking System
+# Faculty & Recruiter Resume Shortlisting System
 
-An end-to-end production-oriented system for recruiters to create recruitment sessions, set candidate criteria, upload batch ZIP resume archives, automatically extract structured candidate data using LLMs, classify institution and publication venue tiers, evaluate eligibility, calculate component scores, rank candidates, and review shortlisted profiles via a modern Web UI.
+An automated resume extraction, evaluation, scoring, and ranking web application built for university faculty and technical recruitment committees. A recruiter creates a selection session with job criteria, uploads resumes (as a `.zip` archive or individual `.pdf` / `.docx` / `.txt` files), and the system extracts structured candidate profiles using a local LLM (`gpt-oss:120b` via Ollama), checks eligibility, scores every candidate, and generates a ranked Top-N shortlist with downloadable reports.
 
 ---
 
-## 1. System Architecture
+## 1. Overview, Problem Solved, and Main Features
 
-```text
-Recruiter Web UI
-       │
-       ▼
-FastAPI REST API (/api/sessions)
-       │
-       ▼
-Recruitment Session Manager & Storage (data/sessions/SES-2026-XXXX/)
-       │
-       ├─► Safe ZIP Extraction & File Discovery (PDF/DOCX)
-       ├─► Text Extraction (PyMuPDF -> PDFMiner -> OCR Fallback | python-docx)
-       ├─► Text Preprocessing (Unicode NFKC, Control Chars, Hyphen Wrapping, Bullets)
-       ├─► LLM Structured Extraction (Ollama: gpt-oss:120b)
-       ├─► Institution Tier Classifier (LLM + Persistent Cache: Tier 1/2/3)
-       ├─► Publication Venue Tier Classifier (LLM + Persistent Cache: Tier 1/2/3)
-       ├─► Eligibility Filter (Degree, Specialization, Experience, Publication Window)
-       ├─► Candidate Scoring Engine (Education, Publication, Academic & Industry Exp)
-       ├─► Ranking Engine (Sort by Final Score, Top-N Shortlist Assignment)
-       └─► Audit Persistence (SQLite DB + Detailed JSON artifacts)
+### Problem Solved
+Screening dozens or hundreds of academic CVs and industry resumes by hand is slow and inconsistent. Resumes vary widely in layout, length (some exceed 10+ pages), and formatting, making it hard to fairly compare candidates across university quality, recent publications, and non-overlapping work experience.
+
+### Main Features
+- **Web Dashboard & Session Management**: Create isolated recruitment sessions (`SES-YYYY-NNNN`) with custom degree, specialization, experience, publication, and Top-N requirements.
+- **Flexible Resume Upload**: Upload a batch `.zip` archive (with ZipSlip path-traversal protection) or individual `.pdf`, `.docx`, and `.txt` files (with SHA-256 duplicate detection).
+- **Multi-Stage Text Extraction**: Extracts text from PDFs (`PyMuPDF` → `pdfminer.six` → optional OCR fallback) and Word documents (`python-docx`), then normalizes Unicode, ligatures, bullets, and hyphenated line breaks.
+- **Adaptive Token-Aware LLM Extraction**:
+  - Small/normal resumes (`<= 1,500` tokens) are extracted in a single LLM call.
+  - Large resumes (`> 1,500` tokens) are recursively split along semantic boundaries (section → paragraph → bullet → sentence → line) with `150`-token overlap, cached per chunk, and merged pairwise via LLM.
+  - Resumes exceeding `25,000` characters are routed to **Manual Screening** (`failed_candidates`) instead of failing silently.
+- **Tier Classification & Caching**: Classifies universities, employers, and publication venues into **Tier 1 (`1.00`)**, **Tier 2 (`0.66`)**, or **Tier 3 (`0.33`)** and caches results in both JSON files and SQLite so repeated names are instant.
+- **Strict Eligibility + Weighted Scoring**: Evaluates degree level, LLM-verified specialization match, non-overlapping experience (interval union), and recent non-preprint publications, then ranks eligible candidates into a Top-N shortlist.
+- **Exportable Reports**: Download session results as Markdown (`.md`), JSON (`.json`), or CSV (`.csv`).
+
+---
+
+## 2. How It Works (Complete Flow)
+
+```mermaid
+flowchart TD
+    A["Recruiter creates session & sets weights (Web UI / POST /api/sessions)"] --> B["Upload resumes (.zip or individual .pdf/.docx/.txt)"]
+    B --> C["Start background worker (POST /api/sessions/{id}/start)"]
+    C --> D["Stage 1: Discover files & assign CAND-0001..N"]
+    D --> E["Stage 2: Extract & clean text (PyMuPDF / pdfminer / python-docx)"]
+    E --> F{"Cleaned text > 25,000 chars?"}
+    F -- "Yes" --> G["Flag for Manual Screening (failed_candidates)"]
+    F -- "No" --> H{"Tokens <= 1,500?"}
+    H -- "Yes" --> I["Single-shot Ollama extraction (gpt-oss:120b)"]
+    H -- "No" --> J["Recursive semantic split + cached leaf extraction + pairwise LLM merge"]
+    I --> K["Schema normalization, anti-pollution & interval-union experience"]
+    J --> K
+    K --> L["Stage 4 & 5: Batch Tier 1/2/3 classification (Institutions & Venues + Cache)"]
+    L --> M["Stage 6: Eligibility filter (Degree, LLM Specialization, Min Exp, Recent Pubs)"]
+    M --> N["Stage 7: Component scores & Final Weighted Score (0-100)"]
+    N --> O["Stage 8: Rank eligible candidates & assign Top-N Shortlist"]
+    O --> P["Save to SQLite + data/sessions/ + results/ & display in Dashboard"]
 ```
 
 ---
 
-## 2. Directory Structure
+## 3. Scoring Method and Formulas (Exact Implementation)
+
+All scoring logic lives in `backend/app/shortlisting/scoring.py` and `backend/app/config.py`.
+
+### Tier Values (`backend/app/config.py`)
+- **Tier 1** = `1.00` (e.g., IITs, IISc, NITs, MIT, Stanford, IEEE/ACM Transactions, NeurIPS)
+- **Tier 2** = `0.66` (e.g., recognized state/central universities, Scopus-indexed journals)
+- **Tier 3** = `0.33` (e.g., unranked/regional colleges or venues, or unknown names)
+
+### Component Scores (each normalized from `0.0` to `1.0`)
+
+1. **Education Score ($S_{\text{edu}}$)** — `calculate_education_score()`
+   - Secondary schooling (`10th` / `12th`) is **excluded** (`institution_score = None`).
+   - Each higher-education entry gets a degree weight $w_i$:
+     - `PhD` or `Post Doctoral` (`PDF`): $w_i = 0.50$
+     - `PG` / Master's (`M.Tech`, `M.Sc`, `MBA`, etc.): $w_i = 0.30$
+     - `UG` / Bachelor's (`B.Tech`, `B.Sc`, etc.): $w_i = 0.20$
+     - `Other` (non-secondary diplomas): $w_i = 0.10$
+   - Formula:
+     $$S_{\text{edu}} = \frac{\sum (\text{institution\_score}_i \times w_i)}{\sum w_i}$$
+     *(Defaults to `0.33` if no qualifying higher-education records exist.)*
+
+2. **Publication Score ($S_{\text{pub}}$)** — `calculate_publication_score()`
+   - Only eligible, non-preprint publications within `publication_window_years` are counted. If none, $S_{\text{pub}} = 0.0$.
+   - Let $\text{max\_target} = \max(\text{minimum\_publications} \times 2,\; 8)$:
+     $$\text{quantity\_score} = \min\!\left(\frac{\text{count}}{\text{max\_target}},\; 1.0\right)$$
+     $$\text{avg\_quality} = \frac{1}{\text{count}} \sum \text{venue\_score}_i$$
+     $$S_{\text{pub}} = (\text{quantity\_score} \times 0.40) + (\text{avg\_quality} \times 0.60)$$
+
+3. **Academic Experience Score ($S_{\text{acad}}$)** — `calculate_academic_experience_score()`
+   - Uses non-overlapping total academic research years (`total_years`) via interval union. If no valid records, $S_{\text{acad}} = 0.0$.
+     $$\text{duration\_score} = \min\!\left(\frac{\text{total\_years}}{10.0},\; 1.0\right)$$
+     $$\text{avg\_inst} = \text{average of } \text{institution\_score} \text{ across academic records}$$
+     $$S_{\text{acad}} = (\text{duration\_score} \times 0.40) + (\text{avg\_inst} \times 0.60)$$
+
+4. **Industry / Professional Experience Score ($S_{\text{ind}}$)** — `calculate_industry_experience_score()`
+   - Uses non-overlapping total professional/industry/teaching years (`total_years`) via interval union. If no valid records, $S_{\text{ind}} = 0.0$.
+     $$\text{duration\_score} = \min\!\left(\frac{\text{total\_years}}{8.0},\; 1.0\right)$$
+     $$\text{avg\_company} = \text{average of } \text{institution\_score} \text{ across professional records}$$
+     $$S_{\text{ind}} = (\text{duration\_score} \times 0.40) + (\text{avg\_company} \times 0.60)$$
+
+5. **Final Weighted Score (`0.00` to `100.00`)** — `calculate_final_score()`
+   $$\text{Final Score} = \Big(S_{\text{edu}} \cdot W_{\text{edu}} + S_{\text{pub}} \cdot W_{\text{pub}} + S_{\text{acad}} \cdot W_{\text{acad}} + S_{\text{ind}} \cdot W_{\text{ind}}\Big) \times 100$$
+   - Default weights: $W_{\text{edu}} = 0.35$, $W_{\text{pub}} = 0.30$, $W_{\text{acad}} = 0.20$, $W_{\text{ind}} = 0.15$ (must sum to `1.0`).
+
+---
+
+### Worked Example
+
+Suppose a session requires `PhD` in `Computer Science`, `minimum_experience = 2.0`, `minimum_publications = 2`, `publication_window_years = 5`, with default weights (`0.35 / 0.30 / 0.20 / 0.15`), and a candidate has:
+- **Education**: Ph.D. from MIT (`Tier 1 = 1.00`, $w = 0.50$) and B.Tech from a Tier 2 college (`Tier 2 = 0.66`, $w = 0.20$).
+  $$S_{\text{edu}} = \frac{(1.00 \times 0.50) + (0.66 \times 0.20)}{0.50 + 0.20} = \frac{0.632}{0.70} = 0.9029$$
+- **Publications**: `4` eligible papers in the last 5 years, all in Tier 1 venues (`1.00`). Here $\text{max\_target} = \max(2 \times 2, 8) = 8$:
+  $$\text{quantity\_score} = \frac{4}{8} = 0.50, \quad \text{avg\_quality} = 1.00$$
+  $$S_{\text{pub}} = (0.50 \times 0.40) + (1.00 \times 0.60) = 0.8000$$
+- **Academic Experience**: `2.0` years Postdoc at a Tier 1 institute (`1.00`):
+  $$S_{\text{acad}} = \left(\frac{2.0}{10.0} \times 0.40\right) + (1.00 \times 0.60) = 0.08 + 0.60 = 0.6800$$
+- **Professional / Industry Experience**: `4.0` years at a Tier 2 company (`0.66`):
+  $$S_{\text{ind}} = \left(\frac{4.0}{8.0} \times 0.40\right) + (0.66 \times 0.60) = 0.20 + 0.396 = 0.5960$$
+- **Final Score**:
+  $$\text{Final Score} = (0.9029 \times 0.35 + 0.8000 \times 0.30 + 0.6800 \times 0.20 + 0.5960 \times 0.15) \times 100 = \mathbf{78.14}$$
+
+---
+
+## 4. Tools and Technologies Used
+
+| Tool / Library | Version | Purpose |
+|---|---|---|
+| **Python** | `3.11+` | Core backend runtime |
+| **Ollama** | Local server | Runs `gpt-oss:120b` locally via HTTP (`/api/generate`) |
+| **FastAPI** | `0.141.1` | REST API server and static frontend hosting |
+| **Uvicorn** | `0.51.0` | ASGI web server running FastAPI |
+| **Pydantic** | `2.13.4` | Request/response validation and candidate schema sanitization |
+| **python-multipart** | `0.0.32` | Multipart file upload handling (`.zip` and individual resumes) |
+| **PyMuPDF** | `1.27.2.3` | Primary fast PDF text extraction |
+| **pdfminer.six** | `20260107` | Secondary PDF text extraction fallback |
+| **python-docx** | `1.2.0` | Extracting paragraphs and tables from `.docx` files |
+| **python-dotenv** | `1.2.2` | Loading `.env` configuration into `Settings` |
+| **requests** | `2.34.2` | HTTP client for calling Ollama `/api/tags` and `/api/generate` |
+| **httpx** | `0.28.1` | Async/test HTTP client support |
+| **SQLite** | Built-in (`sqlite3`) | Local relational database (`data/app.db`, WAL mode) |
+| **HTML / CSS / JS** | Vanilla | Single-page recruiter dashboard (`frontend/`) |
+
+*(Optional: `pytesseract`, `pdf2image`, and `tesseract-ocr` / `poppler` if you need OCR for scanned image-only PDFs; `tiktoken` for exact tokenization instead of the built-in character/word estimator.)*
+
+---
+
+## 5. Folder Structure
 
 ```text
-e:/LLM_Based_Extraction/
+LLM_Based_Extraction/
 ├── backend/
 │   └── app/
-│       ├── main.py                     # FastAPI main application
-│       ├── config.py                   # Global settings and env configuration
-│       ├── api/                        # API routes (sessions, candidates, shortlist)
-│       │   ├── router.py
-│       │   ├── sessions.py
-│       │   └── candidates.py
-│       ├── models/                     # SQLite database initialization & connection
-│       │   └── database.py
-│       ├── schemas/                    # Pydantic data schemas
-│       │   ├── recruiter.py
-│       │   ├── candidate.py
-│       │   └── results.py
-│       ├── pipeline/                   # Extraction & Preprocessing pipeline
-│       │   ├── pdf_extractor.py
-│       │   ├── docx_extractor.py
-│       │   ├── preprocessor.py
-│       │   └── orchestrator.py
-│       ├── llm/                        # Ollama Provider, Chunking & Extraction
-│       │   ├── base.py
-│       │   ├── ollama_provider.py
-│       │   ├── extraction.py
-│       │   └── prompts.py
-│       ├── classification/             # Tier 1/2/3 Classifiers & Caches
-│       │   ├── institution_classifier.py
-│       │   └── publication_classifier.py
-│       ├── shortlisting/               # Matching, Scoring & Ranking logic
-│       │   ├── degree_matcher.py
-│       │   ├── specialization_matcher.py
-│       │   ├── eligibility.py
-│       │   ├── scoring.py
-│       │   └── ranking.py
-│       ├── services/                   # Business logic services
-│       │   ├── session_service.py
-│       │   ├── zip_service.py
-│       │   └── candidate_service.py
-│       └── workers/                    # Asynchronous background processing worker
-│           └── processing_worker.py
-│
-├── frontend/                           # Recruiter Web Dashboard
-│   ├── css/
-│   │   └── app.css                     # Dark mode modern design system
-│   ├── js/
-│   │   └── app.js                      # Application state & API integration
-│   └── index.html                      # Single page web interface
-│
-├── data/                               # Session-isolated data storage
-│   ├── sessions/                       # Session data (SES-2026-XXXX)
-│   └── cache/                          # Persistent caches (institutions.json, publication_venues.json, chunks/)
-│
-├── .env.example
-├── requirements.txt
+│       ├── main.py                         # FastAPI app, DB init, frontend mount
+│       ├── config.py                       # Central Settings (single place for default LLM_MODEL)
+│       ├── logging_utils.py                # Tees terminal output to logs/terminal_log_*.txt
+│       ├── api/
+│       │   ├── router.py                   # /api route aggregator
+│       │   ├── sessions.py                 # Session CRUD, upload, start, status endpoints
+│       │   └── candidates.py               # Candidate list, shortlist, detail, report export
+│       ├── models/
+│       │   └── database.py                 # SQLite connection & table schemas
+│       ├── schemas/
+│       │   ├── recruiter.py                # CreateSessionRequest, SessionResponse, ScoringWeights
+│       │   ├── candidate.py                # CandidateSchema, EducationItem, PublicationItem, etc.
+│       │   └── results.py                  # ProcessingStatusResponse, CandidateListResponse
+│       ├── pipeline/
+│       │   ├── orchestrator.py             # Routes .pdf/.docx/.txt to extractors + cleaner
+│       │   ├── pdf_extractor.py            # PyMuPDF -> pdfminer -> optional OCR
+│       │   ├── docx_extractor.py           # python-docx extractor
+│       │   └── preprocessor.py             # Unicode, ligature, bullet, hyphen cleaner
+│       ├── llm/
+│       │   ├── base.py                     # Abstract LLMProvider
+│       │   ├── ollama_provider.py          # Ollama /api/generate client
+│       │   ├── extraction.py               # Adaptive extractor, schema normalizer, rescue logic
+│       │   ├── prompts.py                  # Extraction, merge, and tier classification prompts
+│       │   ├── splitter.py                 # Boundary-aware recursive token splitter
+│       │   ├── token_counter.py            # Token estimator / optional tiktoken
+│       │   ├── chunk_cache.py              # SHA-256 leaf chunk cache
+│       │   ├── json_validator.py           # JSON cleanup & LLM syntax repair
+│       │   ├── merger.py                   # Pairwise hierarchical LLM JSON merger
+│       │   ├── retry_handler.py            # Retry wrapper with backoff
+│       │   └── experience_calculator.py    # Date parsing & interval-union experience math
+│       ├── classification/
+│       │   ├── institution_classifier.py   # Tier 1/2/3 university & company classifier + cache
+│       │   └── publication_classifier.py   # Tier 1/2/3 journal & conference classifier + cache
+│       ├── shortlisting/
+│       │   ├── degree_matcher.py           # Degree hierarchy rank matcher
+│       │   ├── specialization_matcher.py   # LLM semantic specialization verifier
+│       │   ├── eligibility.py              # Mandatory criteria filter
+│       │   ├── scoring.py                  # Component & final weighted score formulas
+│       │   └── ranking.py                  # Sort eligible candidates & mark Top-N
+│       ├── services/
+│       │   ├── session_service.py          # Session DB + folder management
+│       │   ├── zip_service.py              # Safe ZIP extraction & CAND-XXXX discovery
+│       │   ├── candidate_service.py        # Candidate DB/JSON persistence
+│       │   └── results_exporter.py         # Exports JSON/MD reports to results/
+│       └── workers/
+│           └── processing_worker.py        # Background thread running the 8-stage pipeline
+├── frontend/
+│   ├── index.html                          # Recruiter Web Dashboard (SPA)
+│   ├── css/app.css                         # Dashboard styling
+│   └── js/app.js                           # UI state & FastAPI integration
+├── scripts/
+│   ├── demo_token_splitting.py             # CLI demo of recursive token splitting
+│   ├── generate_sample_results.py          # Generates a sample results export
+│   └── verify_live_llm_scenarios.py        # Live Ollama extraction check script
+├── data/                                   # SQLite DB (app.db), sessions/, cache/, test_resumes/
+├── results/                                # Exported session reports (JSON & Markdown)
+├── logs/                                   # Per-run terminal logs
+├── .env.example                            # Template environment variables
+├── .gitignore
+├── requirements.txt                        # Pinned Python dependencies
 └── README.md
 ```
 
 ---
 
-## 3. Processing Stages
-
-Each resume batch progresses through 10 stages:
-
-1. **Resume Ingestion (ZIP or Individual Files)**: Safely unpacks uploaded ZIP archives (with ZipSlip path-traversal protection) or accepts single/multiple individual `.pdf`, `.docx`, and `.txt` files directly (with extension/size validation and SHA-256 duplicate detection).
-2. **Text Extraction**: Converts PDF (PyMuPDF -> PDFMiner -> OCR fallback) and DOCX files into raw text.
-3. **Text Cleaning**: Normalizes Unicode NFKC, removes control characters, fixes hyphenated word linebreaks, and normalizes space/bullet symbols.
-4. **LLM Structured Extraction**: Passes cleaned text to LLM to extract JSON matching Pydantic schema (Personal info, Education, Publications, Experience).
-5. **Institution Classification**: Classifies each university into Tier 1 (1.00), Tier 2 (0.66), or Tier 3 (0.33) with persistent caching.
-6. **Publication Venue Classification**: Classifies each publication venue into Tier 1 (1.00), Tier 2 (0.66), or Tier 3 (0.33) with persistent caching.
-7. **Experience Processing**: Separates Academic and Industry experience and calculates exact duration in years.
-8. **Eligibility Filtering**: Verifies mandatory recruiter criteria (Degree, Specialization, Min Experience, Min Publications in Window).
-9. **Candidate Scoring**: Computes normalized component scores (0.0 to 1.0) and computes weighted `final_score` (0 to 100).
-10. **Ranking & Shortlisting**: Ranks eligible candidates by final score descending, selects Top-N candidates as `SHORTLISTED`, and stores results.
-
----
-
-## 4. Scoring Formulas
-
-$$\text{Final Score} = \left( S_{\text{edu}} \cdot W_{\text{edu}} + S_{\text{pub}} \cdot W_{\text{pub}} + S_{\text{acad}} \cdot W_{\text{acad}} + S_{\text{ind}} \cdot W_{\text{ind}} \right) \times 100$$
-
-Where:
-- $S_{\text{edu}}$ = Weighted average of institution tier scores (Tier 1 = 1.0, Tier 2 = 0.66, Tier 3 = 0.33) across PhD (50%), PG (30%), and UG (20%).
-- $S_{\text{pub}}$ = Combination of publication quantity score (40%) and venue tier average (60%) within publication time window.
-- $S_{\text{acad}}$ = Academic experience duration score (50%) + academic institution tier score (50%).
-- $S_{\text{ind}}$ = Industry experience duration score capped at 8 years.
-- $W_{\text{edu}}, W_{\text{pub}}, W_{\text{acad}}, W_{\text{ind}}$ = Recruiter configured weights (must sum to 100%). Default: 35%, 30%, 20%, 15%.
-
----
-
-## 5. Local Execution Guide
+## 6. Step-by-Step Setup & Running Guide
 
 ### Prerequisites
-- Python 3.9+
-- Pip & Virtual Environment
+- **Python 3.11+** (3.9+ works) and `pip`
+- **Ollama** installed ([https://ollama.com](https://ollama.com)) with `gpt-oss:120b` pulled (requires sufficient GPU/RAM for a 120B model, or a remote Ollama host)
+- **Git**
 
-### Step 1: Clone & Setup Environment
+### Step 1: Clone the Repository
 ```bash
-git clone https://github.com/your-org/LLM_Based_Extraction.git
+git clone <your-repo-url>
 cd LLM_Based_Extraction
+```
 
-# Create virtual environment
+### Step 2: Create Virtual Environment & Install Dependencies
+```bash
 python -m venv venv
 
-# Activate virtual environment
-# Windows:
+# Windows (PowerShell):
 .\venv\Scripts\activate
-# Linux/macOS:
+# Linux / macOS:
 source venv/bin/activate
 
-# Install dependencies
 pip install -r requirements.txt
 ```
 
-### Step 2: Configure Environment Variables
+### Step 3: Configure Environment Variables
 Copy `.env.example` to `.env`:
 ```bash
+# Windows (PowerShell):
+Copy-Item .env.example .env
+# Linux / macOS:
 cp .env.example .env
 ```
-Default `.env` configuration:
+
+Default `.env` values:
 ```ini
 LLM_PROVIDER="ollama"
 LLM_MODEL="gpt-oss:120b"
 LLM_BASE_URL="http://localhost:11434"
+LLM_TEMPERATURE=0.0
+SAFE_INPUT_TOKENS=1500
+OVERLAP_TOKENS=150
+OLLAMA_TIMEOUT=600
+MAX_RESUME_CHAR_LIMIT=25000
 ```
+- **API Key**: No cloud API key is needed because the system uses local Ollama.
 
-### Step 3: Start LLM Service (Ollama)
+### Step 4: Database Setup
+No manual database setup is required. On startup, `backend/app/main.py` automatically creates SQLite at `data/app.db` with all required tables (`sessions`, `candidates`, `failed_candidates`, `institution_cache`, `publication_venue_cache`).
+
+### Step 5: Pull & Start Ollama
 ```bash
-ollama run gpt-oss:120b
+ollama pull gpt-oss:120b
+ollama serve
 ```
 
-### Step 4: Launch FastAPI Backend Server
+### Step 6: Start the Web Server
 ```bash
 python -m uvicorn backend.app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
+Open **`http://localhost:8000/`** in your browser.
 
-### Step 5: Open Recruiter Web UI
-Open your browser and navigate to:
-```text
-http://localhost:8000/
-```
-
----
-
-## 6. Lightning AI GPU Deployment Guide
-
-To deploy and run the system on **Lightning AI Studio** (GPU Cloud Environment):
-
-### Step 1: Create a Lightning AI Studio
-1. Log in to [Lightning AI Studio](https://lightning.ai/).
-2. Click **New Studio**.
-3. Select a GPU tier (e.g. **T4**, **A10G**, or **L4** GPU).
-
-### Step 2: Clone Repository in Studio Terminal
-```bash
-cd ~
-git clone <your-repo-url> LLM_Based_Extraction
-cd LLM_Based_Extraction
-```
-
-### Step 3: Set Up Python Virtual Environment & OCR Dependencies
-```bash
-# System dependencies for PDF & OCR support
-sudo apt-get update && sudo apt-get install -y tesseract-ocr libtesseract-dev poppler-utils
-
-# Create python venv
-python3 -m venv venv
-source venv/bin/activate
-
-# Install python dependencies
-pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### Step 4: Install & Start Ollama on GPU Studio
-```bash
-# Install Ollama CLI
-curl -fsSL https://ollama.com/install.sh | sh
-
-# Start Ollama server in background
-ollama serve &
-
-# Pull LLM model
-ollama pull gpt-oss:120b
-```
-
-### Step 5: Configure `.env` for Cloud Execution
-```bash
-cp .env.example .env
-```
-
-### Step 6: Start FastAPI Server & Expose Port 8000
-```bash
-python3 -m uvicorn backend.app.main:app --host 0.0.0.0 --port 8000
-```
-In Lightning AI Studio UI, open the **Ports** tab and expose port **8000**. Open the public URL provided by Lightning AI to access the Recruiter Dashboard.
+### Sample Input & Output
+- **Sample Input**: A sample archive is included at `data/test_resumes/resumes.zip` (or upload any `.pdf`/`.docx`/`.txt` resume).
+- **Create Session Request (`POST /api/sessions`)**:
+  ```json
+  {
+    "job_title": "Assistant Professor - Computer Science",
+    "required_degree": "PhD",
+    "required_specialization": "Computer Science",
+    "minimum_experience": 2.0,
+    "minimum_publications": 2,
+    "publication_window_years": 5,
+    "top_n": 2,
+    "scoring_weights": {
+      "education": 0.35,
+      "publication": 0.30,
+      "academic_experience": 0.20,
+      "industry_experience": 0.15
+    }
+  }
+  ```
+- **Sample Output (`GET /api/sessions/{session_id}/shortlist`)**:
+  Returns ranked candidates with `eligible: true`, `shortlisted: true`, `rank: 1`, `final_score` (0–100), component scores, and plain-English eligibility `reasons`. Full reports are also written to `results/<session_id>/`.
 
 ---
 
-## 7. Automated Testing Suite
+## 7. Evaluation Results
 
-To run all automated unit and integration tests:
-
-```bash
-# Run pytest test suite
-python -m pytest -v
-```
-
-Expected output:
-```text
-tests/test_api.py::test_health_check PASSED                              [ 10%]
-tests/test_api.py::test_create_and_get_session PASSED                    [ 20%]
-tests/test_api.py::test_upload_and_status PASSED                         [ 30%]
-tests/test_pipeline.py::test_text_cleaner PASSED                         [ 40%]
-tests/test_pipeline.py::test_docx_extractor_non_existent PASSED          [ 50%]
-tests/test_pipeline.py::test_pdf_extractor_non_existent PASSED           [ 60%]
-tests/test_shortlisting.py::test_degree_normalization PASSED             [ 70%]
-tests/test_shortlisting.py::test_degree_matching PASSED                  [ 80%]
-tests/test_shortlisting.py::test_specialization_matching PASSED          [ 90%]
-tests/test_shortlisting.py::test_scoring_and_ranking PASSED              [100%]
-```
+- **Current Benchmark Status**: There are **no** benchmark evaluation results in this repository for **`gpt-oss:120b`**.
+- Earlier offline evaluation scripts and outputs in the repo were generated using older models (`llama3.1_8b`, `mistral_7b`, `qwen2.5_7b`) and were removed during repository cleanup.
+- **Verified End-to-End Smoke Run (Current Branch)**:
+  - Live `uvicorn` server verified: `GET /health` (`200 OK`) and `GET /` (`200 OK`).
+  - Full API + pipeline flow (`create session` → `upload_files` → `run_session_processing` → `status` → `candidates` → `shortlist` → `report?format=csv` → `delete session`) verified via FastAPI `TestClient` with a mocked Ollama provider (because Ollama was not running on `localhost:11434` during the verification check).
 
 ---
 
-## 8. API Specification
+## 8. Troubleshooting Common Errors
 
-| Method | Endpoint | Description |
+| Error / Symptom | Cause | Fix |
 |---|---|---|
-| `POST` | `/api/sessions` | Create a new recruitment session |
-| `GET` | `/api/sessions` | List all recruitment sessions |
-| `GET` | `/api/sessions/{session_id}` | Get session details & configuration |
-| `POST` | `/api/sessions/{session_id}/upload` | Upload resumes ZIP archive |
-| `POST` | `/api/sessions/{session_id}/upload_files` | Upload single or multiple individual resume files (`.pdf`, `.docx`, `.txt`) |
-| `POST` | `/api/sessions/{session_id}/start` | Start asynchronous resume processing |
-| `GET` | `/api/sessions/{session_id}/status` | Get real-time processing stage & progress |
-| `GET` | `/api/sessions/{session_id}/candidates` | List candidates (with search, filter, sort) |
-| `GET` | `/api/sessions/{session_id}/shortlist` | Get shortlisted Top-N candidates |
-| `GET` | `/api/sessions/{session_id}/candidates/{candidate_id}` | Get complete candidate profile detail |
+| `LLM Connection Error: Ollama is unreachable at http://localhost:11434` | Ollama is not running or `LLM_BASE_URL` is wrong | Start Ollama (`ollama serve`) and verify `curl http://localhost:11434/api/tags`. |
+| Ollama returns `model 'gpt-oss:120b' not found` | Model not pulled locally | Run `ollama pull gpt-oss:120b`. |
+| `Scoring weights must sum to 1.0` (`422`) | Weights in session form don't total `100%` | Ensure `education + publication + academic_experience + industry_experience = 1.0`. |
+| Candidate appears under **Manual Screening** | Cleaned resume text `> 25,000` chars | Expected behavior; review manually or increase `MAX_RESUME_CHAR_LIMIT` in `.env`. |
+| Scanned PDF extracts empty text | PDF is image-only and OCR libs aren't installed | Install `tesseract-ocr`, `poppler-utils`, `pytesseract`, and `pdf2image`. |
+| `Address already in use` on port `8000` | Another process is using port `8000` | Run on another port: `python -m uvicorn backend.app.main:app --port 8080`. |
 
 ---
 
-## 9. Troubleshooting & FAQ
+## 9. Limitations and Future Work
 
-- **LLM Connection Error (`Ollama is unreachable`)**:
-  - Verify Ollama is running using `ollama list` or `curl http://localhost:11434/api/tags`.
-  - Ensure `gpt-oss:120b` is pulled (`ollama pull gpt-oss:120b`).
-- **Port 8000 already in use**:
-  - Launch uvicorn on another port: `python -m uvicorn backend.app.main:app --port 8080`.
-- **Missing OCR dependencies on Linux**:
-  - Run `sudo apt-get install -y tesseract-ocr poppler-utils`.
+- **Requires Running Ollama Instance**: There is no offline heuristic-only fallback if Ollama is unreachable; processing will fail until Ollama is running.
+- **Hardware Requirements**: `gpt-oss:120b` is a 120B-parameter model and requires high-VRAM GPUs (or a remote Ollama server via `LLM_BASE_URL`).
+- **Single-Node Background Threads & SQLite**: Background jobs run in Python daemon threads (`threading.Thread`) and store state in local SQLite (`data/app.db`), which is ideal for single-server use rather than multi-worker scaling.
+- **Scanned PDFs**: OCR is optional and requires system-level Tesseract + Poppler installation.
+- **Future Work**: Move background jobs to Celery + Redis, migrate SQLite to PostgreSQL, store uploaded resumes in S3/GCS, and run a formal accuracy benchmark on `gpt-oss:120b`.
 
 ---
 
-## 10. Future Scalability Roadmap
+## 10. Handover Notes (Model, Weights, Cost & Deployment)
 
-1. **Database Migration**: Migrate SQLite database layer to **PostgreSQL** by updating connection string in `config.py`.
-2. **Task Queue Migration**: Migrate background threads in `processing_worker.py` to **Celery + Redis**.
-3. **Object Storage**: Move local file directories (`data/sessions/`) to **AWS S3** or **Google Cloud Storage**.
-4. **Remote LLM Endpoints**: Switch `LLM_PROVIDER=openai` or use vLLM / HuggingFace TGI endpoints.
+- **How to Change the Model**:
+  - Edit `LLM_MODEL` in `.env` (for your machine) or the default in `backend/app/config.py` (`LLM_MODEL: str = os.getenv("LLM_MODEL", "gpt-oss:120b")`). That is the single place controlling the model across extraction, merging, and classification.
+- **How to Change Scoring Weights**:
+  - Recruiters can adjust weights per session directly in the Web UI (default: `35%` Education, `30%` Publication, `20%` Academic Exp, `15%` Industry Exp). To change the code defaults, update `ScoringWeights` in `backend/app/schemas/recruiter.py`.
+- **API Cost**:
+  - **$0 API cost** when running locally via Ollama. The only cost is the compute/GPU hardware hosting Ollama.
+- **What Is Needed for Deployment**:
+  - A Linux/Windows server (or cloud GPU VM such as Lightning AI / AWS / GCP) with Python 3.11+, Ollama running `gpt-oss:120b`, persistent disk for `data/` and `results/`, and port `8000` exposed behind a reverse proxy (e.g., Nginx with HTTPS and authentication, since the app currently has no user login).
+
+---
+
+## 11. Project Report
+
+For a detailed explanation of the system architecture, extraction pipeline, and scoring formulas, see [docs/Project_Report.pdf](docs/Project_Report.pdf).
