@@ -1,4 +1,4 @@
-# Faculty & Recruiter Resume Shortlisting System
+# Faculty Resume Shortlisting System
 
 An automated resume extraction, evaluation, scoring, and ranking web application built for university faculty and technical recruitment committees. A recruiter creates a selection session with job criteria, uploads resumes (as a `.zip` archive or individual `.pdf` / `.docx` / `.txt` files), and the system extracts structured candidate profiles using a local LLM (`gpt-oss:20b` via Ollama), checks eligibility, scores every candidate, and generates a ranked Top-N shortlist with downloadable reports.
 
@@ -152,7 +152,7 @@ $$
 
 | Tool / Library | Version | Purpose |
 |---|---|---|
-| **Python** | `3.9` | Core backend runtime |
+| **Python** | `3.9 – 3.11` | Core backend runtime |
 | **Ollama** | Local server | Runs `gpt-oss:20b` locally via HTTP (`/api/generate`) |
 | **FastAPI** | `0.141.1` | REST API server and static frontend hosting |
 | **Uvicorn** | `0.51.0` | ASGI web server running FastAPI |
@@ -245,7 +245,7 @@ LLM_Based_Extraction/
 ## 6. Step-by-Step Setup & Running Guide
 
 ### Prerequisites
-- **Python 3.9** and `pip`
+- **Python 3.9 – 3.11** and `pip`
 - **Ollama** installed ([https://ollama.com](https://ollama.com)) with `gpt-oss:20b` pulled (requires sufficient GPU/RAM for a 20B model, or a remote Ollama host)
 - **Git**
 
