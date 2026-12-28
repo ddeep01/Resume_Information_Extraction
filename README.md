@@ -375,7 +375,7 @@ For a detailed explanation of the system architecture, extraction pipeline, and 
 
 ## 10. Project Team & Faculty Mentors
 
-### Authors
+### Project Team
 - **Deep Patel**
 - **Angel Manoj**
 
