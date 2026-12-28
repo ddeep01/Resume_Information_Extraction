@@ -25,67 +25,7 @@ Screening dozens or hundreds of academic CVs and industry resumes by hand is slo
 
 ## 2. How It Works (Complete Flow)
 
-```mermaid
-flowchart TD
-    %% Styling Definitions
-    classDef inputNode fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#f8fafc;
-    classDef processNode fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc;
-    classDef decisionNode fill:#312e81,stroke:#818cf8,stroke-width:2px,color:#f8fafc;
-    classDef llmNode fill:#1e1b4b,stroke:#c084fc,stroke-width:2px,color:#f8fafc;
-    classDef alertNode fill:#450a0a,stroke:#f87171,stroke-width:2px,color:#fef2f2;
-    classDef outputNode fill:#064e3b,stroke:#34d399,stroke-width:2px,color:#ecfdf5;
-
-    subgraph S1 ["1. Ingestion & Text Extraction"]
-        direction TB
-        A["Recruiter creates session & sets weights<br/>(Web UI / POST /api/sessions)"]:::inputNode
-        B["Upload resumes<br/>(.zip or individual .pdf/.docx/.txt)"]:::inputNode
-        C["Start background worker<br/>(POST /api/sessions/{id}/start)"]:::processNode
-        D["Stage 1: Discover files & assign CAND-0001..N"]:::processNode
-        E["Stage 2: Extract & clean text<br/>(PyMuPDF / pdfminer / python-docx)"]:::processNode
-        F{"Cleaned text > 25,000 chars?"}:::decisionNode
-        G["Flag for Manual Screening<br/>(failed_candidates)"]:::alertNode
-
-        A --> B --> C --> D --> E --> F
-        F -- "Yes" --> G
-    end
-
-    subgraph S2 ["2. Adaptive LLM Extraction & Normalization"]
-        direction TB
-        H{"Tokens <= 1,500?"}:::decisionNode
-        I["Single-shot Ollama extraction<br/>(gpt-oss:120b)"]:::llmNode
-        J["Recursive semantic split + cached leaf<br/>extraction + pairwise LLM merge"]:::llmNode
-        K["Schema normalization, anti-pollution &<br/>interval-union experience"]:::processNode
-
-        H -- "Yes" --> I --> K
-        H -- "No" --> J --> K
-    end
-
-    subgraph S3 ["3. Classification, Scoring & Ranking"]
-        direction TB
-        L["Stage 4 & 5: Batch Tier 1/2/3 classification<br/>(Institutions & Venues + Cache)"]:::llmNode
-        M["Stage 6: Eligibility filter<br/>(Degree, LLM Specialization, Min Exp, Recent Pubs)"]:::processNode
-        N["Stage 7: Component scores &<br/>Final Weighted Score (0-100)"]:::processNode
-        O["Stage 8: Rank eligible candidates &<br/>assign Top-N Shortlist"]:::outputNode
-        P["Save to SQLite + data/sessions/ + results/<br/>& display in Dashboard"]:::outputNode
-
-        L --> M --> N --> O --> P
-    end
-
-    F -- "No" --> H
-    K --> L
-
-    %% Clickable links to exact files in your repo
-    click A "backend/app/api/sessions.py" "View session API"
-    click C "backend/app/workers/processing_worker.py" "View background worker"
-    click E "backend/app/pipeline/orchestrator.py" "View extraction pipeline"
-    click I "backend/app/llm/extraction.py" "View LLM extraction logic"
-    click J "backend/app/llm/splitter.py" "View semantic splitter"
-    click K "backend/app/llm/experience_calculator.py" "View interval-union experience calculator"
-    click L "backend/app/classification/institution_classifier.py" "View tier classifier"
-    click M "backend/app/shortlisting/eligibility.py" "View eligibility rules"
-    click N "backend/app/shortlisting/scoring.py" "View scoring formulas"
-    click O "backend/app/shortlisting/ranking.py" "View ranking logic"
-```
+![System Architecture Flow](docs/architecture_flow.png)
 
 ---
 
@@ -287,6 +227,8 @@ LLM_Based_Extraction/
 │   ├── index.html                          # Single-page Recruiter Web Dashboard UI
 │   ├── css/app.css                         # Layout and styling for the dashboard
 │   └── js/app.js                           # Handles UI interactions, file uploads, status polling & API calls
+├── docs/
+│   └── architecture_flow.png               # System architecture & processing flow diagram
 ├── data/
 │   ├── app.db                              # SQLite database (auto-initialized on startup)
 │   └── sessions/                           # Runtime per-session uploads, extracted text, and candidate JSONs
