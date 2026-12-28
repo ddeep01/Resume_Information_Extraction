@@ -190,7 +190,7 @@ LLM_Based_Extraction/
 │   ├── index.html                          # Recruiter Web Dashboard (SPA)
 │   ├── css/app.css                         # Dashboard styling
 │   └── js/app.js                           # UI state & FastAPI integration
-├── data/                                   # SQLite DB (app.db), sessions/, cache/, test_resumes/
+├── data/                                   # SQLite DB (app.db) & runtime session data
 ├── results/                                # Exported session reports (JSON & Markdown)
 ├── logs/                                   # Per-run terminal logs
 ├── .env.example                            # Template environment variables
