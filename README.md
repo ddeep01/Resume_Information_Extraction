@@ -370,10 +370,6 @@ Comparison of structured resume extraction accuracy across evaluated models:
 
 *(Note: Production config is set to `gpt-oss:120b` via Ollama; the benchmark table above shows the evaluated comparison results including `gpt-oss:20b` at `91.6%` overall.)*
 
-### Verified End-to-End Smoke Run (Current Branch)
-- Live `uvicorn` server verified: `GET /health` (`200 OK`) and `GET /` (`200 OK`).
-- Full API + pipeline flow (`create session` → `upload_files` → `run_session_processing` → `status` → `candidates` → `shortlist` → `report?format=csv` → `delete session`) verified via FastAPI `TestClient` with a mocked Ollama provider.
-
 ---
 
 ## 8. Troubleshooting Common Errors
@@ -389,29 +385,6 @@ Comparison of structured resume extraction accuracy across evaluated models:
 
 ---
 
-## 9. Limitations and Future Work
-
-- **Requires Running Ollama Instance**: There is no offline heuristic-only fallback if Ollama is unreachable; processing will fail until Ollama is running.
-- **Hardware Requirements**: `gpt-oss:120b` is a 120B-parameter model and requires high-VRAM GPUs (or a remote Ollama server via `LLM_BASE_URL`).
-- **Single-Node Background Threads & SQLite**: Background jobs run in Python daemon threads (`threading.Thread`) and store state in local SQLite (`data/app.db`), which is ideal for single-server use rather than multi-worker scaling.
-- **Scanned PDFs**: OCR is optional and requires system-level Tesseract + Poppler installation.
-- **Future Work**: Move background jobs to Celery + Redis, migrate SQLite to PostgreSQL, store uploaded resumes in S3/GCS, and run a formal accuracy benchmark on `gpt-oss:120b`.
-
----
-
-## 10. Handover Notes (Model, Weights, Cost & Deployment)
-
-- **How to Change the Model**:
-  - Edit `LLM_MODEL` in `.env` (for your machine) or the default in `backend/app/config.py` (`LLM_MODEL: str = os.getenv("LLM_MODEL", "gpt-oss:120b")`). That is the single place controlling the model across extraction, merging, and classification.
-- **How to Change Scoring Weights**:
-  - Recruiters can adjust weights per session directly in the Web UI (default: `35%` Education, `30%` Publication, `20%` Academic Exp, `15%` Industry Exp). To change the code defaults, update `ScoringWeights` in `backend/app/schemas/recruiter.py`.
-- **API Cost**:
-  - **$0 API cost** when running locally via Ollama. The only cost is the compute/GPU hardware hosting Ollama.
-- **What Is Needed for Deployment**:
-  - A Linux/Windows server (or cloud GPU VM such as Lightning AI / AWS / GCP) with Python 3.11+, Ollama running `gpt-oss:120b`, persistent disk for `data/` and `results/`, and port `8000` exposed behind a reverse proxy (e.g., Nginx with HTTPS and authentication, since the app currently has no user login).
-
----
-
-## 11. Project Report
+## 9. Project Report
 
 For a detailed explanation of the system architecture, extraction pipeline, and scoring formulas, see [docs/Project_Report.pdf](docs/Project_Report.pdf).
