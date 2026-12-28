@@ -20,7 +20,7 @@ class Settings:
     
     # LLM Settings (single source of truth; override via .env)
     LLM_PROVIDER: str = os.getenv("LLM_PROVIDER", "ollama")
-    LLM_MODEL: str = os.getenv("LLM_MODEL", "gpt-oss:120b")
+    LLM_MODEL: str = os.getenv("LLM_MODEL", "gpt-oss:20b")
     LLM_BASE_URL: str = os.getenv("LLM_BASE_URL", "http://localhost:11434")
     LLM_TEMPERATURE: float = float(os.getenv("LLM_TEMPERATURE", "0.0"))
     

@@ -1,6 +1,6 @@
 # Faculty & Recruiter Resume Shortlisting System
 
-An automated resume extraction, evaluation, scoring, and ranking web application built for university faculty and technical recruitment committees. A recruiter creates a selection session with job criteria, uploads resumes (as a `.zip` archive or individual `.pdf` / `.docx` / `.txt` files), and the system extracts structured candidate profiles using a local LLM (`gpt-oss:120b` via Ollama), checks eligibility, scores every candidate, and generates a ranked Top-N shortlist with downloadable reports.
+An automated resume extraction, evaluation, scoring, and ranking web application built for university faculty and technical recruitment committees. A recruiter creates a selection session with job criteria, uploads resumes (as a `.zip` archive or individual `.pdf` / `.docx` / `.txt` files), and the system extracts structured candidate profiles using a local LLM (`gpt-oss:20b` via Ollama), checks eligibility, scores every candidate, and generates a ranked Top-N shortlist with downloadable reports.
 
 ---
 
@@ -153,7 +153,7 @@ $$
 | Tool / Library | Version | Purpose |
 |---|---|---|
 | **Python** | `3.11+` | Core backend runtime |
-| **Ollama** | Local server | Runs `gpt-oss:120b` locally via HTTP (`/api/generate`) |
+| **Ollama** | Local server | Runs `gpt-oss:20b` locally via HTTP (`/api/generate`) |
 | **FastAPI** | `0.141.1` | REST API server and static frontend hosting |
 | **Uvicorn** | `0.51.0` | ASGI web server running FastAPI |
 | **Pydantic** | `2.13.4` | Request/response validation and candidate schema sanitization |
@@ -178,7 +178,7 @@ LLM_Based_Extraction/
 ├── backend/
 │   └── app/
 │       ├── main.py                         # Starts FastAPI, initializes SQLite DB, serves frontend at /
-│       ├── config.py                       # Loads .env; single place for default LLM_MODEL (gpt-oss:120b) and limits
+│       ├── config.py                       # Loads .env; single place for default LLM_MODEL (gpt-oss:20b) and limits
 │       ├── logging_utils.py                # Saves all terminal stdout/stderr output to logs/terminal_log_*.txt
 │       ├── api/
 │       │   ├── router.py                   # Combines session and candidate API routes under /api
@@ -246,7 +246,7 @@ LLM_Based_Extraction/
 
 ### Prerequisites
 - **Python 3.11+** (3.9+ works) and `pip`
-- **Ollama** installed ([https://ollama.com](https://ollama.com)) with `gpt-oss:120b` pulled (requires sufficient GPU/RAM for a 120B model, or a remote Ollama host)
+- **Ollama** installed ([https://ollama.com](https://ollama.com)) with `gpt-oss:20b` pulled (requires sufficient GPU/RAM for a 20B model, or a remote Ollama host)
 - **Git**
 
 ### Step 1: Clone the Repository
@@ -279,7 +279,7 @@ cp .env.example .env
 Default `.env` values:
 ```ini
 LLM_PROVIDER="ollama"
-LLM_MODEL="gpt-oss:120b"
+LLM_MODEL="gpt-oss:20b"
 LLM_BASE_URL="http://localhost:11434"
 LLM_TEMPERATURE=0.0
 SAFE_INPUT_TOKENS=1500
@@ -294,7 +294,7 @@ No manual database setup is required. On startup, `backend/app/main.py` automati
 
 ### Step 5: Pull & Start Ollama
 ```bash
-ollama pull gpt-oss:120b
+ollama pull gpt-oss:20b
 ollama serve
 ```
 
@@ -352,8 +352,6 @@ Comparison of structured resume extraction accuracy across evaluated models:
 | `qwen2.5:7b` | `72.1%` | `86.7%` | `73.4%` | `80.3%` | `76.2%` |
 | `mistral:7b` | `79.3%` | `84.2%` | `64.9%` | `75.3%` | `75.7%` |
 
-*(Note: Production config is set to `gpt-oss:120b` via Ollama; the benchmark table above shows the evaluated comparison results including `gpt-oss:20b` at `91.6%` overall.)*
-
 ---
 
 ## 8. Troubleshooting Common Errors
@@ -361,7 +359,7 @@ Comparison of structured resume extraction accuracy across evaluated models:
 | Error / Symptom | Cause | Fix |
 |---|---|---|
 | `LLM Connection Error: Ollama is unreachable at http://localhost:11434` | Ollama is not running or `LLM_BASE_URL` is wrong | Start Ollama (`ollama serve`) and verify `curl http://localhost:11434/api/tags`. |
-| Ollama returns `model 'gpt-oss:120b' not found` | Model not pulled locally | Run `ollama pull gpt-oss:120b`. |
+| Ollama returns `model 'gpt-oss:20b' not found` | Model not pulled locally | Run `ollama pull gpt-oss:20b`. |
 | `Scoring weights must sum to 1.0` (`422`) | Weights in session form don't total `100%` | Ensure `education + publication + academic_experience + industry_experience = 1.0`. |
 | Candidate appears under **Manual Screening** | Cleaned resume text `> 25,000` chars | Expected behavior; review manually or increase `MAX_RESUME_CHAR_LIMIT` in `.env`. |
 | Scanned PDF extracts empty text | PDF is image-only and OCR libs aren't installed | Install `tesseract-ocr`, `poppler-utils`, `pytesseract`, and `pdf2image`. |
