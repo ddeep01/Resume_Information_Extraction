@@ -190,10 +190,6 @@ LLM_Based_Extraction/
 │   ├── index.html                          # Recruiter Web Dashboard (SPA)
 │   ├── css/app.css                         # Dashboard styling
 │   └── js/app.js                           # UI state & FastAPI integration
-├── scripts/
-│   ├── demo_token_splitting.py             # CLI demo of recursive token splitting
-│   ├── generate_sample_results.py          # Generates a sample results export
-│   └── verify_live_llm_scenarios.py        # Live Ollama extraction check script
 ├── data/                                   # SQLite DB (app.db), sessions/, cache/, test_resumes/
 ├── results/                                # Exported session reports (JSON & Markdown)
 ├── logs/                                   # Per-run terminal logs
