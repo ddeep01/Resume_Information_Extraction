@@ -370,3 +370,15 @@ Comparison of structured resume extraction accuracy across evaluated models:
 ## 9. Project Report
 
 For a detailed explanation of the system architecture, extraction pipeline, and scoring formulas, see [docs/Project_Report.pdf](docs/Project_Report.pdf).
+
+---
+
+## 10. Project Team & Faculty Mentors
+
+### Authors
+- **Deep Patel**
+- **Angel Manoj**
+
+### Faculty Mentors
+- **P. M. Jat**
+- **Maniklal Das**
