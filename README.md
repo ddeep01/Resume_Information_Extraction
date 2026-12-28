@@ -65,31 +65,64 @@ All scoring logic lives in `backend/app/shortlisting/scoring.py` and `backend/ap
      - `PG` / Master's (`M.Tech`, `M.Sc`, `MBA`, etc.): $w_i = 0.30$
      - `UG` / Bachelor's (`B.Tech`, `B.Sc`, etc.): $w_i = 0.20$
      - `Other` (non-secondary diplomas): $w_i = 0.10$
-   - Formula:
-     $$S_{\text{edu}} = \frac{\sum (\text{institution\_score}_i \times w_i)}{\sum w_i}$$
-     *(Defaults to `0.33` if no qualifying higher-education records exist.)*
+   - Formula *(defaults to `0.33` if no qualifying higher-education records exist)*:
+
+$$
+S_{\text{edu}} = \frac{\sum (\text{institution score}_i \times w_i)}{\sum w_i}
+$$
 
 2. **Publication Score ($S_{\text{pub}}$)** — `calculate_publication_score()`
    - Only eligible, non-preprint publications within `publication_window_years` are counted. If none, $S_{\text{pub}} = 0.0$.
-   - Let $\text{max\_target} = \max(\text{minimum\_publications} \times 2,\; 8)$:
-     $$\text{quantity\_score} = \min\!\left(\frac{\text{count}}{\text{max\_target}},\; 1.0\right)$$
-     $$\text{avg\_quality} = \frac{1}{\text{count}} \sum \text{venue\_score}_i$$
-     $$S_{\text{pub}} = (\text{quantity\_score} \times 0.40) + (\text{avg\_quality} \times 0.60)$$
+   - Let $\text{max target} = \max(\text{minimum publications} \times 2,\; 8)$:
+
+$$
+\text{quantity score} = \min\!\left(\frac{\text{count}}{\text{max target}},\; 1.0\right)
+$$
+
+$$
+\text{avg quality} = \frac{1}{\text{count}} \sum \text{venue score}_i
+$$
+
+$$
+S_{\text{pub}} = (\text{quantity score} \times 0.40) + (\text{avg quality} \times 0.60)
+$$
 
 3. **Academic Experience Score ($S_{\text{acad}}$)** — `calculate_academic_experience_score()`
    - Uses non-overlapping total academic research years (`total_years`) via interval union. If no valid records, $S_{\text{acad}} = 0.0$.
-     $$\text{duration\_score} = \min\!\left(\frac{\text{total\_years}}{10.0},\; 1.0\right)$$
-     $$\text{avg\_inst} = \text{average of } \text{institution\_score} \text{ across academic records}$$
-     $$S_{\text{acad}} = (\text{duration\_score} \times 0.40) + (\text{avg\_inst} \times 0.60)$$
+
+$$
+\text{duration score} = \min\!\left(\frac{\text{total years}}{10.0},\; 1.0\right)
+$$
+
+$$
+\text{avg inst} = \text{average of } \text{institution score} \text{ across academic records}
+$$
+
+$$
+S_{\text{acad}} = (\text{duration score} \times 0.40) + (\text{avg inst} \times 0.60)
+$$
 
 4. **Industry / Professional Experience Score ($S_{\text{ind}}$)** — `calculate_industry_experience_score()`
    - Uses non-overlapping total professional/industry/teaching years (`total_years`) via interval union. If no valid records, $S_{\text{ind}} = 0.0$.
-     $$\text{duration\_score} = \min\!\left(\frac{\text{total\_years}}{8.0},\; 1.0\right)$$
-     $$\text{avg\_company} = \text{average of } \text{institution\_score} \text{ across professional records}$$
-     $$S_{\text{ind}} = (\text{duration\_score} \times 0.40) + (\text{avg\_company} \times 0.60)$$
+
+$$
+\text{duration score} = \min\!\left(\frac{\text{total years}}{8.0},\; 1.0\right)
+$$
+
+$$
+\text{avg company} = \text{average of } \text{institution score} \text{ across professional records}
+$$
+
+$$
+S_{\text{ind}} = (\text{duration score} \times 0.40) + (\text{avg company} \times 0.60)
+$$
 
 5. **Final Weighted Score (`0.00` to `100.00`)** — `calculate_final_score()`
-   $$\text{Final Score} = \Big(S_{\text{edu}} \cdot W_{\text{edu}} + S_{\text{pub}} \cdot W_{\text{pub}} + S_{\text{acad}} \cdot W_{\text{acad}} + S_{\text{ind}} \cdot W_{\text{ind}}\Big) \times 100$$
+
+$$
+\text{Final Score} = \Big(S_{\text{edu}} \cdot W_{\text{edu}} + S_{\text{pub}} \cdot W_{\text{pub}} + S_{\text{acad}} \cdot W_{\text{acad}} + S_{\text{ind}} \cdot W_{\text{ind}}\Big) \times 100
+$$
+
    - Default weights: $W_{\text{edu}} = 0.35$, $W_{\text{pub}} = 0.30$, $W_{\text{acad}} = 0.20$, $W_{\text{ind}} = 0.15$ (must sum to `1.0`).
 
 ---
@@ -98,16 +131,38 @@ All scoring logic lives in `backend/app/shortlisting/scoring.py` and `backend/ap
 
 Suppose a session requires `PhD` in `Computer Science`, `minimum_experience = 2.0`, `minimum_publications = 2`, `publication_window_years = 5`, with default weights (`0.35 / 0.30 / 0.20 / 0.15`), and a candidate has:
 - **Education**: Ph.D. from MIT (`Tier 1 = 1.00`, $w = 0.50$) and B.Tech from a Tier 2 college (`Tier 2 = 0.66`, $w = 0.20$).
-  $$S_{\text{edu}} = \frac{(1.00 \times 0.50) + (0.66 \times 0.20)}{0.50 + 0.20} = \frac{0.632}{0.70} = 0.9029$$
-- **Publications**: `4` eligible papers in the last 5 years, all in Tier 1 venues (`1.00`). Here $\text{max\_target} = \max(2 \times 2, 8) = 8$:
-  $$\text{quantity\_score} = \frac{4}{8} = 0.50, \quad \text{avg\_quality} = 1.00$$
-  $$S_{\text{pub}} = (0.50 \times 0.40) + (1.00 \times 0.60) = 0.8000$$
+
+$$
+S_{\text{edu}} = \frac{(1.00 \times 0.50) + (0.66 \times 0.20)}{0.50 + 0.20} = \frac{0.632}{0.70} = 0.9029
+$$
+
+- **Publications**: `4` eligible papers in the last 5 years, all in Tier 1 venues (`1.00`). Here $\text{max target} = \max(2 \times 2,\; 8) = 8$:
+
+$$
+\text{quantity score} = \frac{4}{8} = 0.50, \quad \text{avg quality} = 1.00
+$$
+
+$$
+S_{\text{pub}} = (0.50 \times 0.40) + (1.00 \times 0.60) = 0.8000
+$$
+
 - **Academic Experience**: `2.0` years Postdoc at a Tier 1 institute (`1.00`):
-  $$S_{\text{acad}} = \left(\frac{2.0}{10.0} \times 0.40\right) + (1.00 \times 0.60) = 0.08 + 0.60 = 0.6800$$
+
+$$
+S_{\text{acad}} = \left(\frac{2.0}{10.0} \times 0.40\right) + (1.00 \times 0.60) = 0.08 + 0.60 = 0.6800
+$$
+
 - **Professional / Industry Experience**: `4.0` years at a Tier 2 company (`0.66`):
-  $$S_{\text{ind}} = \left(\frac{4.0}{8.0} \times 0.40\right) + (0.66 \times 0.60) = 0.20 + 0.396 = 0.5960$$
+
+$$
+S_{\text{ind}} = \left(\frac{4.0}{8.0} \times 0.40\right) + (0.66 \times 0.60) = 0.20 + 0.396 = 0.5960
+$$
+
 - **Final Score**:
-  $$\text{Final Score} = (0.9029 \times 0.35 + 0.8000 \times 0.30 + 0.6800 \times 0.20 + 0.5960 \times 0.15) \times 100 = \mathbf{78.14}$$
+
+$$
+\text{Final Score} = (0.9029 \times 0.35 + 0.8000 \times 0.30 + 0.6800 \times 0.20 + 0.5960 \times 0.15) \times 100 = \mathbf{78.14}
+$$
 
 ---
 
