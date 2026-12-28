@@ -265,11 +265,11 @@ def evaluate_specialization_match(
     use_llm: bool = True,
 ) -> Dict[str, Any]:
     """
-    Hybrid specialization matcher:
-      1. Normalize and split recruiter specializations (OR logic).
-      2. Deterministic exact match and known-equivalent discipline match first (no LLM call).
-      3. Single semantic LLM verification call with candidate context when no deterministic match exists.
-      4. Deterministic policy enforcement: accept only exact_match, equivalent_discipline, relevant_subfield;
+    LLM-only semantic specialization matcher:
+      1. Split recruiter specializations (OR logic); skip LLM if no requirement ("any"/empty).
+      2. Flag for human review if candidate has neither streams nor research context.
+      3. Perform a single semantic LLM verification call with candidate context.
+      4. Enforce policy: accept only exact_match, equivalent_discipline, relevant_subfield;
          flag uncertain or failed LLM checks for human review.
     No caching is performed here.
     """
@@ -297,49 +297,6 @@ def evaluate_specialization_match(
         }
 
     clean_streams = [s.strip() for s in (candidate_streams or []) if isinstance(s, str) and s.strip()]
-    norm_reqs = [(req, normalize_specialization(req)) for req in req_list]
-    norm_streams = [(st, normalize_specialization(st)) for st in clean_streams]
-
-    # Stage 1: Deterministic exact normalized match
-    for raw_stream, n_stream in norm_streams:
-        if not n_stream:
-            continue
-        for raw_req, n_req in norm_reqs:
-            if n_req and n_stream == n_req:
-                return {
-                    "matched": True,
-                    "classification": "exact_match",
-                    "matched_requirement": raw_req,
-                    "candidate_evidence": raw_stream,
-                    "human_review_required": False,
-                    "method": "deterministic",
-                    "reason": _format_decision_reason(
-                        "exact_match", raw_req,
-                        f"'{raw_stream}' matches '{raw_req}'",
-                        "", required_spec, "deterministic",
-                    ),
-                }
-
-    # Stage 2: Deterministic known-equivalent discipline match
-    for raw_stream, n_stream in norm_streams:
-        if not n_stream:
-            continue
-        for raw_req, n_req in norm_reqs:
-            if _are_known_equivalents(n_req, n_stream):
-                return {
-                    "matched": True,
-                    "classification": "equivalent_discipline",
-                    "matched_requirement": raw_req,
-                    "candidate_evidence": raw_stream,
-                    "human_review_required": False,
-                    "method": "deterministic",
-                    "reason": _format_decision_reason(
-                        "equivalent_discipline", raw_req,
-                        f"'{raw_stream}' is a known equivalent of '{raw_req}'",
-                        "", required_spec, "deterministic",
-                    ),
-                }
-
     candidate_payload = _build_candidate_payload(clean_streams, candidate_context)
 
     # No candidate specialization AND no research/thesis evidence at all -> flag for human review
@@ -354,7 +311,7 @@ def evaluate_specialization_match(
             "reason": f"[HUMAN REVIEW REQUIRED] No specialization or research information available to verify against '{required_spec}'.",
         }
 
-    # Stage 3: Single semantic LLM call fallback
+    # Semantic LLM verification
     if not use_llm:
         return {
             "matched": False,
@@ -363,7 +320,7 @@ def evaluate_specialization_match(
             "candidate_evidence": ", ".join(clean_streams),
             "human_review_required": True,
             "method": "deterministic_only",
-            "reason": f"[HUMAN REVIEW REQUIRED] No deterministic match for '{required_spec}' in candidate streams: {', '.join(clean_streams) or 'None'} (LLM verification disabled).",
+            "reason": f"[HUMAN REVIEW REQUIRED] LLM verification disabled for '{required_spec}' vs candidate streams: {', '.join(clean_streams) or 'None'}.",
         }
 
     try:

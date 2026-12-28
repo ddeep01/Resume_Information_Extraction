@@ -277,8 +277,12 @@ def test_degree_matching_and_shortlisting_with_10th_12th():
     assert any("Required degree 'B.Tech' not found" in r for r in reasons)
 
 
-def test_postdoctoral_meets_or_exceeds_phd_requirement():
+def test_postdoctoral_meets_or_exceeds_phd_requirement(monkeypatch):
     """Verify Post Doctoral candidate meets PhD degree requirement in shortlisting."""
+    monkeypatch.setattr(
+        "backend.app.shortlisting.eligibility.matches_specialization",
+        lambda req, streams, candidate_context=None, **kw: (True, "Specialization exact match (llm)")
+    )
     cand_postdoc = {
         "education": [
             {"degree": "Post Doctoral Researcher", "qualification_type": "Post Doctoral", "stream": "Machine Learning", "institution_tier": "Tier 1", "institution_score": 1.0},

@@ -27,7 +27,11 @@ def test_degree_matching():
     assert matched_ug is False
 
 def test_specialization_matching():
-    matched, reason = matches_specialization("Computer Science", ["Computer Science and Engineering"])
+    class DummySpecProvider:
+        def generate(self, prompt: str, system: str = None) -> str:
+            return '{"classification": "equivalent_discipline", "matched_requirement": "Computer Science", "candidate_evidence": "Computer Science and Engineering", "reason": "Equivalent degree"}'
+
+    matched, reason = matches_specialization("Computer Science", ["Computer Science and Engineering"], provider=DummySpecProvider())
     assert matched is True
 
 def test_scoring_and_ranking():
@@ -63,8 +67,12 @@ def test_scoring_and_ranking():
     assert shortlisted[0]["shortlisting"]["rank"] == 1
 
 
-def test_eligibility_with_list_experience():
+def test_eligibility_with_list_experience(monkeypatch):
     """Verify eligibility evaluation works seamlessly with new experience list format and total_experience."""
+    monkeypatch.setattr(
+        "backend.app.shortlisting.eligibility.matches_specialization",
+        lambda req, streams, candidate_context=None, **kw: (True, "Specialization exact match (llm)")
+    )
     candidate_data = {
         "candidate_id": "CAND-0035",
         "education": [

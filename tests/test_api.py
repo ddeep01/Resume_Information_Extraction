@@ -189,6 +189,10 @@ def test_individual_files_processing_pipeline_end_to_end(monkeypatch):
     monkeypatch.setattr(processing_worker, "LLMExtractor", DummyExtractor)
     monkeypatch.setattr(processing_worker, "InstitutionClassifier", DummyClassifier)
     monkeypatch.setattr(processing_worker, "PublicationClassifier", DummyClassifier)
+    monkeypatch.setattr(
+        "backend.app.shortlisting.eligibility.matches_specialization",
+        lambda req, streams, candidate_context=None, **kw: (True, "Specialization exact match (llm)")
+    )
 
     payload = {
         "job_title": "Pipeline Individual Test",

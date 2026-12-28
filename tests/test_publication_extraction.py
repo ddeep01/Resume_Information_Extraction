@@ -384,8 +384,12 @@ def test_filter_publications_by_window():
     assert "Paper 2020" not in valid_titles
 
 
-def test_evaluate_candidate_eligibility_publication_criteria():
+def test_evaluate_candidate_eligibility_publication_criteria(monkeypatch):
     """Verify evaluation respects minimum publications within window."""
+    monkeypatch.setattr(
+        "backend.app.shortlisting.eligibility.matches_specialization",
+        lambda req, streams, candidate_context=None, **kw: (True, "Specialization exact match (llm)")
+    )
     candidate = {
         "education": [{"degree": "Ph.D.", "stream": "Computer Science"}],
         "experience": {"professional": [{"role": "Assistant Professor", "duration_years": 5.0}]},

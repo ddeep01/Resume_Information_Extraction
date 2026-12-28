@@ -50,25 +50,27 @@ def test_split_required_specializations_or_delimiters():
 
 
 # ---------------------------------------------------------------------------
-# 2. Deterministic exact & known-equivalent matching (zero LLM calls)
+# 2. LLM-only semantic matching (always invokes LLM when requirement & evidence exist)
 # ---------------------------------------------------------------------------
 
 @pytest.mark.parametrize("required,candidate_streams", [
     ("Computer Science", ["CSE"]),
     ("Computer Science and Engineering", ["CS"]),
     ("Electronics and Communication Engineering", ["Electronics & Comm. Engg."]),
-    ("Electronics and Communication", ["ECE"]),
-    ("Electrical Engineering, Computer Science", ["CSE"]),
-    ("Information Technology", ["I.T."]),
     ("Experimental Physics", ["experimental physics"]),
 ])
-def test_deterministic_matches_do_not_call_llm(required, candidate_streams):
-    spy = SpyLLMProvider(response='{"classification":"unrelated","reason":"should not run"}')
+def test_specialization_always_uses_llm_semantic_stage(required, candidate_streams):
+    spy = SpyLLMProvider(response=json.dumps({
+        "classification": "equivalent_discipline",
+        "matched_requirement": required,
+        "candidate_evidence": candidate_streams[0],
+        "reason": "Semantic LLM match.",
+    }))
     decision = evaluate_specialization_match(required, candidate_streams, provider=spy)
     assert decision["matched"] is True
-    assert decision["method"] == "deterministic"
+    assert decision["method"] == "llm"
     assert decision["human_review_required"] is False
-    assert len(spy.calls) == 0
+    assert len(spy.calls) == 1
 
 
 def test_any_or_empty_requirement_skips_llm():
