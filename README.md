@@ -367,25 +367,7 @@ Comparison of structured resume extraction accuracy across evaluated models:
 
 ---
 
-## 9. Project Report
-
-For a detailed explanation of the system architecture, extraction pipeline, and scoring formulas, see [docs/Project_Report.pdf](docs/Project_Report.pdf).
-
----
-
-## 10. Project Team & Faculty Mentors
-
-### Project Team
-- **Deep Patel**
-- **Angel Manoj**
-
-### Faculty Mentors
-- **P. M. Jat**
-- **Maniklal Das**
-
----
-
-## 11. Web UI Guide & Field Reference
+## 9. Web UI Guide & Field Reference
 
 ### 1. Dashboard (`http://localhost:8000/`)
 ![Recruiter Dashboard](docs/ui_dashboard.png)
@@ -432,3 +414,21 @@ For a detailed explanation of the system architecture, extraction pipeline, and 
 - **Search & Sort**: Search by candidate name, email, or designation, and sort by **rank**, **final score**, or **name**.
 - **View >**: Opens the full candidate profile with extracted education, publications, experience, tier ratings, and eligibility reasons.
 - **Download report**: Exports the session results in `.md`, `.json`, or `.csv` format.
+
+---
+
+## 10. Project Report
+
+For a detailed explanation of the system architecture, extraction pipeline, and scoring formulas, see [docs/Project_Report.pdf](docs/Project_Report.pdf).
+
+---
+
+## 11. Project Team & Faculty Mentors
+
+### Project Team
+- **Deep Patel**
+- **Angel Manoj**
+
+### Faculty Mentors
+- **P. M. Jat**
+- **Maniklal Das**
