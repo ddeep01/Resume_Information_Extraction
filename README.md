@@ -382,3 +382,53 @@ For a detailed explanation of the system architecture, extraction pipeline, and 
 ### Faculty Mentors
 - **P. M. Jat**
 - **Maniklal Das**
+
+---
+
+## 11. Web UI Guide & Field Reference
+
+### 1. Dashboard (`http://localhost:8000/`)
+![Recruiter Dashboard](docs/ui_dashboard.png)
+
+- **Top KPI Cards**: Shows total **Selection Sessions**, **Resumes Screened**, **Shortlisted Candidates**, and **Flagged Resumes** across all sessions.
+- **All Selection Sessions Table**: Lists every session with its requirements, resume count, target shortlist size, status, and actions (**View Results** or **Delete**).
+- **+ New Session**: Opens the session creation form.
+
+---
+
+### 2. New Selection Session Form (`#new`)
+![New Selection Session Form](docs/ui_create_session.png)
+
+#### Section A: Position Information
+| Field | Required | What to Enter |
+|---|---|---|
+| **Position / Post Title** | Yes | Job or faculty role title (e.g., `Associate Professor – Computer Science & AI`). |
+| **Required Qualification** | Yes | Minimum degree level (`PhD / Doctorate`, `M.Tech / M.E. / M.S.`, `B.Tech / B.E. / B.Sc.`, `MCA`, `MBA`, or `None`). Candidates below this level are marked ineligible. |
+| **Accepted Specializations (comma-separated)** | Yes | One or more accepted fields separated by commas (treated as **OR** conditions, e.g., `Computer Science, Artificial Intelligence, Machine Learning`). |
+| **Position Description / Notes** | No | Optional notes for committee reference. |
+
+#### Section B: Eligibility Requirements
+| Field | Default | What It Means |
+|---|---|---|
+| **Minimum Experience (Yrs)** | `3.0` | Minimum non-overlapping total years of academic + professional experience required to be eligible. |
+| **Minimum Publications** | `5` | Minimum number of eligible (non-preprint) publications required within the publication window. |
+| **Publication Window (Yrs)** | `5` | Number of recent years counted (e.g., `5` = publications from the last 5 years). |
+| **Candidates to Shortlist** | `10` | Maximum number of top-ranked eligible candidates (`Top-N`) marked as **Shortlisted**. |
+
+#### Section C: Scoring Configuration (%)
+- Adjust the 4 sliders (**Education `35%`**, **Publications `30%`**, **Academic Experience `20%`**, **Professional Experience `15%`**).
+- The total badge must read **`Total: 100%`** before you can submit.
+
+#### Section D: Resume Upload
+- Switch between **ZIP Archive** (upload one `.zip` containing `.pdf`, `.docx`, or `.txt` resumes) or **Individual Resumes** (select multiple `.pdf`, `.docx`, or `.txt` files directly).
+- Click **Create Selection Session & Start Processing** to launch the pipeline.
+
+---
+
+### 3. Session Results & Shortlist (`#results/<session_id>`)
+![Session Results View](docs/ui_results.png)
+
+- **Filter Cards**: Click **All candidates**, **Shortlisted & eligible**, **Ineligible**, or **Flagged** (resumes over `25,000` chars or extraction errors needing manual review).
+- **Search & Sort**: Search by candidate name, email, or designation, and sort by **rank**, **final score**, or **name**.
+- **View >**: Opens the full candidate profile with extracted education, publications, experience, tier ratings, and eligibility reasons.
+- **Download report**: Exports the session results in `.md`, `.json`, or `.csv` format.
